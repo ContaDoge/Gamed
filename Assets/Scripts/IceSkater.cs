@@ -9,9 +9,13 @@ public class IceSkater : MonoBehaviour
     public float maxSpeed = 10f;
     public float turnSpeed = 10f;
 
-    [Header("Ice Physics & Steering")]
+    [Header("Environment & Tilemaps")]
     public float iceDrag = 0.5f;
     public float glideSteering = 3f;
+    [Space(10)]
+    public float snowDrag = 4f;        // Heavy drag for snow
+    public float fastIceDrag = 0.1f;   // Very slippery
+    public float fastIceMultiplier = 1.5f; // Multiply max speed by this on fast ice
 
     [Header("Advanced: Cruise Control & Braking")]
     [Range(0.5f, 1f)]
@@ -20,12 +24,13 @@ public class IceSkater : MonoBehaviour
     public float brakeDrag = 3f;
 
     [Header("Visual Feedback")]
-    [Tooltip("Drag your player's SpriteRenderer here.")]
     public SpriteRenderer spriteRenderer;
-    public Color normalColor = Color.darkBlue;
+    public Color normalColor = Color.blue; // Changed from darkBlue (not a default Unity color)
     public Color cruiseColor = Color.green;
-    public Color sharpTurnColor = new Color(1f, 0.5f, 0f); // Orange
+    public Color sharpTurnColor = new Color(1f, 0.5f, 0f);
     public Color brakeColor = Color.red;
+    public Color snowColor = Color.white;
+    public Color fastIceColor = Color.cyan;
 
     private Rigidbody2D rb;
 
@@ -38,6 +43,10 @@ public class IceSkater : MonoBehaviour
 
     private Vector2 currentAimDirection = Vector2.up;
 
+    // Tracking Tilemap Surfaces
+    private bool isInSnow = false;
+    private bool isInFastIce = false;
+
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -47,9 +56,7 @@ public class IceSkater : MonoBehaviour
         rb.freezeRotation = true;
 
         if (spriteRenderer == null)
-        {
             spriteRenderer = GetComponentInChildren<SpriteRenderer>();
-        }
 
         leftStrideAction = new InputAction(type: InputActionType.Button, binding: "<Keyboard>/a");
         rightStrideAction = new InputAction(type: InputActionType.Button, binding: "<Keyboard>/d");
@@ -72,11 +79,20 @@ public class IceSkater : MonoBehaviour
         rightStrideAction.Disable();
         brakeAction.Disable();
     }
+
     private void Stride(StrideLeg leg)
     {
         if (leg != lastLeg)
         {
-            rb.AddForce(currentAimDirection * strideForce, ForceMode2D.Impulse);
+            // 1. What is our speed limit for the surface we are currently touching?
+            float allowedSpeedLimit = isInFastIce ? (maxSpeed * fastIceMultiplier) : maxSpeed;
+
+            // 2. Only allow the player to accelerate if they are below that limit
+            if (rb.linearVelocity.magnitude < allowedSpeedLimit)
+            {
+                rb.AddForce(currentAimDirection * strideForce, ForceMode2D.Impulse);
+            }
+
             lastLeg = leg;
         }
     }
@@ -90,12 +106,17 @@ public class IceSkater : MonoBehaviour
     {
         float currentSpeed = rb.linearVelocity.magnitude;
 
-        if (currentSpeed > maxSpeed)
+        // 1. Calculate the absolute maximum speed the game ever allows
+        float absoluteMaxSpeed = maxSpeed * fastIceMultiplier;
+
+        // 2. Only hard-cap the speed if they somehow exceed the FASTEST possible speed
+        if (currentSpeed > absoluteMaxSpeed)
         {
-            rb.linearVelocity = rb.linearVelocity.normalized * maxSpeed;
-            currentSpeed = maxSpeed;
+            rb.linearVelocity = rb.linearVelocity.normalized * absoluteMaxSpeed;
+            currentSpeed = absoluteMaxSpeed;
         }
 
+        // 3. Gliding redirection
         if (currentSpeed > 0.1f)
         {
             Vector2 targetVelocityDirection = currentAimDirection * currentSpeed;
@@ -111,32 +132,36 @@ public class IceSkater : MonoBehaviour
         bool isTurningSharply = angleToAim > sharpTurnAngle;
         bool isBraking = brakeAction.IsPressed();
 
-        // 1. BRAKING STATE
-        if (isBraking)
+        // 1. SNOW STATE (Highest Priority)
+        if (isInSnow)
+        {
+            rb.linearDamping = snowDrag;
+            UpdateColor(snowColor);
+        }
+        // 2. BRAKING STATE
+        else if (isBraking)
         {
             rb.linearDamping = brakeDrag;
             UpdateColor(brakeColor);
         }
-        // 2. CRUISE CONTROL STATE
+        // 3. FAST ICE STATE
+        else if (isInFastIce)
+        {
+            rb.linearDamping = fastIceDrag;
+            UpdateColor(fastIceColor);
+        }
+        // 4. CRUISE CONTROL STATE
         else if (currentSpeed >= (maxSpeed * cruiseThreshold) && !isTurningSharply)
         {
             rb.linearDamping = 0f;
-
             UpdateColor(cruiseColor);
         }
-        // 3. NORMAL SKATING / TURNING STATE
+        // 5. NORMAL SKATING / TURNING STATE
         else
         {
             rb.linearDamping = iceDrag;
-
-            if (isTurningSharply && currentSpeed > 2f)
-            {
-                UpdateColor(sharpTurnColor);
-            }
-            else
-            {
-                UpdateColor(normalColor);
-            }
+            if (isTurningSharply && currentSpeed > 2f) UpdateColor(sharpTurnColor);
+            else UpdateColor(normalColor);
         }
     }
 
@@ -151,8 +176,21 @@ public class IceSkater : MonoBehaviour
         if (targetDirection.sqrMagnitude > 0.01f)
         {
             currentAimDirection = Vector3.Slerp(currentAimDirection, targetDirection, turnSpeed * Time.deltaTime);
-            Debug.DrawRay(transform.position, currentAimDirection * 2f, Color.red);
         }
+    }
+
+    // --- NEW: Tilemap Trigger Detection ---
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        Debug.Log("I just touched something named: " + collision.gameObject.name + " with the tag: " + collision.tag);
+        if (collision.CompareTag("Snow")) isInSnow = true;
+        if (collision.CompareTag("FastIce")) isInFastIce = true;
+    }
+
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Snow")) isInSnow = false;
+        if (collision.CompareTag("FastIce")) isInFastIce = false;
     }
 
     private void UpdateColor(Color newColor)
@@ -162,37 +200,26 @@ public class IceSkater : MonoBehaviour
             spriteRenderer.color = newColor;
         }
     }
+
     private void OnDrawGizmosSelected()
     {
-        // 1. Determine our base direction. 
-        // If we are moving, base it on our velocity. Otherwise, use our aim direction (or facing direction if in the editor).
         Vector3 baseDirection = transform.up;
         if (Application.isPlaying)
         {
             baseDirection = rb.linearVelocity.sqrMagnitude > 0.1f ? (Vector3)rb.linearVelocity.normalized : (Vector3)currentAimDirection;
         }
 
-        // 2. Draw the "Safe Zone" Arc
-        // Calculate the starting edge of the arc by rotating the base direction to the left by the sharpTurnAngle
         Vector3 leftBoundary = Quaternion.Euler(0, 0, -sharpTurnAngle) * baseDirection;
-
-        // Set color to a semi-transparent Orange for the safe zone cone
         UnityEditor.Handles.color = new Color(1f, 0.5f, 0f, 0.15f);
-
-        // Draw the shaded pie slice. (Center, Normal/Z-Axis for 2D, Start Angle, Total Angle, Radius)
         UnityEditor.Handles.DrawSolidArc(transform.position, Vector3.forward, leftBoundary, sharpTurnAngle * 2, 3f);
-
-        // 3. Draw an outline for the arc to make it pop
         UnityEditor.Handles.color = new Color(1f, 0.5f, 0f, 0.8f);
         UnityEditor.Handles.DrawWireArc(transform.position, Vector3.forward, leftBoundary, sharpTurnAngle * 2, 3f);
 
-        // Draw the straight lines making up the edges of the pie slice
         Vector3 rightBoundary = Quaternion.Euler(0, 0, sharpTurnAngle) * baseDirection;
         Gizmos.color = new Color(1f, 0.5f, 0f, 0.8f);
         Gizmos.DrawRay(transform.position, leftBoundary * 3f);
         Gizmos.DrawRay(transform.position, rightBoundary * 3f);
 
-        // 4. Draw the actual velocity vector as a bright cyan line so you can see it sitting inside the cone
         if (Application.isPlaying && rb != null && rb.linearVelocity.sqrMagnitude > 0.1f)
         {
             Gizmos.color = Color.cyan;

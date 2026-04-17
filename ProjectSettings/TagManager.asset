@@ -3,7 +3,10 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - FastIce
+  - Snow
+  - Ice
   layers:
   - Default
   - TransparentFX
@@ -11,7 +14,7 @@ TagManager:
   - ground
   - Water
   - UI
-  - obstacles
+  - Snow
   - player
   - 
   - 
@@ -41,11 +44,11 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: ground
-    uniqueID: 2641166283
-    locked: 0
-  - name: obstacles
+  - name: Snow
     uniqueID: 1541483413
+    locked: 0
+  - name: FastIce
+    uniqueID: 4118297077
     locked: 0
   - name: player
     uniqueID: 3039875051
