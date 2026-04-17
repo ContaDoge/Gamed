@@ -2,17 +2,17 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags: []
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - ground
   - Water
   - UI
-  - 
-  - 
+  - obstacles
+  - player
   - 
   - 
   - 
@@ -41,3 +41,14 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: ground
+    uniqueID: 2641166283
+    locked: 0
+  - name: obstacles
+    uniqueID: 1541483413
+    locked: 0
+  - name: player
+    uniqueID: 3039875051
+    locked: 0
+  m_RenderingLayers:
+  - Default
