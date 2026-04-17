@@ -478,9 +478,9 @@ MonoBehaviour:
   iceDrag: 0.2
   glideSteering: 3
   cruiseThreshold: 0.9
-  sharpTurnAngle: 50
+  sharpTurnAngle: 30
   brakeDrag: 3
-  spriteRenderer: {fileID: 0}
+  spriteRenderer: {fileID: 1027687398}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   cruiseColor: {r: 0, g: 1, b: 0, a: 1}
   sharpTurnColor: {r: 1, g: 0.5, b: 0, a: 1}

@@ -46,7 +46,6 @@ public class IceSkater : MonoBehaviour
         rb.linearDamping = iceDrag;
         rb.freezeRotation = true;
 
-        // If you forgot to assign the SpriteRenderer in the inspector, try to find it automatically
         if (spriteRenderer == null)
         {
             spriteRenderer = GetComponentInChildren<SpriteRenderer>();
@@ -128,9 +127,6 @@ public class IceSkater : MonoBehaviour
         {
             rb.linearDamping = 0f;
 
-            // FIX: Removed the line that snapped your speed to maxSpeed. 
-            // Now you just glide at your current speed (above the threshold) without magically accelerating.
-
             UpdateColor(cruiseColor);
         }
         // 3. NORMAL SKATING / TURNING STATE
@@ -138,7 +134,6 @@ public class IceSkater : MonoBehaviour
         {
             rb.linearDamping = iceDrag;
 
-            // If we are moving at a decent speed and turning sharply, show the turning color
             if (isTurningSharply && currentSpeed > 2f)
             {
                 UpdateColor(sharpTurnColor);
