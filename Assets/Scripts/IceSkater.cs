@@ -72,11 +72,6 @@ public class IceSkater : MonoBehaviour
         rightStrideAction.Disable();
         brakeAction.Disable();
     }
-    public void Start()
-    {
-        normalColor = Color.darkBlue;
-    }
-
     private void Stride(StrideLeg leg)
     {
         if (leg != lastLeg)
