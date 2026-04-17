@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 6528972169990992049}
   - component: {fileID: 4607276250676949468}
   - component: {fileID: 7575101728193504142}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Main Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
@@ -44,7 +44,7 @@ Camera:
   m_GameObject: {fileID: 5096052270796797880}
   m_Enabled: 1
   serializedVersion: 2
-  m_ClearFlags: 1
+  m_ClearFlags: 4
   m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
@@ -168,7 +168,9 @@ GameObject:
   - component: {fileID: 6608805890376742162}
   - component: {fileID: 7568970343812906691}
   - component: {fileID: 1168017554386179191}
-  m_Layer: 0
+  - component: {fileID: 907274555945967727}
+  - component: {fileID: 2286787712834202453}
+  m_Layer: 7
   m_Name: Player
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -236,12 +238,12 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingLayerID: -1255092245
+  m_SortingLayer: 3
+  m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.012802601, g: 0, b: 1, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 102d893cd54c1d44fba2fa0c7178babd, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -294,11 +296,85 @@ MonoBehaviour:
   turnSpeed: 10
   iceDrag: 0.2
   glideSteering: 3
+  snowDrag: 4
+  fastIceDrag: 0.1
+  fastIceMultiplier: 1.5
   cruiseThreshold: 0.9
   sharpTurnAngle: 30
   brakeDrag: 2
   spriteRenderer: {fileID: 6608805890376742162}
-  normalColor: {r: 0.003921569, g: 0, b: 0.9960785, a: 1}
-  cruiseColor: {r: 0, g: 1, b: 0, a: 1}
-  sharpTurnColor: {r: 1, g: 0.5, b: 0, a: 1}
-  brakeColor: {r: 1, g: 0, b: 0, a: 1}
+  normalColor: {r: 0.86048365, g: 0.8584906, b: 1, a: 1}
+  cruiseColor: {r: 0.8584906, g: 1, b: 0.8584906, a: 1}
+  sharpTurnColor: {r: 1, g: 0.9115413, b: 0.8207547, a: 1}
+  brakeColor: {r: 1, g: 0.83584905, b: 0.83584905, a: 1}
+  snowColor: {r: 1, g: 0.9695154, b: 0.80566037, a: 1}
+  fastIceColor: {r: 0.83584905, g: 1, b: 1, a: 1}
+  PlayerAnimator: {fileID: 0}
+--- !u!61 &907274555945967727
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8120473393899154609}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.05222687, y: -0.73326415}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 2}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.7771655, y: 0.5780276}
+  m_EdgeRadius: 0
+--- !u!95 &2286787712834202453
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8120473393899154609}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 1e0abfb8a802e3146b8a26a9e6d6b730, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

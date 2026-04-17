@@ -47,8 +47,14 @@ public class IceSkater : MonoBehaviour
     private bool isInSnow = false;
     private bool isInFastIce = false;
 
+    //Animation variables
+    public Animator PlayerAnimator;
+
+
     void Awake()
     {
+        PlayerAnimator = GetComponent<Animator>();
+
         rb = GetComponent<Rigidbody2D>();
 
         rb.gravityScale = 0f;
@@ -100,6 +106,7 @@ public class IceSkater : MonoBehaviour
     void Update()
     {
         HandleSteering();
+        UpdateAnimator();
     }
 
     void FixedUpdate()
@@ -225,5 +232,12 @@ public class IceSkater : MonoBehaviour
             Gizmos.color = Color.cyan;
             Gizmos.DrawRay(transform.position, rb.linearVelocity.normalized * 3.5f);
         }
+    }
+
+    private void UpdateAnimator()
+    {
+        //tell the Animator where the player is looking -> Blend Tree is updated
+        PlayerAnimator.SetFloat("lookX", currentAimDirection.x);
+        PlayerAnimator.SetFloat("lookY", currentAimDirection.y);
     }
 }
