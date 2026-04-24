@@ -2103,27 +2103,27 @@ Tilemap:
       e00: 1.3139997e-25
       e01: 0
       e02: -1.5445917e+36
-      e03: -1.8395192e-38
+      e03: -2.0353333e-38
       e10: 4.5914e-41
       e11: 0
       e12: 1.33e-43
       e13: 8.41e-43
       e20: 4.0559836e-25
       e21: 0
-      e22: 5.728302e+23
-      e23: 1.1623947e-18
+      e22: -1.1213405e-19
+      e23: 3.9946524e-17
       e30: 4.5914e-41
       e31: 0
-      e32: 8.46e-43
+      e32: 8.45e-43
       e33: 8.42e-43
   m_TileColorArray:
   - m_RefCount: 0
-    m_Data: {r: NaN, g: NaN, b: NaN, a: NaN}
+    m_Data: {r: 9.2587e-41, g: 9.2587e-41, b: 9.2587e-41, a: 9.2587e-41}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Origin: {x: -2, y: 0, z: 0}
-  m_Size: {x: 38, y: 50, z: 1}
+  m_Origin: {x: -51, y: -1, z: 0}
+  m_Size: {x: 87, y: 153, z: 1}
   m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
   m_TileOrientation: 0
   m_TileOrientationMatrix:
