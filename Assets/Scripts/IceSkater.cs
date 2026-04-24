@@ -25,7 +25,7 @@ public class IceSkater : MonoBehaviour
 
     [Header("Visual Feedback")]
     public SpriteRenderer spriteRenderer;
-    public Color normalColor = Color.blue; // Changed from darkBlue (not a default Unity color)
+    public Color normalColor = Color.blue;
     public Color cruiseColor = Color.green;
     public Color sharpTurnColor = new Color(1f, 0.5f, 0f);
     public Color brakeColor = Color.red;
@@ -139,7 +139,7 @@ public class IceSkater : MonoBehaviour
         bool isTurningSharply = angleToAim > sharpTurnAngle;
         bool isBraking = brakeAction.IsPressed();
 
-        // 1. SNOW STATE (Highest Priority)
+        // 1. SNOW STATE
         if (isInSnow)
         {
             rb.linearDamping = snowDrag;
@@ -186,12 +186,29 @@ public class IceSkater : MonoBehaviour
         }
     }
 
-    // --- NEW: Tilemap Trigger Detection ---
+    // --- Tilemap Trigger Detection ---
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        Debug.Log("I just touched something named: " + collision.gameObject.name + " with the tag: " + collision.tag);
+        // Environment Physics
         if (collision.CompareTag("Snow")) isInSnow = true;
         if (collision.CompareTag("FastIce")) isInFastIce = true;
+
+        // --- Level Management Triggers ---
+        if (collision.CompareTag("Spike"))
+        {
+            if (LevelManager.Instance != null)
+            {
+                LevelManager.Instance.RespawnPlayer(this.gameObject);
+            }
+        }
+
+        if (collision.CompareTag("Finish"))
+        {
+            if (LevelManager.Instance != null)
+            {
+                LevelManager.Instance.LoadNextLevel();
+            }
+        }
     }
 
     private void OnTriggerExit2D(Collider2D collision)
