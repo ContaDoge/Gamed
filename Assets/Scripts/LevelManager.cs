@@ -9,8 +9,11 @@ public class LevelManager : MonoBehaviour
     public Transform respawnPoint;
 
     [Header("Ending Cutscene")]
-    [Tooltip("The dialogue to play before loading the next level. Leave empty for no cutscene.")]
     public DialogueLine[] levelEndDialogue;
+
+    [Header("Level Complete UI")]
+    [Tooltip("Drag your LevelCompletePanel here")]
+    public GameObject levelCompletePanel;
 
     private void Awake()
     {
@@ -30,20 +33,33 @@ public class LevelManager : MonoBehaviour
 
     public void FinishLevel()
     {
-        // If we wrote dialogue for this level, play it first!
+        // If there is dialogue, play it, then show the Level Complete screen
         if (levelEndDialogue != null && levelEndDialogue.Length > 0)
         {
-            // We pass "LoadNextLevel" as the callback. It won't trigger until the dialogue box closes.
-            DialogueManager.Instance.StartDialogue(levelEndDialogue, LoadNextLevel);
+            DialogueManager.Instance.StartDialogue(levelEndDialogue, ShowLevelCompleteScreen);
         }
         else
         {
-            // If there is no dialogue written, just load the next level instantly
+            // If there's no dialogue, just show the screen immediately
+            ShowLevelCompleteScreen();
+        }
+    }
+
+    // Opens the UI panel
+    private void ShowLevelCompleteScreen()
+    {
+        if (levelCompletePanel != null)
+        {
+            levelCompletePanel.SetActive(true);
+        }
+        else
+        {
+            Debug.LogWarning("No Level Complete Panel assigned! Loading next level automatically.");
             LoadNextLevel();
         }
     }
 
-    private void LoadNextLevel()
+    public void LoadNextLevel()
     {
         int currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
         int nextSceneIndex = currentSceneIndex + 1;
@@ -55,15 +71,17 @@ public class LevelManager : MonoBehaviour
         else
         {
             Debug.Log("Game Beaten!");
-            SceneManager.LoadScene(0);
+            LoadMainMenu();
         }
+    }
+
+    public void LoadMainMenu()
+    {
+        SceneManager.LoadScene(0);
     }
 
     public void QuitGame()
     {
         Application.Quit();
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#endif
     }
 }

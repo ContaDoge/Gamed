@@ -107,7 +107,7 @@ public class DialogueManager : MonoBehaviour
             backgroundImage.sprite = line.backgroundImage;
         }
 
-        // Reset all Left/Right UI to turn off ghost images/names ---
+        // Reset all Left/Right UI
         if (leftPortraitImage != null) leftPortraitImage.gameObject.SetActive(false);
         if (rightPortraitImage != null) rightPortraitImage.gameObject.SetActive(false);
         if (leftNamePanel != null) leftNamePanel.SetActive(false);

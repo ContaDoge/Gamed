@@ -143,32 +143,32 @@ public class IceSkater : MonoBehaviour
         if (isInSnow)
         {
             rb.linearDamping = snowDrag;
-            UpdateColor(snowColor);
+           // UpdateColor(snowColor);
         }
         // 2. BRAKING STATE
         else if (isBraking)
         {
             rb.linearDamping = brakeDrag;
-            UpdateColor(brakeColor);
+           // UpdateColor(brakeColor);
         }
         // 3. FAST ICE STATE
         else if (isInFastIce)
         {
             rb.linearDamping = fastIceDrag;
-            UpdateColor(fastIceColor);
+           // UpdateColor(fastIceColor);
         }
         // 4. CRUISE CONTROL STATE
         else if (currentSpeed >= (maxSpeed * cruiseThreshold) && !isTurningSharply)
         {
             rb.linearDamping = 0f;
-            UpdateColor(cruiseColor);
+           // UpdateColor(cruiseColor);
         }
         // 5. NORMAL SKATING / TURNING STATE
         else
         {
             rb.linearDamping = iceDrag;
-            if (isTurningSharply && currentSpeed > 2f) UpdateColor(sharpTurnColor);
-            else UpdateColor(normalColor);
+           // if (isTurningSharply && currentSpeed > 2f) UpdateColor(sharpTurnColor);
+           // else UpdateColor(normalColor);
         }
     }
 
@@ -209,7 +209,7 @@ public class IceSkater : MonoBehaviour
                 LevelManager.Instance.FinishLevel();
 
 
-                //  rb.linearVelocity = Vector2.zero;
+                  rb.linearVelocity = Vector2.zero;
             }
         }
     }
