@@ -189,14 +189,11 @@ public class IceSkater : MonoBehaviour
         }
     }
 
-    // --- Tilemap Trigger Detection ---
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        // Environment Physics
         if (collision.CompareTag("Snow")) isInSnow = true;
         if (collision.CompareTag("FastIce")) isInFastIce = true;
-
-        // --- Level Management Triggers ---
         if (collision.CompareTag("Spike"))
         {
             if (LevelManager.Instance != null)
