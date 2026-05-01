@@ -6,7 +6,7 @@ using UnityEngine.UI;
 using TMPro;
 using UnityEngine.InputSystem;
 
-public enum PortraitPosition { Left, Right }
+public enum PortraitPosition { Left, Right, None }
 
 [System.Serializable]
 public class DialogueLine
