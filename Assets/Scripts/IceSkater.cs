@@ -206,7 +206,10 @@ public class IceSkater : MonoBehaviour
         {
             if (LevelManager.Instance != null)
             {
-                LevelManager.Instance.LoadNextLevel();
+                LevelManager.Instance.FinishLevel();
+
+
+                //  rb.linearVelocity = Vector2.zero;
             }
         }
     }

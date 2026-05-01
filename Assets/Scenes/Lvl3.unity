@@ -235998,6 +235998,34 @@ PrefabInstance:
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 1964272111}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[0].text
+      value: Hej med dig
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[1].text
+      value: "Hvordan g\xE5r det?"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[0].characterName
+      value: Mark
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[1].characterName
+      value: Gilah
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[0].characterPortrait
+      value: 
+      objectReference: {fileID: 21300000, guid: 102d893cd54c1d44fba2fa0c7178babd, type: 3}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[1].characterPortrait
+      value: 
+      objectReference: {fileID: 351814884, guid: 89dc69995528e774c81b23a5c3d52b63, type: 3}
     - target: {fileID: 6463111244428396657, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.63253
