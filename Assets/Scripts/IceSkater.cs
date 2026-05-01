@@ -88,12 +88,13 @@ public class IceSkater : MonoBehaviour
 
     private void Stride(StrideLeg leg)
     {
+        // If the dialogue box is open, ignore the stride input!
+        if (DialogueManager.Instance != null && DialogueManager.Instance.dialoguePanel.activeInHierarchy) return;
+
         if (leg != lastLeg)
         {
-            // 1. What is our speed limit for the surface we are currently touching?
             float allowedSpeedLimit = isInFastIce ? (maxSpeed * fastIceMultiplier) : maxSpeed;
 
-            // 2. Only allow the player to accelerate if they are below that limit
             if (rb.linearVelocity.magnitude < allowedSpeedLimit)
             {
                 rb.AddForce(currentAimDirection * strideForce, ForceMode2D.Impulse);
@@ -174,6 +175,8 @@ public class IceSkater : MonoBehaviour
 
     private void HandleSteering()
     {
+        if (DialogueManager.Instance != null && DialogueManager.Instance.dialoguePanel.activeInHierarchy) return;
+
         if (Mouse.current == null) return;
 
         Vector2 mousePos = Mouse.current.position.ReadValue();

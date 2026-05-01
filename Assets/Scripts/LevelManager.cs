@@ -8,17 +8,24 @@ public class LevelManager : MonoBehaviour
     [Header("Level Settings")]
     public Transform respawnPoint;
 
-    [Header("Ending Cutscene")]
+    [Header("Cutscene")]
     public DialogueLine[] levelEndDialogue;
+    public DialogueLine[] levelStartDialogue;
 
     [Header("Level Complete UI")]
-    [Tooltip("Drag your LevelCompletePanel here")]
     public GameObject levelCompletePanel;
 
     private void Awake()
     {
         if (Instance == null) Instance = this;
         else Destroy(gameObject);
+    }
+    private void Start()
+    {
+        if (levelStartDialogue != null && levelStartDialogue.Length > 0)
+        {
+            DialogueManager.Instance.StartDialogue(levelStartDialogue);
+        }
     }
 
     public void RespawnPlayer(GameObject player)

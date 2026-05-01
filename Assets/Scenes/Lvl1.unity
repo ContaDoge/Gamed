@@ -162813,12 +162813,20 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelStartDialogue.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[0].text
       value: Hej
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[1].text
       value: "hvad s\xE5"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelStartDialogue.Array.data[0].text
+      value: Hey med dig
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[0].characterName
@@ -162833,6 +162841,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 3964546013637758091, guid: 8ac0b59a53d08c248aed93b62b2b8ab9, type: 3}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelStartDialogue.Array.data[0].characterName
+      value: Mark
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[0].characterPortrait
       value: 
       objectReference: {fileID: 21300000, guid: 102d893cd54c1d44fba2fa0c7178babd, type: 3}
@@ -162840,6 +162852,14 @@ PrefabInstance:
       propertyPath: levelEndDialogue.Array.data[1].characterPortrait
       value: 
       objectReference: {fileID: -1846317654, guid: 18942650abc828444a2e85cb20c95ae6, type: 3}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelStartDialogue.Array.data[0].backgroundImage
+      value: 
+      objectReference: {fileID: 3964546013637758091, guid: 8ac0b59a53d08c248aed93b62b2b8ab9, type: 3}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelStartDialogue.Array.data[0].characterPortrait
+      value: 
+      objectReference: {fileID: 21300000, guid: 102d893cd54c1d44fba2fa0c7178babd, type: 3}
     - target: {fileID: 6463111244428396657, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: m_LocalPosition.x
       value: 20.46042
