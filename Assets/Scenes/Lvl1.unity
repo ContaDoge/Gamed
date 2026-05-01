@@ -162672,7 +162672,7 @@ PrefabInstance:
       objectReference: {fileID: 1743083751}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.size
-      value: 0
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelStartDialogue.Array.size
@@ -162680,11 +162680,34 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[0].text
-      value: When the Winter hit, everyone fled east, to hide in the UCAMPs.
+      value: "Vilyem! You\u2019re back! How\u2019s the ice?\r\n"
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[1].text
-      value: "hvad s\xE5"
+      value: "Hey Tina! Ice is fine, and the weather is amazing. I swear it\u2019s
+        getting warmer again!\r\n"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[2].text
+      value: "Exactly - it\u2019s messing with the ice routes. Vik should\u2019ve
+        been here days ago. If he doesn\u2019t come with our supplies"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[3].text
+      value: 'Relax, we have more stockpiles than we know what to do with.
+
+        
+
+'
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[4].text
+      value: 'You say that now, but a single wrong decision now will be our death
+        down the line. '
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[5].text
+      value: "I\u2019m glad enough to be safe right now."
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelStartDialogue.Array.data[0].text
@@ -162701,28 +162724,72 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[0].characterName
-      value: 
+      value: Tina
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[1].characterName
-      value: Gilah
+      value: Vilyem
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[2].characterName
+      value: Max
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[3].characterName
+      value: Vilyem
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[4].characterName
+      value: Max
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[5].characterName
+      value: Vilyem
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[0].backgroundImage
       value: 
-      objectReference: {fileID: 3964546013637758091, guid: 8ac0b59a53d08c248aed93b62b2b8ab9, type: 3}
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[2].backgroundImage
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelStartDialogue.Array.data[0].characterName
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[0].portraitPosition
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[2].portraitPosition
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[0].characterPortrait
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 21300000, guid: c13bb5548bbe595448e8d0ee6d82bac3, type: 3}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[1].characterPortrait
       value: 
-      objectReference: {fileID: -1846317654, guid: 18942650abc828444a2e85cb20c95ae6, type: 3}
+      objectReference: {fileID: 21300000, guid: 7310619d3b5f711438f2ce40f6e4e5bd, type: 3}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[2].characterPortrait
+      value: 
+      objectReference: {fileID: 21300000, guid: 61be5951ab493d24cb1d4b858c22a18c, type: 3}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[3].characterPortrait
+      value: 
+      objectReference: {fileID: 21300000, guid: 7310619d3b5f711438f2ce40f6e4e5bd, type: 3}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[4].characterPortrait
+      value: 
+      objectReference: {fileID: 21300000, guid: 61be5951ab493d24cb1d4b858c22a18c, type: 3}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[5].characterPortrait
+      value: 
+      objectReference: {fileID: 21300000, guid: 6ea4b21fef3a17d499b1d7521d9cadae, type: 3}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelStartDialogue.Array.data[0].backgroundImage
       value: 
