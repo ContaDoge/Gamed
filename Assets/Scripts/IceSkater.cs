@@ -195,11 +195,11 @@ public class IceSkater : MonoBehaviour
     {
         if (DialogueManager.Instance != null && DialogueManager.Instance.dialoguePanel.activeInHierarchy) return;
 
-        if (Mouse.current == null) return;
+        if (Camera.main == null || Mouse.current == null) return;
 
         Vector2 mousePos = Mouse.current.position.ReadValue();
-        Vector2 screenCenter = new Vector2(Screen.width / 2f, Screen.height / 2f);
-        Vector2 targetDirection = (mousePos - screenCenter).normalized;
+        Vector2 playerScreenPos = Camera.main.WorldToScreenPoint(transform.position);
+        Vector2 targetDirection = (mousePos - playerScreenPos).normalized;
 
         if (targetDirection.sqrMagnitude > 0.01f)
         {
@@ -248,21 +248,17 @@ public class IceSkater : MonoBehaviour
             }
 
             if (activeIceTilemap != null && playerCollider != null)
-            {
-                // 1. Get the bottom-left and top-right corners of your player's physical collider
+            {  
                 Vector3Int minCell = activeIceTilemap.WorldToCell(playerCollider.bounds.min);
                 Vector3Int maxCell = activeIceTilemap.WorldToCell(playerCollider.bounds.max);
 
-                // 2. Loop through every single tile space that the player is touching
                 for (int x = minCell.x; x <= maxCell.x; x++)
                 {
                     for (int y = minCell.y; y <= maxCell.y; y++)
                     {
-                        // Get the exact coordinate we are currently checking in the loop
                         Vector3Int cellPos = new Vector3Int(x, y, minCell.z);
                         TileBase currentTile = activeIceTilemap.GetTile(cellPos);
 
-                        // Is it safe ice that hasn't started breaking yet?
                         if (currentTile != null && currentTile != animatedIceTile && currentTile != waterTile && !breakingTiles.Contains(cellPos))
                         {
                             StartCoroutine(BreakIceRoutine(activeIceTilemap, cellPos));
@@ -286,7 +282,7 @@ public class IceSkater : MonoBehaviour
         // 2. Find the exact center of this specific grid square
         Vector3 centerPosition = tilemap.GetCellCenterWorld(cellPos);
 
-        // 3. Spawn our invisible "Spike" prefab perfectly in the center of the water!
+        // 3. Spawn invisible "Spike" prefab perfectly in the center of the water!
         GameObject hazard = Instantiate(waterDeathPrefab, centerPosition, Quaternion.identity);
 
         // 4. Add it to a list so we remember to delete it if the player dies
