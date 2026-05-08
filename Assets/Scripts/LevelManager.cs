@@ -32,9 +32,19 @@ public class LevelManager : MonoBehaviour
     {
         if (respawnPoint != null)
         {
+            // Teleport the player
             player.transform.position = respawnPoint.position;
+
+            // Kill momentum
             Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
             if (rb != null) rb.linearVelocity = Vector2.zero;
+
+            // Reset the Ice
+            IceSkater skater = player.GetComponent<IceSkater>();
+            if (skater != null)
+            {
+                skater.ResetCrackedIce();
+            }
         }
     }
 

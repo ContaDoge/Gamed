@@ -1,5 +1,9 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Tilemaps;
+
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class IceSkater : MonoBehaviour
@@ -16,6 +20,19 @@ public class IceSkater : MonoBehaviour
     public float snowDrag = 4f;        // Heavy drag for snow
     public float fastIceDrag = 0.1f;   // Very slippery
     public float fastIceMultiplier = 1.5f; // Multiply max speed by this on fast ice
+
+    [Header("Cracking Ice Mechanics")]
+    public TileBase normalIceTile;
+    public TileBase animatedIceTile;
+    public TileBase waterTile;
+    public float iceBreakTime = 2.3f;
+
+    public GameObject waterDeathPrefab;
+    private List<GameObject> activeWaterHazards = new List<GameObject>();
+
+    private HashSet<Vector3Int> breakingTiles = new HashSet<Vector3Int>();
+    private Tilemap activeIceTilemap;
+    private Collider2D playerCollider;
 
     [Header("Advanced: Cruise Control & Braking")]
     [Range(0.5f, 1f)]
@@ -56,6 +73,7 @@ public class IceSkater : MonoBehaviour
         PlayerAnimator = GetComponent<Animator>();
 
         rb = GetComponent<Rigidbody2D>();
+        playerCollider = GetComponent<Collider2D>();
 
         rb.gravityScale = 0f;
         rb.linearDamping = iceDrag;
@@ -220,6 +238,61 @@ public class IceSkater : MonoBehaviour
         if (collision.CompareTag("FastIce")) isInFastIce = false;
     }
 
+    private void OnTriggerStay2D(Collider2D collision)
+    {
+        if (collision.CompareTag("CrackingIce"))
+        {
+            if (activeIceTilemap == null)
+            {
+                activeIceTilemap = collision.GetComponent<Tilemap>();
+            }
+
+            if (activeIceTilemap != null && playerCollider != null)
+            {
+                // 1. Get the bottom-left and top-right corners of your player's physical collider
+                Vector3Int minCell = activeIceTilemap.WorldToCell(playerCollider.bounds.min);
+                Vector3Int maxCell = activeIceTilemap.WorldToCell(playerCollider.bounds.max);
+
+                // 2. Loop through every single tile space that the player is touching
+                for (int x = minCell.x; x <= maxCell.x; x++)
+                {
+                    for (int y = minCell.y; y <= maxCell.y; y++)
+                    {
+                        // Get the exact coordinate we are currently checking in the loop
+                        Vector3Int cellPos = new Vector3Int(x, y, minCell.z);
+                        TileBase currentTile = activeIceTilemap.GetTile(cellPos);
+
+                        // Is it safe ice that hasn't started breaking yet?
+                        if (currentTile != null && currentTile != animatedIceTile && currentTile != waterTile && !breakingTiles.Contains(cellPos))
+                        {
+                            StartCoroutine(BreakIceRoutine(activeIceTilemap, cellPos));
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    private IEnumerator BreakIceRoutine(Tilemap tilemap, Vector3Int cellPos)
+    {
+        breakingTiles.Add(cellPos);
+        tilemap.SetTile(cellPos, animatedIceTile);
+
+        yield return new WaitForSeconds(iceBreakTime);
+
+        // 1. Visually change the tile to water
+        tilemap.SetTile(cellPos, waterTile);
+
+        // 2. Find the exact center of this specific grid square
+        Vector3 centerPosition = tilemap.GetCellCenterWorld(cellPos);
+
+        // 3. Spawn our invisible "Spike" prefab perfectly in the center of the water!
+        GameObject hazard = Instantiate(waterDeathPrefab, centerPosition, Quaternion.identity);
+
+        // 4. Add it to a list so we remember to delete it if the player dies
+        activeWaterHazards.Add(hazard);
+    }
+
     private void UpdateColor(Color newColor)
     {
         if (spriteRenderer != null && spriteRenderer.color != newColor)
@@ -228,6 +301,7 @@ public class IceSkater : MonoBehaviour
         }
     }
 
+#if UNITY_EDITOR
     private void OnDrawGizmosSelected()
     {
         Vector3 baseDirection = transform.up;
@@ -253,11 +327,36 @@ public class IceSkater : MonoBehaviour
             Gizmos.DrawRay(transform.position, rb.linearVelocity.normalized * 3.5f);
         }
     }
+#endif
 
     private void UpdateAnimator()
     {
         //tell the Animator where the player is looking -> Blend Tree is updated
         PlayerAnimator.SetFloat("lookX", currentAimDirection.x);
         PlayerAnimator.SetFloat("lookY", currentAimDirection.y);
+    }
+
+    public void ResetCrackedIce()
+    {
+        StopAllCoroutines();
+
+        if (activeIceTilemap != null)
+        {
+            foreach (Vector3Int cell in breakingTiles)
+            {
+                activeIceTilemap.SetTile(cell, normalIceTile);
+            }
+        }
+
+        breakingTiles.Clear();
+
+        foreach (GameObject hazard in activeWaterHazards)
+        {
+            if (hazard != null)
+            {
+                Destroy(hazard);
+            }
+        }
+        activeWaterHazards.Clear();
     }
 }

@@ -8,6 +8,7 @@ TagManager:
   - Snow
   - Ice
   - Spike
+  - CrackingIce
   layers:
   - Default
   - TransparentFX
