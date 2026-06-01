@@ -55,5 +55,8 @@ TagManager:
   - name: player
     uniqueID: 3039875051
     locked: 0
+  - name: UI
+    uniqueID: 427414287
+    locked: 0
   m_RenderingLayers:
   - Default

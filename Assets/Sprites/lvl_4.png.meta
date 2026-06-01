@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: cdf02c9aff240244cbf9858aec498ab2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1903302176078970856
+    second: lvl_4_0
+  - first:
+      213: 6424578589311260140
+    second: lvl_4_1
+  - first:
+      213: 8067589539725868354
+    second: lvl_4_2
+  - first:
+      213: -407595453997284429
+    second: lvl_4_3
+  - first:
+      213: 7802390368379497038
+    second: lvl_4_4
+  - first:
+      213: -4822904463810110288
+    second: lvl_4_5
+  - first:
+      213: -5604161670224136725
+    second: lvl_4_6
+  - first:
+      213: 9085323985177303112
+    second: lvl_4_7
+  - first:
+      213: 7273422151205936767
+    second: lvl_4_8
+  - first:
+      213: -6955693562563789721
+    second: lvl_4_9
+  - first:
+      213: -450978598841824896
+    second: lvl_4_10
+  - first:
+      213: 3166997905073620795
+    second: lvl_4_11
+  - first:
+      213: -2398340029609501579
+    second: lvl_4_12
+  - first:
+      213: 8804015783304714443
+    second: lvl_4_13
+  - first:
+      213: -1496809341255057844
+    second: lvl_4_14
+  - first:
+      213: 8074434058481712962
+    second: lvl_4_15
+  - first:
+      213: 1151407316775495055
+    second: lvl_4_16
+  - first:
+      213: 690893998338846349
+    second: lvl_4_17
+  - first:
+      213: 6259777621513774144
+    second: lvl_4_18
+  - first:
+      213: -851926828956372974
+    second: lvl_4_19
+  - first:
+      213: -2323246130643784306
+    second: lvl_4_20
+  - first:
+      213: 6500967668782545654
+    second: lvl_4_21
+  - first:
+      213: -814548740138816936
+    second: lvl_4_22
+  - first:
+      213: 6908995079446589830
+    second: lvl_4_23
+  - first:
+      213: -2252387556752372953
+    second: lvl_4_24
+  - first:
+      213: 3898816934388179882
+    second: lvl_4_25
+  - first:
+      213: 8243929663647597873
+    second: lvl_4_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lvl_4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 383
+        width: 144
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810c59641cc1695e0800000000000000
+      internalID: -1903302176078970856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_1
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 414
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce55a772030b82950800000000000000
+      internalID: 6424578589311260140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_2
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 386
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d740541f5d5ff60800000000000000
+      internalID: 8067589539725868354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_3
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 354
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b38d68181ee75af0800000000000000
+      internalID: -407595453997284429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_4
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 319
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a603283b8a74c60800000000000000
+      internalID: 7802390368379497038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_5
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 284
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bcd3f861f9911db0800000000000000
+      internalID: -4822904463810110288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_6
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 248
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be53e6e27a40a32b0800000000000000
+      internalID: -5604161670224136725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_7
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 231
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84854d5470e851e70800000000000000
+      internalID: 9085323985177303112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 226
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e561809e260f460800000000000000
+      internalID: 7273422151205936767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_9
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 212
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76cf9e4ce89687f90800000000000000
+      internalID: -6955693562563789721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_10
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 186
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089cabe8a5dcdb9f0800000000000000
+      internalID: -450978598841824896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_11
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 155
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37c150b0df63fb20800000000000000
+      internalID: 3166997905073620795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_12
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 127
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c9684337267bed0800000000000000
+      internalID: -2398340029609501579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_13
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 134
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc85fc095b52e2a70800000000000000
+      internalID: 8804015783304714443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_14
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 106
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e7106a5d34a3be0800000000000000
+      internalID: -1496809341255057844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_15
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 90
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f3e1afef62e0070800000000000000
+      internalID: 8074434058481712962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_16
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 101
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85603caade9aff00800000000000000
+      internalID: 1151407316775495055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_17
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 76
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8eaf645e6c869900800000000000000
+      internalID: 690893998338846349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_18
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 60
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044a44fb4923fd650800000000000000
+      internalID: 6259777621513774144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_19
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 70
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2103e6110195d24f0800000000000000
+      internalID: -851926828956372974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_20
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 38
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d2d2904fb22cfd0800000000000000
+      internalID: -2323246130643784306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_21
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 25
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa3512b6a3183a50800000000000000
+      internalID: 6500967668782545654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_22
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 33
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85aa8cb8c3422b4f0800000000000000
+      internalID: -814548740138816936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_23
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 40
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681f5595b6ea1ef50800000000000000
+      internalID: 6908995079446589830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_24
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 44
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bc3476379edb0e0800000000000000
+      internalID: -2252387556752372953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_25
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 0
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa32c7258516b1630800000000000000
+      internalID: 3898816934388179882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl_4_26
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 15
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1354503d952586270800000000000000
+      internalID: 8243929663647597873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lvl_4_0: -1903302176078970856
+      lvl_4_1: 6424578589311260140
+      lvl_4_10: -450978598841824896
+      lvl_4_11: 3166997905073620795
+      lvl_4_12: -2398340029609501579
+      lvl_4_13: 8804015783304714443
+      lvl_4_14: -1496809341255057844
+      lvl_4_15: 8074434058481712962
+      lvl_4_16: 1151407316775495055
+      lvl_4_17: 690893998338846349
+      lvl_4_18: 6259777621513774144
+      lvl_4_19: -851926828956372974
+      lvl_4_2: 8067589539725868354
+      lvl_4_20: -2323246130643784306
+      lvl_4_21: 6500967668782545654
+      lvl_4_22: -814548740138816936
+      lvl_4_23: 6908995079446589830
+      lvl_4_24: -2252387556752372953
+      lvl_4_25: 3898816934388179882
+      lvl_4_26: 8243929663647597873
+      lvl_4_3: -407595453997284429
+      lvl_4_4: 7802390368379497038
+      lvl_4_5: -4822904463810110288
+      lvl_4_6: -5604161670224136725
+      lvl_4_7: 9085323985177303112
+      lvl_4_8: 7273422151205936767
+      lvl_4_9: -6955693562563789721
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
