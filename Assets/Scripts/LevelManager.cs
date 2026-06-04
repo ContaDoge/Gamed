@@ -98,6 +98,24 @@ public class LevelManager : MonoBehaviour
         SceneManager.LoadScene(0);
     }
 
+    public void LoadLevelSelect()
+    {
+        SceneManager.LoadScene(1);
+    }
+
+    public void LoadLevel(int lvlNumber)
+    {
+        if (lvlNumber < 1 || lvlNumber > 4)
+        {
+            Debug.LogError($"Level Number {lvlNumber} invalid, cannot load scene.");
+            return;
+        }
+
+        int sceneListNumber = lvlNumber + 1;
+
+        SceneManager.LoadScene(sceneListNumber);
+    }
+
     public void QuitGame()
     {
         Application.Quit();

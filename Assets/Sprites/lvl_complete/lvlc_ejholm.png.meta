@@ -1,0 +1,1638 @@
+fileFormatVersion: 2
+guid: d00ba16e1cc48e049b59fd199bd990ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2040824370154179036
+    second: lvlc_ejholm_0
+  - first:
+      213: 4860293146703435120
+    second: lvlc_ejholm_1
+  - first:
+      213: 4111672594429149135
+    second: lvlc_ejholm_2
+  - first:
+      213: -6167276054156472908
+    second: lvlc_ejholm_3
+  - first:
+      213: -1565786522625511738
+    second: lvlc_ejholm_4
+  - first:
+      213: -3389534335776805583
+    second: lvlc_ejholm_5
+  - first:
+      213: -5065102068581682693
+    second: lvlc_ejholm_6
+  - first:
+      213: -221279126336618054
+    second: lvlc_ejholm_7
+  - first:
+      213: -4574084729460594990
+    second: lvlc_ejholm_8
+  - first:
+      213: -8288232155672408343
+    second: lvlc_ejholm_9
+  - first:
+      213: 4616774472828561103
+    second: lvlc_ejholm_10
+  - first:
+      213: 2604203541943147904
+    second: lvlc_ejholm_11
+  - first:
+      213: -86344915061610861
+    second: lvlc_ejholm_12
+  - first:
+      213: 8617513112176142451
+    second: lvlc_ejholm_13
+  - first:
+      213: 2819421051425645758
+    second: lvlc_ejholm_14
+  - first:
+      213: -8067454440967558819
+    second: lvlc_ejholm_15
+  - first:
+      213: -6175585450555117586
+    second: lvlc_ejholm_16
+  - first:
+      213: -3422963302398670703
+    second: lvlc_ejholm_17
+  - first:
+      213: -1602559898174315046
+    second: lvlc_ejholm_18
+  - first:
+      213: 4997322496888297071
+    second: lvlc_ejholm_19
+  - first:
+      213: 6827605142373785654
+    second: lvlc_ejholm_20
+  - first:
+      213: -6655368356170587957
+    second: lvlc_ejholm_21
+  - first:
+      213: 7603604600492539536
+    second: lvlc_ejholm_22
+  - first:
+      213: -2628958214888253112
+    second: lvlc_ejholm_23
+  - first:
+      213: 4017809272680262160
+    second: lvlc_ejholm_24
+  - first:
+      213: -3585176384958023654
+    second: lvlc_ejholm_25
+  - first:
+      213: -7042168819210690960
+    second: lvlc_ejholm_26
+  - first:
+      213: -2862589673651974362
+    second: lvlc_ejholm_27
+  - first:
+      213: 6487268611515630168
+    second: lvlc_ejholm_28
+  - first:
+      213: 7250267987839311635
+    second: lvlc_ejholm_29
+  - first:
+      213: 6228097004088754611
+    second: lvlc_ejholm_30
+  - first:
+      213: 4470327847507457361
+    second: lvlc_ejholm_31
+  - first:
+      213: -4587243018841835443
+    second: lvlc_ejholm_32
+  - first:
+      213: -2074547829348971488
+    second: lvlc_ejholm_33
+  - first:
+      213: -7626601810631077788
+    second: lvlc_ejholm_34
+  - first:
+      213: -4152186547455088743
+    second: lvlc_ejholm_35
+  - first:
+      213: 4447591746288406219
+    second: lvlc_ejholm_36
+  - first:
+      213: 5836064704047005237
+    second: lvlc_ejholm_37
+  - first:
+      213: -721360902042474748
+    second: lvlc_ejholm_38
+  - first:
+      213: -2895403059286017876
+    second: lvlc_ejholm_39
+  - first:
+      213: -7615291974551371144
+    second: lvlc_ejholm_40
+  - first:
+      213: 5098619463889377018
+    second: lvlc_ejholm_41
+  - first:
+      213: -2180779159172498205
+    second: lvlc_ejholm_42
+  - first:
+      213: -6356712625259487658
+    second: lvlc_ejholm_43
+  - first:
+      213: -283854584707905972
+    second: lvlc_ejholm_44
+  - first:
+      213: -1696434662524670638
+    second: lvlc_ejholm_45
+  - first:
+      213: 5074445795502963227
+    second: lvlc_ejholm_46
+  - first:
+      213: 3290934556109353161
+    second: lvlc_ejholm_47
+  - first:
+      213: 7741613797726211751
+    second: lvlc_ejholm_48
+  - first:
+      213: 68610915257835565
+    second: lvlc_ejholm_49
+  - first:
+      213: 3736632570716097203
+    second: lvlc_ejholm_50
+  - first:
+      213: -5792297351410788309
+    second: lvlc_ejholm_51
+  - first:
+      213: -587028524790817324
+    second: lvlc_ejholm_52
+  - first:
+      213: -8749944386651299483
+    second: lvlc_ejholm_53
+  - first:
+      213: -5137987124141151865
+    second: lvlc_ejholm_54
+  - first:
+      213: -2028753816650759873
+    second: lvlc_ejholm_55
+  - first:
+      213: 43181607906305185
+    second: lvlc_ejholm_56
+  - first:
+      213: 7384886839169415536
+    second: lvlc_ejholm_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lvlc_ejholm_0
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 311
+        width: 77
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd90000b3f6725c10800000000000000
+      internalID: 2040824370154179036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_1
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 307
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0751681bdda337340800000000000000
+      internalID: 4860293146703435120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_2
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 264
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf78a7a0789f0930800000000000000
+      internalID: 4111672594429149135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_3
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 253
+        width: 37
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd0b38ba1f696aa0800000000000000
+      internalID: -6167276054156472908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_4
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 176
+        width: 67
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ceefcc1475354ae0800000000000000
+      internalID: -1565786522625511738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_5
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 244
+        width: 42
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13da80aea74f5f0d0800000000000000
+      internalID: -3389534335776805583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_6
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 189
+        width: 58
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1b713318425b9b0800000000000000
+      internalID: -5065102068581682693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_7
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 190
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab14f769ecbddecf0800000000000000
+      internalID: -221279126336618054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_8
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 194
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d666ff4c269580c0800000000000000
+      internalID: -4574084729460594990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_9
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 206
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee0d2174c84afc80800000000000000
+      internalID: -8288232155672408343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_10
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 108
+        width: 10
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6a90d1ce3121040800000000000000
+      internalID: 4616774472828561103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_11
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 156
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08dd550e25df32420800000000000000
+      internalID: 2604203541943147904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_12
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 113
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3966799d1cd3dcef0800000000000000
+      internalID: -86344915061610861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_13
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 112
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378a78a948e879770800000000000000
+      internalID: 8617513112176142451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_14
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 111
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4eb722288902720800000000000000
+      internalID: 2819421051425645758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_15
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 110
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d592b7cdde4aa0090800000000000000
+      internalID: -8067454440967558819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_16
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 112
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef679b90c9eb4aa0800000000000000
+      internalID: -6175585450555117586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_17
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 116
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198445913013f70d0800000000000000
+      internalID: -3422963302398670703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_18
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 110
+        width: 56
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5a80a634092c9e0800000000000000
+      internalID: -1602559898174315046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_19
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 115
+        width: 47
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66581f755e0a5540800000000000000
+      internalID: 4997322496888297071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_20
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 115
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630e1d9e3b680ce50800000000000000
+      internalID: 6827605142373785654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_21
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 115
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0a311edb163a3a0800000000000000
+      internalID: -6655368356170587957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_22
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 116
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e32e8391e658960800000000000000
+      internalID: 7603604600492539536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_23
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8499d30be60148bd0800000000000000
+      internalID: -2628958214888253112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_24
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 111
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01aa0690f3022c730800000000000000
+      internalID: 4017809272680262160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_25
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 122
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18357da215ee3ec0800000000000000
+      internalID: -3585176384958023654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 59
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e5d9a15c0354e90800000000000000
+      internalID: -7042168819210690960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_27
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 61
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fc544cbd90648d0800000000000000
+      internalID: -2862589673651974362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_28
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 60
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8524eef5e68670a50800000000000000
+      internalID: 6487268611515630168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_29
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 59
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f5c8542502e9460800000000000000
+      internalID: 7250267987839311635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_30
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 61
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b182633a35ae6650800000000000000
+      internalID: 6228097004088754611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_31
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 54
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155f7341e7bc90e30800000000000000
+      internalID: 4470327847507457361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_32
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 54
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48ba8357c6d650c0800000000000000
+      internalID: -4587243018841835443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_33
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 52
+        width: 61
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cc81a9db9b533e0800000000000000
+      internalID: -2074547829348971488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_34
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 52
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460dbf98f0ed82690800000000000000
+      internalID: -7626601810631077788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_35
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 57
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997a8c595587066c0800000000000000
+      internalID: -4152186547455088743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_36
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 56
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bceca7ff02509bd30800000000000000
+      internalID: 4447591746288406219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_37
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 54
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ebae27dedddf050800000000000000
+      internalID: 5836064704047005237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_38
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 56
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40727eed4163df5f0800000000000000
+      internalID: -721360902042474748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_39
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 70
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca87da1124671d7d0800000000000000
+      internalID: -2895403059286017876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_40
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 86
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8728bf3fb4c015690800000000000000
+      internalID: -7615291974551371144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_41
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 52
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6d406836fe1c640800000000000000
+      internalID: 5098619463889377018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_42
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 35
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecb2f3b8e05cb1e0800000000000000
+      internalID: -2180779159172498205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_43
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 50
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65eda20fb8b68c7a0800000000000000
+      internalID: -6356712625259487658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_44
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 5
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c468e9652cb8f0cf0800000000000000
+      internalID: -283854584707905972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_45
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 5
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25dae8b99ad0578e0800000000000000
+      internalID: -1696434662524670638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_46
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 4
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1abde0c09d0c6640800000000000000
+      internalID: 5074445795502963227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_47
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0b4fbea8fbbad20800000000000000
+      internalID: 3290934556109353161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_48
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 3
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aecbb17bbcbf6b60800000000000000
+      internalID: 7741613797726211751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_49
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 0
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2068af8341c3f000800000000000000
+      internalID: 68610915257835565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_50
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 3
+        width: 12
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba00b9868f2bd330800000000000000
+      internalID: 3736632570716097203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_51
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 20
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2859bf6f30ad9fa0800000000000000
+      internalID: -5792297351410788309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_52
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 34
+        width: 38
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd52dabaa47ad7f0800000000000000
+      internalID: -587028524790817324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_53
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 34
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561e93580f3f19680800000000000000
+      internalID: -8749944386651299483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_54
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 0
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789290dcee332b8b0800000000000000
+      internalID: -5137987124141151865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_55
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 0
+        width: 41
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3140dd072b68d3e0800000000000000
+      internalID: -2028753816650759873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_56
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 0
+        width: 50
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4e5109179699000800000000000000
+      internalID: 43181607906305185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvlc_ejholm_57
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 3
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079762314736c7660800000000000000
+      internalID: 7384886839169415536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lvlc_ejholm_0: 2040824370154179036
+      lvlc_ejholm_1: 4860293146703435120
+      lvlc_ejholm_10: 4616774472828561103
+      lvlc_ejholm_11: 2604203541943147904
+      lvlc_ejholm_12: -86344915061610861
+      lvlc_ejholm_13: 8617513112176142451
+      lvlc_ejholm_14: 2819421051425645758
+      lvlc_ejholm_15: -8067454440967558819
+      lvlc_ejholm_16: -6175585450555117586
+      lvlc_ejholm_17: -3422963302398670703
+      lvlc_ejholm_18: -1602559898174315046
+      lvlc_ejholm_19: 4997322496888297071
+      lvlc_ejholm_2: 4111672594429149135
+      lvlc_ejholm_20: 6827605142373785654
+      lvlc_ejholm_21: -6655368356170587957
+      lvlc_ejholm_22: 7603604600492539536
+      lvlc_ejholm_23: -2628958214888253112
+      lvlc_ejholm_24: 4017809272680262160
+      lvlc_ejholm_25: -3585176384958023654
+      lvlc_ejholm_26: -7042168819210690960
+      lvlc_ejholm_27: -2862589673651974362
+      lvlc_ejholm_28: 6487268611515630168
+      lvlc_ejholm_29: 7250267987839311635
+      lvlc_ejholm_3: -6167276054156472908
+      lvlc_ejholm_30: 6228097004088754611
+      lvlc_ejholm_31: 4470327847507457361
+      lvlc_ejholm_32: -4587243018841835443
+      lvlc_ejholm_33: -2074547829348971488
+      lvlc_ejholm_34: -7626601810631077788
+      lvlc_ejholm_35: -4152186547455088743
+      lvlc_ejholm_36: 4447591746288406219
+      lvlc_ejholm_37: 5836064704047005237
+      lvlc_ejholm_38: -721360902042474748
+      lvlc_ejholm_39: -2895403059286017876
+      lvlc_ejholm_4: -1565786522625511738
+      lvlc_ejholm_40: -7615291974551371144
+      lvlc_ejholm_41: 5098619463889377018
+      lvlc_ejholm_42: -2180779159172498205
+      lvlc_ejholm_43: -6356712625259487658
+      lvlc_ejholm_44: -283854584707905972
+      lvlc_ejholm_45: -1696434662524670638
+      lvlc_ejholm_46: 5074445795502963227
+      lvlc_ejholm_47: 3290934556109353161
+      lvlc_ejholm_48: 7741613797726211751
+      lvlc_ejholm_49: 68610915257835565
+      lvlc_ejholm_5: -3389534335776805583
+      lvlc_ejholm_50: 3736632570716097203
+      lvlc_ejholm_51: -5792297351410788309
+      lvlc_ejholm_52: -587028524790817324
+      lvlc_ejholm_53: -8749944386651299483
+      lvlc_ejholm_54: -5137987124141151865
+      lvlc_ejholm_55: -2028753816650759873
+      lvlc_ejholm_56: 43181607906305185
+      lvlc_ejholm_57: 7384886839169415536
+      lvlc_ejholm_6: -5065102068581682693
+      lvlc_ejholm_7: -221279126336618054
+      lvlc_ejholm_8: -4574084729460594990
+      lvlc_ejholm_9: -8288232155672408343
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
