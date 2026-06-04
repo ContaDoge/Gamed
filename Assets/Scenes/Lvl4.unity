@@ -3127,6 +3127,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+--- !u!1 &465493819 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4384135968152699723, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+  m_PrefabInstance: {fileID: 465493818}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &846144680
 GameObject:
   m_ObjectHideFlags: 0
@@ -68191,6 +68196,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LevelManager
       objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: overlays
+      value: 
+      objectReference: {fileID: 465493819}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -208801,7 +208810,7 @@ Tilemap:
       - {fileID: -555712450, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
       - {fileID: -1624763737, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
       - {fileID: 126299211, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 34, y: 107, z: 0}

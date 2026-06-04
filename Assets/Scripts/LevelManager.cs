@@ -7,6 +7,7 @@ public class LevelManager : MonoBehaviour
 
     [Header("Level Settings")]
     public Transform respawnPoint;
+    public GameObject overlays;
 
     [Header("Cutscene")]
     public DialogueLine[] levelEndDialogue;
