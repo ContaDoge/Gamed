@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 681b91681e3e46c4db8f9a2cbb034c85
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4059107862793829109
+    second: snow_big_0
+  - first:
+      213: -6727523627488230128
+    second: snow_big_1
+  - first:
+      213: -275615467264117684
+    second: snow_big_2
+  - first:
+      213: 2036216870765017825
+    second: snow_big_3
+  - first:
+      213: -7577330476279482282
+    second: snow_big_4
+  - first:
+      213: -8129198489711877558
+    second: snow_big_5
+  - first:
+      213: 4405096326240275497
+    second: snow_big_6
+  - first:
+      213: -1270520314152686323
+    second: snow_big_7
+  - first:
+      213: 6914119573899421724
+    second: snow_big_8
+  - first:
+      213: -280883532632186367
+    second: snow_big_9
+  - first:
+      213: -2095223731689263722
+    second: snow_big_10
+  - first:
+      213: 7930108314705275842
+    second: snow_big_11
+  - first:
+      213: 6841724225778049929
+    second: snow_big_12
+  - first:
+      213: -5386948792182185418
+    second: snow_big_13
+  - first:
+      213: -868245212284623432
+    second: snow_big_14
+  - first:
+      213: 4781326058295347945
+    second: snow_big_15
+  - first:
+      213: -5214695498920334988
+    second: snow_big_16
+  - first:
+      213: 2483411989405378047
+    second: snow_big_17
+  - first:
+      213: 9073588991229112508
+    second: snow_big_18
+  - first:
+      213: -6762943035673619213
+    second: snow_big_19
+  - first:
+      213: 1916671518528141341
+    second: snow_big_20
+  - first:
+      213: 5457951278312818240
+    second: snow_big_21
+  - first:
+      213: -4001804070251546677
+    second: snow_big_22
+  - first:
+      213: -7775373406245404121
+    second: snow_big_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 0
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: snow_big_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 264
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa32da5819d45830800000000000000
+      internalID: 4059107862793829109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_1
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 305
+        width: 46
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015448d97e803a2a0800000000000000
+      internalID: -6727523627488230128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_2
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 285
+        width: 58
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c447e1b5131dc2cf0800000000000000
+      internalID: -275615467264117684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_3
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 255
+        width: 65
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea3b93a478124c10800000000000000
+      internalID: 2036216870765017825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_4
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 219
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658be97041ae7d690800000000000000
+      internalID: -7577330476279482282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_5
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 164
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42e4104b094f2f80800000000000000
+      internalID: -8129198489711877558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_6
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 205
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c0eeef4cb022d30800000000000000
+      internalID: 4405096326240275497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_7
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 215
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0de20b71843e5ee0800000000000000
+      internalID: -1270520314152686323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_8
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 199
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18a9d0be13e3ff50800000000000000
+      internalID: 6914119573899421724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_9
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 225
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102a33e4ae91a1cf0800000000000000
+      internalID: -280883532632186367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_10
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 185
+        width: 18
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d61b3fd154ce2e0800000000000000
+      internalID: -2095223731689263722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_11
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 155
+        width: 65
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb21682f776d0e60800000000000000
+      internalID: 7930108314705275842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 119
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9836fa03fefa2fe50800000000000000
+      internalID: 6841724225778049929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_13
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 64
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632e2c26d96bd35b0800000000000000
+      internalID: -5386948792182185418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_14
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 105
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b567df549f53f3f0800000000000000
+      internalID: -868245212284623432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_15
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 115
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea430ca7beaa5240800000000000000
+      internalID: 4781326058295347945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_16
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 99
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4796607821ea1a7b0800000000000000
+      internalID: -5214695498920334988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_17
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 125
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff52473fb0ad67220800000000000000
+      internalID: 2483411989405378047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_18
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 85
+        width: 18
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb03b141d1ddbed70800000000000000
+      internalID: 9073588991229112508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_19
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 55
+        width: 65
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4d87204233522a0800000000000000
+      internalID: -6762943035673619213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_20
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 22
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d187af45792699a10800000000000000
+      internalID: 1916671518528141341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_21
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 27
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046893925c98ebb40800000000000000
+      internalID: 5457951278312818240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_22
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 15
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7b1fb866cb678c0800000000000000
+      internalID: -4001804070251546677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow_big_23
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 27
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72249bc2513581490800000000000000
+      internalID: -7775373406245404121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      snow_big_0: 4059107862793829109
+      snow_big_1: -6727523627488230128
+      snow_big_10: -2095223731689263722
+      snow_big_11: 7930108314705275842
+      snow_big_12: 6841724225778049929
+      snow_big_13: -5386948792182185418
+      snow_big_14: -868245212284623432
+      snow_big_15: 4781326058295347945
+      snow_big_16: -5214695498920334988
+      snow_big_17: 2483411989405378047
+      snow_big_18: 9073588991229112508
+      snow_big_19: -6762943035673619213
+      snow_big_2: -275615467264117684
+      snow_big_20: 1916671518528141341
+      snow_big_21: 5457951278312818240
+      snow_big_22: -4001804070251546677
+      snow_big_23: -7775373406245404121
+      snow_big_3: 2036216870765017825
+      snow_big_4: -7577330476279482282
+      snow_big_5: -8129198489711877558
+      snow_big_6: 4405096326240275497
+      snow_big_7: -1270520314152686323
+      snow_big_8: 6914119573899421724
+      snow_big_9: -280883532632186367
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
