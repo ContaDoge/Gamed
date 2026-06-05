@@ -1,0 +1,6682 @@
+fileFormatVersion: 2
+guid: 15062d5fe56b54a468ff87d43c604e23
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4345146951606931984
+    second: heavy_slush_0
+  - first:
+      213: 1576319340848818580
+    second: heavy_slush_1
+  - first:
+      213: -8276695571025427514
+    second: heavy_slush_2
+  - first:
+      213: -8127917057512315888
+    second: heavy_slush_3
+  - first:
+      213: -5037376523940262307
+    second: heavy_slush_4
+  - first:
+      213: -8920486148061110758
+    second: heavy_slush_5
+  - first:
+      213: -2320277909961423283
+    second: heavy_slush_6
+  - first:
+      213: 5230398650074346337
+    second: heavy_slush_7
+  - first:
+      213: 9046321783738357891
+    second: heavy_slush_8
+  - first:
+      213: 869549042058251649
+    second: heavy_slush_9
+  - first:
+      213: 608536767738861243
+    second: heavy_slush_10
+  - first:
+      213: -3925649661075943007
+    second: heavy_slush_11
+  - first:
+      213: 7276489592150061490
+    second: heavy_slush_12
+  - first:
+      213: -1427218235720576336
+    second: heavy_slush_13
+  - first:
+      213: -2336893205983784659
+    second: heavy_slush_14
+  - first:
+      213: -3571329217770626841
+    second: heavy_slush_15
+  - first:
+      213: -9140171167361718091
+    second: heavy_slush_16
+  - first:
+      213: 5398225601843478022
+    second: heavy_slush_17
+  - first:
+      213: 8570365601826161223
+    second: heavy_slush_18
+  - first:
+      213: -7578260607480967694
+    second: heavy_slush_19
+  - first:
+      213: 3410401623892932394
+    second: heavy_slush_20
+  - first:
+      213: 3998603704270463730
+    second: heavy_slush_21
+  - first:
+      213: -2636996944373338280
+    second: heavy_slush_22
+  - first:
+      213: 3336243339536092711
+    second: heavy_slush_23
+  - first:
+      213: -5702145225577555251
+    second: heavy_slush_24
+  - first:
+      213: 7034101773043606853
+    second: heavy_slush_25
+  - first:
+      213: -6704144033721563520
+    second: heavy_slush_26
+  - first:
+      213: 688537752685289876
+    second: heavy_slush_27
+  - first:
+      213: -410837967767373430
+    second: heavy_slush_28
+  - first:
+      213: 6461165447746124634
+    second: heavy_slush_29
+  - first:
+      213: -2007798721911339572
+    second: heavy_slush_30
+  - first:
+      213: 7344038449439435181
+    second: heavy_slush_31
+  - first:
+      213: 6918597530066718259
+    second: heavy_slush_32
+  - first:
+      213: -2602591521439454925
+    second: heavy_slush_33
+  - first:
+      213: 7926197365928581146
+    second: heavy_slush_34
+  - first:
+      213: 397682259090774467
+    second: heavy_slush_35
+  - first:
+      213: 953421862578885938
+    second: heavy_slush_36
+  - first:
+      213: -4226821257089263770
+    second: heavy_slush_37
+  - first:
+      213: -6799644977875953803
+    second: heavy_slush_38
+  - first:
+      213: 1453933040218396830
+    second: heavy_slush_39
+  - first:
+      213: -5182501103802847694
+    second: heavy_slush_40
+  - first:
+      213: -2960722100668241772
+    second: heavy_slush_41
+  - first:
+      213: -5976644017907542262
+    second: heavy_slush_42
+  - first:
+      213: 1415744406809238131
+    second: heavy_slush_43
+  - first:
+      213: -3543873011483976906
+    second: heavy_slush_44
+  - first:
+      213: 668844441702619068
+    second: heavy_slush_45
+  - first:
+      213: -8532052547090553638
+    second: heavy_slush_46
+  - first:
+      213: 6996965606602338230
+    second: heavy_slush_47
+  - first:
+      213: 4834054618353951915
+    second: heavy_slush_48
+  - first:
+      213: -3738365961088138792
+    second: heavy_slush_49
+  - first:
+      213: 1312813929646126285
+    second: heavy_slush_50
+  - first:
+      213: 4734425925630377333
+    second: heavy_slush_51
+  - first:
+      213: 156198772013529399
+    second: heavy_slush_52
+  - first:
+      213: -9041794053162202124
+    second: heavy_slush_53
+  - first:
+      213: -2380287505116348000
+    second: heavy_slush_54
+  - first:
+      213: -8528303668996002017
+    second: heavy_slush_55
+  - first:
+      213: -8899045501968318818
+    second: heavy_slush_56
+  - first:
+      213: -5241327275815407045
+    second: heavy_slush_57
+  - first:
+      213: 8416664826811341886
+    second: heavy_slush_58
+  - first:
+      213: -7902834798671892234
+    second: heavy_slush_59
+  - first:
+      213: -7884185690591421452
+    second: heavy_slush_60
+  - first:
+      213: -4545616922066893599
+    second: heavy_slush_61
+  - first:
+      213: 9051157750342036541
+    second: heavy_slush_62
+  - first:
+      213: 5432741976217252040
+    second: heavy_slush_63
+  - first:
+      213: -4129334413712605527
+    second: heavy_slush_64
+  - first:
+      213: -1114581385659831272
+    second: heavy_slush_65
+  - first:
+      213: 7354436937546157431
+    second: heavy_slush_66
+  - first:
+      213: 2987516877703241287
+    second: heavy_slush_67
+  - first:
+      213: -2313274993212270241
+    second: heavy_slush_68
+  - first:
+      213: -178065534285266329
+    second: heavy_slush_69
+  - first:
+      213: 3419276572565019912
+    second: heavy_slush_70
+  - first:
+      213: -3650540792119881553
+    second: heavy_slush_71
+  - first:
+      213: -1825285999329255998
+    second: heavy_slush_72
+  - first:
+      213: -7792667666032573656
+    second: heavy_slush_73
+  - first:
+      213: -6174257501976791292
+    second: heavy_slush_74
+  - first:
+      213: 2250445838164304905
+    second: heavy_slush_75
+  - first:
+      213: -4866067341624444579
+    second: heavy_slush_76
+  - first:
+      213: -5901533283237868618
+    second: heavy_slush_77
+  - first:
+      213: 7296887741625336825
+    second: heavy_slush_78
+  - first:
+      213: 5675213208677772117
+    second: heavy_slush_79
+  - first:
+      213: -8134048091819800228
+    second: heavy_slush_80
+  - first:
+      213: -3203175667737831385
+    second: heavy_slush_81
+  - first:
+      213: -7903123833859702532
+    second: heavy_slush_82
+  - first:
+      213: 9022429276641329132
+    second: heavy_slush_83
+  - first:
+      213: 546823884557856492
+    second: heavy_slush_84
+  - first:
+      213: -8753054530179318784
+    second: heavy_slush_85
+  - first:
+      213: 2080944923634888415
+    second: heavy_slush_86
+  - first:
+      213: -956781065088381502
+    second: heavy_slush_87
+  - first:
+      213: -7687307595575874693
+    second: heavy_slush_88
+  - first:
+      213: 8358413596045060467
+    second: heavy_slush_89
+  - first:
+      213: 3255649548160239135
+    second: heavy_slush_90
+  - first:
+      213: -1596458967671302433
+    second: heavy_slush_91
+  - first:
+      213: 7713491588438374280
+    second: heavy_slush_92
+  - first:
+      213: -5628036916631618967
+    second: heavy_slush_93
+  - first:
+      213: 4432449217695840694
+    second: heavy_slush_94
+  - first:
+      213: -71157235800285673
+    second: heavy_slush_95
+  - first:
+      213: -8791565848117040467
+    second: heavy_slush_96
+  - first:
+      213: 7794094371315107676
+    second: heavy_slush_97
+  - first:
+      213: -3858251982592953039
+    second: heavy_slush_98
+  - first:
+      213: -5313692501524938847
+    second: heavy_slush_99
+  - first:
+      213: 3123220421603336088
+    second: heavy_slush_100
+  - first:
+      213: 8545682477656316269
+    second: heavy_slush_101
+  - first:
+      213: 989801665669434330
+    second: heavy_slush_102
+  - first:
+      213: 6594422306631673820
+    second: heavy_slush_103
+  - first:
+      213: -8906789049568299161
+    second: heavy_slush_104
+  - first:
+      213: -6125161708941399152
+    second: heavy_slush_105
+  - first:
+      213: 3203454516225134688
+    second: heavy_slush_106
+  - first:
+      213: 23391296526865941
+    second: heavy_slush_107
+  - first:
+      213: 1607534105637353253
+    second: heavy_slush_108
+  - first:
+      213: -4593295624549541878
+    second: heavy_slush_109
+  - first:
+      213: 2220495147004033416
+    second: heavy_slush_110
+  - first:
+      213: 6735785599412099812
+    second: heavy_slush_111
+  - first:
+      213: 7432546136459782721
+    second: heavy_slush_112
+  - first:
+      213: -1652353844130712253
+    second: heavy_slush_113
+  - first:
+      213: 4617474068369390106
+    second: heavy_slush_114
+  - first:
+      213: 8317392960102495768
+    second: heavy_slush_115
+  - first:
+      213: -6579801101312633019
+    second: heavy_slush_116
+  - first:
+      213: -5055192678306792929
+    second: heavy_slush_117
+  - first:
+      213: -6426917468887624143
+    second: heavy_slush_118
+  - first:
+      213: -1059254758275921158
+    second: heavy_slush_119
+  - first:
+      213: 280799241299810852
+    second: heavy_slush_120
+  - first:
+      213: 3022264548157875398
+    second: heavy_slush_121
+  - first:
+      213: -7496385306137276715
+    second: heavy_slush_122
+  - first:
+      213: -4790056251184642338
+    second: heavy_slush_123
+  - first:
+      213: 2376143617350379863
+    second: heavy_slush_124
+  - first:
+      213: -5739374331575645161
+    second: heavy_slush_125
+  - first:
+      213: 8425198723231563367
+    second: heavy_slush_126
+  - first:
+      213: 692655311076301875
+    second: heavy_slush_127
+  - first:
+      213: -2623956347063796953
+    second: heavy_slush_128
+  - first:
+      213: -2427442180559879603
+    second: heavy_slush_129
+  - first:
+      213: -1028415303377433873
+    second: heavy_slush_130
+  - first:
+      213: -1728095837712184881
+    second: heavy_slush_131
+  - first:
+      213: -1890458123287019749
+    second: heavy_slush_132
+  - first:
+      213: -7301454484299905602
+    second: heavy_slush_133
+  - first:
+      213: -1416569555513724081
+    second: heavy_slush_134
+  - first:
+      213: -8744543547387724157
+    second: heavy_slush_135
+  - first:
+      213: -5520127800149146888
+    second: heavy_slush_136
+  - first:
+      213: -1846505464877844491
+    second: heavy_slush_137
+  - first:
+      213: 4122329624110211801
+    second: heavy_slush_138
+  - first:
+      213: -1358606566074550715
+    second: heavy_slush_139
+  - first:
+      213: 3440766804427401673
+    second: heavy_slush_140
+  - first:
+      213: 6526936324524302135
+    second: heavy_slush_141
+  - first:
+      213: 2411552508627983248
+    second: heavy_slush_142
+  - first:
+      213: -3448114246321627363
+    second: heavy_slush_143
+  - first:
+      213: 8723588693891568880
+    second: heavy_slush_144
+  - first:
+      213: -7568592918152752811
+    second: heavy_slush_145
+  - first:
+      213: 7252320144751094373
+    second: heavy_slush_146
+  - first:
+      213: 3674397551886129124
+    second: heavy_slush_147
+  - first:
+      213: -4737228851664300897
+    second: heavy_slush_148
+  - first:
+      213: 5241528008977599504
+    second: heavy_slush_149
+  - first:
+      213: -8460058064863005675
+    second: heavy_slush_150
+  - first:
+      213: 3950499611072123273
+    second: heavy_slush_151
+  - first:
+      213: -6633425606724012177
+    second: heavy_slush_152
+  - first:
+      213: -4794149802781653965
+    second: heavy_slush_153
+  - first:
+      213: 39036993596199837
+    second: heavy_slush_154
+  - first:
+      213: -7496785842964127459
+    second: heavy_slush_155
+  - first:
+      213: -476594255406123627
+    second: heavy_slush_156
+  - first:
+      213: -9044210090740286311
+    second: heavy_slush_157
+  - first:
+      213: 6853021676908482147
+    second: heavy_slush_158
+  - first:
+      213: -7395798108024136782
+    second: heavy_slush_159
+  - first:
+      213: -790205229452740791
+    second: heavy_slush_160
+  - first:
+      213: 1607203443446423291
+    second: heavy_slush_161
+  - first:
+      213: -3645155997023085623
+    second: heavy_slush_162
+  - first:
+      213: 9043871222019602092
+    second: heavy_slush_163
+  - first:
+      213: -4600986016768212475
+    second: heavy_slush_164
+  - first:
+      213: 3331962993360768942
+    second: heavy_slush_165
+  - first:
+      213: -7455642493562004420
+    second: heavy_slush_166
+  - first:
+      213: -8629237105966398644
+    second: heavy_slush_167
+  - first:
+      213: -6281261651124595462
+    second: heavy_slush_168
+  - first:
+      213: 5502510180494562999
+    second: heavy_slush_169
+  - first:
+      213: -5008935485967708482
+    second: heavy_slush_170
+  - first:
+      213: -589966707188255720
+    second: heavy_slush_171
+  - first:
+      213: 3424812664190804362
+    second: heavy_slush_172
+  - first:
+      213: 4273002634036655168
+    second: heavy_slush_173
+  - first:
+      213: -4242601093001581775
+    second: heavy_slush_174
+  - first:
+      213: -7472429641055140144
+    second: heavy_slush_175
+  - first:
+      213: -7830157504532791364
+    second: heavy_slush_176
+  - first:
+      213: 3545098846937476013
+    second: heavy_slush_177
+  - first:
+      213: -8208031084285535053
+    second: heavy_slush_178
+  - first:
+      213: -246540725780114949
+    second: heavy_slush_179
+  - first:
+      213: 9046405923987799476
+    second: heavy_slush_180
+  - first:
+      213: -1810680732548625111
+    second: heavy_slush_181
+  - first:
+      213: 7133856857802044027
+    second: heavy_slush_182
+  - first:
+      213: 2615233916046199309
+    second: heavy_slush_183
+  - first:
+      213: 6480328393377707349
+    second: heavy_slush_184
+  - first:
+      213: 3192844851710247959
+    second: heavy_slush_185
+  - first:
+      213: -680688007873250767
+    second: heavy_slush_186
+  - first:
+      213: -7142263043441205781
+    second: heavy_slush_187
+  - first:
+      213: 135698178308211523
+    second: heavy_slush_188
+  - first:
+      213: -6374768852568807085
+    second: heavy_slush_189
+  - first:
+      213: 214332083157076496
+    second: heavy_slush_190
+  - first:
+      213: -6673989315434008702
+    second: heavy_slush_191
+  - first:
+      213: -3330403733737475239
+    second: heavy_slush_192
+  - first:
+      213: -275901940888571500
+    second: heavy_slush_193
+  - first:
+      213: -2462171408627226310
+    second: heavy_slush_194
+  - first:
+      213: 2508820072070513775
+    second: heavy_slush_195
+  - first:
+      213: 6265826825953785426
+    second: heavy_slush_196
+  - first:
+      213: -2444302522843698154
+    second: heavy_slush_197
+  - first:
+      213: -3482722310015764340
+    second: heavy_slush_198
+  - first:
+      213: -7790029694783385377
+    second: heavy_slush_199
+  - first:
+      213: -2387102080653928724
+    second: heavy_slush_200
+  - first:
+      213: 7011392856598023898
+    second: heavy_slush_201
+  - first:
+      213: 6952453388948627933
+    second: heavy_slush_202
+  - first:
+      213: -2296277641746908624
+    second: heavy_slush_203
+  - first:
+      213: 7191013919066573100
+    second: heavy_slush_204
+  - first:
+      213: 8625574906041304737
+    second: heavy_slush_205
+  - first:
+      213: -1273375997827216220
+    second: heavy_slush_206
+  - first:
+      213: -7099440555353025186
+    second: heavy_slush_207
+  - first:
+      213: 7355327946366678144
+    second: heavy_slush_208
+  - first:
+      213: 3615715844804896722
+    second: heavy_slush_209
+  - first:
+      213: 6541627761630378278
+    second: heavy_slush_210
+  - first:
+      213: -2447016679720977197
+    second: heavy_slush_211
+  - first:
+      213: 4126610299093801493
+    second: heavy_slush_212
+  - first:
+      213: -150878748365772807
+    second: heavy_slush_213
+  - first:
+      213: -6327343094587910174
+    second: heavy_slush_214
+  - first:
+      213: -5712544921069729584
+    second: heavy_slush_215
+  - first:
+      213: 2014076064050217440
+    second: heavy_slush_216
+  - first:
+      213: 6427890818166407027
+    second: heavy_slush_217
+  - first:
+      213: -4553609128443024941
+    second: heavy_slush_218
+  - first:
+      213: 3688750163855577329
+    second: heavy_slush_219
+  - first:
+      213: -8555137633652183096
+    second: heavy_slush_220
+  - first:
+      213: 770985050883550336
+    second: heavy_slush_221
+  - first:
+      213: 3092615219738202311
+    second: heavy_slush_222
+  - first:
+      213: -716660090158084695
+    second: heavy_slush_223
+  - first:
+      213: -2723761618065910985
+    second: heavy_slush_224
+  - first:
+      213: 4134181760342347782
+    second: heavy_slush_225
+  - first:
+      213: 5099129586297144838
+    second: heavy_slush_226
+  - first:
+      213: 6982984236581752215
+    second: heavy_slush_227
+  - first:
+      213: -5551612462749188846
+    second: heavy_slush_228
+  - first:
+      213: 8180917966134560517
+    second: heavy_slush_229
+  - first:
+      213: -8102676030272536636
+    second: heavy_slush_230
+  - first:
+      213: 5276627945830227499
+    second: heavy_slush_231
+  - first:
+      213: -7302509643961405009
+    second: heavy_slush_232
+  - first:
+      213: 6216469939089110997
+    second: heavy_slush_233
+  - first:
+      213: -3195977326097894170
+    second: heavy_slush_234
+  - first:
+      213: -9179702829923946880
+    second: heavy_slush_235
+  - first:
+      213: 5302407034269148793
+    second: heavy_slush_236
+  - first:
+      213: -6561988994439195008
+    second: heavy_slush_237
+  - first:
+      213: 2335274066828458899
+    second: heavy_slush_238
+  - first:
+      213: 4508110612532772122
+    second: heavy_slush_239
+  - first:
+      213: 5747246709806476936
+    second: heavy_slush_240
+  - first:
+      213: -2491254660026913465
+    second: heavy_slush_241
+  - first:
+      213: 7481627635548941471
+    second: heavy_slush_242
+  - first:
+      213: -9027413479298999837
+    second: heavy_slush_243
+  - first:
+      213: -3785002163197742463
+    second: heavy_slush_244
+  - first:
+      213: -194863953759507335
+    second: heavy_slush_245
+  - first:
+      213: 9119787952260020903
+    second: heavy_slush_246
+  - first:
+      213: 1419261894629130369
+    second: heavy_slush_247
+  - first:
+      213: -959852527398535428
+    second: heavy_slush_248
+  - first:
+      213: -1348168539917704150
+    second: heavy_slush_249
+  - first:
+      213: 3770789878384462330
+    second: heavy_slush_250
+  - first:
+      213: 3518152953720719929
+    second: heavy_slush_251
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: heavy_slush_0
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1940
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012176381201d4c30800000000000000
+      internalID: 4345146951606931984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_1
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1861
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4992fdbb61630e510800000000000000
+      internalID: 1576319340848818580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_2
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1924
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c30bfeda35432d80800000000000000
+      internalID: -8276695571025427514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_3
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1979
+        width: 67
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014e32fef76d33f80800000000000000
+      internalID: -8127917057512315888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_4
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1960
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e06aa9db4a71ab0800000000000000
+      internalID: -5037376523940262307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_5
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 1882
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e56017c11143480800000000000000
+      internalID: -8920486148061110758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_6
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1953
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d464094c887bccfd0800000000000000
+      internalID: -2320277909961423283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_7
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 2008
+        width: 66
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1633d534cdb169840800000000000000
+      internalID: 5230398650074346337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_8
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 1887
+        width: 65
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3885a9b9bbdfa8d70800000000000000
+      internalID: 9046321783738357891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_9
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1755
+        width: 173
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dc9a62f32411c00800000000000000
+      internalID: 869549042058251649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_10
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1900
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6d6d157f4f17800800000000000000
+      internalID: 608536767738861243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_11
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 1939
+        width: 67
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a19fe6ae6a4589c0800000000000000
+      internalID: -3925649661075943007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_12
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 1920
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b17ee74bb84bf460800000000000000
+      internalID: 7276489592150061490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_13
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 1913
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b25aea8390813ce0800000000000000
+      internalID: -1427218235720576336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_14
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 1968
+        width: 66
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d211053b200b19fd0800000000000000
+      internalID: -2336893205983784659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1840
+        width: 11
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0eec68ff6107ec0800000000000000
+      internalID: -3571329217770626841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_16
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1722
+        width: 97
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8232fffb6972180800000000000000
+      internalID: -9140171167361718091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_17
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 1778
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ebc4775995aea40800000000000000
+      internalID: 5398225601843478022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_18
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1759
+        width: 68
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742431c6b1e00f670800000000000000
+      internalID: 8570365601826161223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_19
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1858
+        width: 63
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdc2cbf02c94d690800000000000000
+      internalID: -7578260607480967694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_20
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1811
+        width: 63
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27bd85353e245f20800000000000000
+      internalID: 3410401623892932394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_21
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1825
+        width: 39
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f22a9e22e4ed7730800000000000000
+      internalID: 3998603704270463730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_22
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 1681
+        width: 65
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f26d02041876bd0800000000000000
+      internalID: -2636996944373338280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_23
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1844
+        width: 66
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ecf4124a7bc4e20800000000000000
+      internalID: 3336243339536092711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_24
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1840
+        width: 83
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca92cbe029edd0b0800000000000000
+      internalID: -5702145225577555251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_25
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 1682
+        width: 97
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545a5385b462e9160800000000000000
+      internalID: 7034101773043606853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_26
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 1738
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086c8fa758816f2a0800000000000000
+      internalID: -6704144033721563520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_27
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 1821
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491a043207d2e8900800000000000000
+      internalID: 688537752685289876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_28
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 1884
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a897bf68b096c4af0800000000000000
+      internalID: -410837967767373430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_29
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 1719
+        width: 68
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b7fe3fdbbaaa950800000000000000
+      internalID: 6461165447746124634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_30
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1818
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5cdff33bdd224e0800000000000000
+      internalID: -2007798721911339572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_31
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1771
+        width: 63
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9e5a33f044be560800000000000000
+      internalID: 7344038449439435181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_32
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 1785
+        width: 39
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e858b1ccbc30060800000000000000
+      internalID: 6918597530066718259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_33
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1842
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3396825ecccb1ebd0800000000000000
+      internalID: -2602591521439454925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_34
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 1804
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a185fcf62828ffd60800000000000000
+      internalID: 7926197365928581146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_35
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 1847
+        width: 65
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9949a58e9d48500800000000000000
+      internalID: 397682259090774467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1637
+        width: 19
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2351b10f12c3b3d00800000000000000
+      internalID: 953421862578885938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_37
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1474
+        width: 136
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667df1a16705755c0800000000000000
+      internalID: -4226821257089263770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_38
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 1656
+        width: 64
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5775fee2beec2a1a0800000000000000
+      internalID: -6799644977875953803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_39
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1609
+        width: 79
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98db6595686d2410800000000000000
+      internalID: 1453933040218396830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_40
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1491
+        width: 72
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ee2c344be0418b0800000000000000
+      internalID: -5182501103802847694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_41
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1644
+        width: 71
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498650f9fe669e6d0800000000000000
+      internalID: -2960722100668241772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_42
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1451
+        width: 244
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0758ab6ee1be0da0800000000000000
+      internalID: -5976644017907542262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_43
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 1603
+        width: 66
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a5c9c790cb5a310800000000000000
+      internalID: 1415744406809238131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_44
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1597
+        width: 112
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b5765b542a1dec0800000000000000
+      internalID: -3543873011483976906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_45
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1699
+        width: 41
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7ddadd976384900800000000000000
+      internalID: 668844441702619068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_46
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1597
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad463b5c96f089980800000000000000
+      internalID: -8532052547090553638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_47
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 1434
+        width: 136
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf682fc5273a1160800000000000000
+      internalID: 6996965606602338230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_48
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1616
+        width: 64
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4e2df3013061340800000000000000
+      internalID: 4834054618353951915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_49
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 1569
+        width: 79
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d10ee017f7ae1cc0800000000000000
+      internalID: -3738365961088138792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_50
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 1604
+        width: 71
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4fdbc305d083210800000000000000
+      internalID: 1312813929646126285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_51
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 1411
+        width: 244
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d39989b4f04b140800000000000000
+      internalID: 4734425925630377333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_52
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 1641
+        width: 65
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739f730a4fdea2200800000000000000
+      internalID: 156198772013529399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_53
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 1563
+        width: 67
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb0701d638158280800000000000000
+      internalID: -9041794053162202124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_54
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 1644
+        width: 61
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a14d3a102587fed0800000000000000
+      internalID: -2380287505116348000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_55
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1341
+        width: 92
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f25d87ff065a980800000000000000
+      internalID: -8528303668996002017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_56
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1557
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ef32fd34d308480800000000000000
+      internalID: -8899045501968318818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_57
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1448
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32f475cc901347b0800000000000000
+      internalID: -5241327275815407045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_58
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1444
+        width: 92
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c5d9b01100ec470800000000000000
+      internalID: 8416664826811341886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_59
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1222
+        width: 109
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0f0922f9d735290800000000000000
+      internalID: -7902834798671892234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_60
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1494
+        width: 63
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb9419f2eeb59290800000000000000
+      internalID: -7884185690591421452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_61
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 1447
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4c23b3e79bae0c0800000000000000
+      internalID: -4545616922066893599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_62
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1462
+        width: 116
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c2923d40c2c9d70800000000000000
+      internalID: 9051157750342036541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_63
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 1301
+        width: 92
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c078c02b0af46b40800000000000000
+      internalID: 5432741976217252040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_64
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 1517
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae3dd79a38a1b6c0800000000000000
+      internalID: -4129334413712605527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_65
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 1408
+        width: 67
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cab7292263880f0800000000000000
+      internalID: -1114581385659831272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_66
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1451
+        width: 72
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d4371ed65301660800000000000000
+      internalID: 7354436937546157431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_67
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 1404
+        width: 92
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e5cff85cac57920800000000000000
+      internalID: 2987516877703241287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_68
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 1454
+        width: 64
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59d9c166a895efd0800000000000000
+      internalID: -2313274993212270241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1457
+        width: 7
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762cf2a0752678df0800000000000000
+      internalID: -178065534285266329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_70
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1403
+        width: 65
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d9d883de5b37f20800000000000000
+      internalID: 3419276572565019912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_71
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1417
+        width: 40
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa01f9fad7ca65dc0800000000000000
+      internalID: -3650540792119881553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_72
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1391
+        width: 41
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd5c7ced084ba6e0800000000000000
+      internalID: -1825285999329255998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_73
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1322
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823c4798b02ead390800000000000000
+      internalID: -7792667666032573656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_74
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 1396
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407f1eab381a05aa0800000000000000
+      internalID: -6174257501976791292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_75
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 1367
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9042a0201903b3f10800000000000000
+      internalID: 2250445838164304905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_76
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 1410
+        width: 65
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d597859c881487cb0800000000000000
+      internalID: -4866067341624444579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_77
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 1363
+        width: 65
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb467e1fba891ea0800000000000000
+      internalID: -5901533283237868618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_78
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 1377
+        width: 40
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f30b7d8db0c34560800000000000000
+      internalID: 7296887741625336825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_79
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 1182
+        width: 109
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55be7df385862ce40800000000000000
+      internalID: 5675213208677772117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_80
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 1356
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5903254b5e0e1f80800000000000000
+      internalID: -8134048091819800228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_81
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 1407
+        width: 58
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728df4b83b80c83d0800000000000000
+      internalID: -3203175667737831385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_82
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1244
+        width: 64
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf08ed2eeb6725290800000000000000
+      internalID: -7903123833859702532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_83
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1286
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef7a4dcf9b163d70800000000000000
+      internalID: 9022429276641329132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_84
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1220
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee25c10d65b69700800000000000000
+      internalID: 546823884557856492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_85
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 1173
+        width: 78
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cb90dc747e68680800000000000000
+      internalID: -8753054530179318784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_86
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1294
+        width: 64
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdee86af16001ec10800000000000000
+      internalID: 2080944923634888415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_87
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1259
+        width: 65
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd4697c0b4d8b2f0800000000000000
+      internalID: -956781065088381502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_88
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 1223
+        width: 69
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ba98e8872315590800000000000000
+      internalID: -7687307595575874693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_89
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1209
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379af0e71ec0ff370800000000000000
+      internalID: 8358413596045060467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_90
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 1351
+        width: 40
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16804fc3046e2d20800000000000000
+      internalID: 3255649548160239135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_91
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 1133
+        width: 78
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6177df60d38d9e0800000000000000
+      internalID: -1596458967671302433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_92
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 1282
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88735da5bb3db0b60800000000000000
+      internalID: 7713491588438374280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_93
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 1254
+        width: 64
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a33613e3235e1b0800000000000000
+      internalID: -5628036916631618967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_94
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 1219
+        width: 65
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9f7b15419338d30800000000000000
+      internalID: 4432449217695840694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1249
+        width: 15
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71edcecfed2330ff0800000000000000
+      internalID: -71157235800285673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_96
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1166
+        width: 65
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa278bd0751ef580800000000000000
+      internalID: -8791565848117040467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_97
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1023
+        width: 124
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57cb1c298f2a2c60800000000000000
+      internalID: 7794094371315107676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_98
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 926
+        width: 191
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135b993834cb47ac0800000000000000
+      internalID: -3858251982592953039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_99
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1052
+        width: 89
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aff2f0b2d8f146b0800000000000000
+      internalID: -5313692501524938847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_100
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1079
+        width: 64
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f99e80d68e75b20800000000000000
+      internalID: 3123220421603336088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_101
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 799
+        width: 209
+        height: 543
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d691cfbbfec589670800000000000000
+      internalID: 8545682477656316269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_102
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1205
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb0158ee5b7cbd00800000000000000
+      internalID: 989801665669434330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_103
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 1126
+        width: 66
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd761bd2628148b50800000000000000
+      internalID: 6594422306631673820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_104
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 1246
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7677423bc8ab46480800000000000000
+      internalID: -8906789049568299161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_105
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 1138
+        width: 67
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b29b2d0ed0ffaa0800000000000000
+      internalID: -6125161708941399152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_106
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1180
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06058bde8e4f47c20800000000000000
+      internalID: 3203454516225134688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_107
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1148
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516d150a24a135000800000000000000
+      internalID: 23391296526865941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_108
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 1012
+        width: 88
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527f6d280cb1f4610800000000000000
+      internalID: 1607534105637353253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_109
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 984
+        width: 123
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a085e5e37f55140c0800000000000000
+      internalID: -4593295624549541878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_110
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1079
+        width: 66
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88977ae4298c0de10800000000000000
+      internalID: 2220495147004033416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_111
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 1079
+        width: 77
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea5620a0515a7d50800000000000000
+      internalID: 6735785599412099812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_112
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 1079
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a2360f455b52760800000000000000
+      internalID: 7432546136459782721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_113
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1124
+        width: 40
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345765deee8a119e0800000000000000
+      internalID: -1652353844130712253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_114
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 1103
+        width: 64
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a3cb46330941040800000000000000
+      internalID: 4617474068369390106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_115
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1117
+        width: 45
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8167e3c64d05d6370800000000000000
+      internalID: 8317392960102495768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_116
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1111
+        width: 25
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547598772c9dfa4a0800000000000000
+      internalID: -6579801101312633019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_117
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 1126
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a3e5aea0958d9b0800000000000000
+      internalID: -5055192678306792929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_118
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 1081
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13653320d900fc6a0800000000000000
+      internalID: -6426917468887624143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_119
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 983
+        width: 67
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa4256d865cc41f0800000000000000
+      internalID: -1059254758275921158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_120
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 1079
+        width: 66
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42adfd61c6995e300800000000000000
+      internalID: 280799241299810852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_121
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 1122
+        width: 36
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4e43a089d31f920800000000000000
+      internalID: 3022264548157875398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_122
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 1079
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5deca38184d77f790800000000000000
+      internalID: -7496385306137276715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_123
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 1085
+        width: 20
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed60006e73d468db0800000000000000
+      internalID: -4790056251184642338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_124
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1079
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7592b77d702c9f020800000000000000
+      internalID: 2376143617350379863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_125
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 944
+        width: 65
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c40753475a950b0800000000000000
+      internalID: -5739374331575645161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_126
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 1079
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76eba44a9915ce470800000000000000
+      internalID: 8425198723231563367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_127
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1086
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c9d78e55ecc9900800000000000000
+      internalID: 692655311076301875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_128
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 964
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b712bca95d59bd0800000000000000
+      internalID: -2623956347063796953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_129
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 1079
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42cdeaa23eff4ed0800000000000000
+      internalID: -2427442180559879603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_130
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1079
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feacc98fab55ab1f0800000000000000
+      internalID: -1028415303377433873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_131
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1079
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9855fcdf19408e0800000000000000
+      internalID: -1728095837712184881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_132
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 766
+        width: 97
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fb9ba5a5eb3c5e0800000000000000
+      internalID: -1890458123287019749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_133
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 822
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb50f9fc4d50caa90800000000000000
+      internalID: -7301454484299905602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_134
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 905
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43b8fb9e75575ce0800000000000000
+      internalID: -1416569555513724081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_135
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 968
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e350769f325a680800000000000000
+      internalID: -8744543547387724157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_136
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 803
+        width: 68
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f20a5d33019463b0800000000000000
+      internalID: -5520127800149146888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_137
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 902
+        width: 63
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7732a1015ef56e0800000000000000
+      internalID: -1846505464877844491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_138
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 855
+        width: 63
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2a82cb3f4753930800000000000000
+      internalID: 4122329624110211801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_139
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 869
+        width: 39
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546fc9fb682452de0800000000000000
+      internalID: -1358606566074550715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_140
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 888
+        width: 66
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9e9dcbd2f00cf20800000000000000
+      internalID: 3440766804427401673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_141
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 931
+        width: 65
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f5dd68106549a50800000000000000
+      internalID: 6526936324524302135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_142
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 884
+        width: 83
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b19f9ca3e877120800000000000000
+      internalID: 2411552508627983248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_143
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 865
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f1903ac56d520d0800000000000000
+      internalID: -3448114246321627363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_144
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 928
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4550292b9601970800000000000000
+      internalID: 8723588693891568880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_145
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 763
+        width: 68
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551d7ff47d4f6f690800000000000000
+      internalID: -7568592918152752811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_146
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 862
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a6c494fba65a460800000000000000
+      internalID: 7252320144751094373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_147
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 886
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7dcbb0b151ef230800000000000000
+      internalID: 3674397551886129124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_148
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 957
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9451d4557bf14eb0800000000000000
+      internalID: -4737228851664300897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_149
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 848
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cce5f04f5adb840800000000000000
+      internalID: 5241528008977599504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_150
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 891
+        width: 65
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51479a86306d79a80800000000000000
+      internalID: -8460058064863005675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_151
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 700
+        width: 64
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981d543377ef2d630800000000000000
+      internalID: 3950499611072123273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_152
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 653
+        width: 79
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f673c3b5e8651f3a0800000000000000
+      internalID: -6633425606724012177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_153
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 688
+        width: 71
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334c035a722c77db0800000000000000
+      internalID: -4794149802781653965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_154
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 495
+        width: 244
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93966850ffaa8000800000000000000
+      internalID: 39036993596199837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_155
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 725
+        width: 65
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1122f8def016f790800000000000000
+      internalID: -7496785842964127459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_156
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 641
+        width: 112
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595b680cc0cc269f0800000000000000
+      internalID: -476594255406123627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_157
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 743
+        width: 41
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cfb6b37d28c7280800000000000000
+      internalID: -9044210090740286311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_158
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 726
+        width: 97
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e8e2208e2da1f50800000000000000
+      internalID: 6853021676908482147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_159
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 782
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb17bc2ec8dc5990800000000000000
+      internalID: -7395798108024136782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_160
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 613
+        width: 79
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94730dec780a805f0800000000000000
+      internalID: -790205229452740791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_161
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 648
+        width: 71
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe9868340fed4610800000000000000
+      internalID: 1607203443446423291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_162
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 455
+        width: 244
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbdd8efeedc96dc0800000000000000
+      internalID: -3645155997023085623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_163
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 815
+        width: 63
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca63bdeb5f8428d70800000000000000
+      internalID: 9043871222019602092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_164
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 829
+        width: 39
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502cdf548930620c0800000000000000
+      internalID: -4600986016768212475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_165
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 685
+        width: 65
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf040060b28d3e20800000000000000
+      internalID: 3331962993360768942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_166
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 688
+        width: 62
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cddee57ac388890800000000000000
+      internalID: -7455642493562004420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_167
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 518
+        width: 136
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43c040629ace3880800000000000000
+      internalID: -8629237105966398644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_168
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 601
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af45f6fcec974d8a0800000000000000
+      internalID: -6281261651124595462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_169
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 535
+        width: 72
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b659590bd7dc5c40800000000000000
+      internalID: 5502510180494562999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_170
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 488
+        width: 92
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebecb08c6bfac7ab0800000000000000
+      internalID: -5008935485967708482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_171
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 538
+        width: 63
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814bcb4d76400d7f0800000000000000
+      internalID: -589966707188255720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_172
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 647
+        width: 66
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a812a5ff8f0678f20800000000000000
+      internalID: 3424812664190804362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_173
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 506
+        width: 116
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044301e9141cc4b30800000000000000
+      internalID: 4273002634036655168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_174
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 641
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13be4ffb8c04f15c0800000000000000
+      internalID: -4242601093001581775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_175
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 478
+        width: 136
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d60fc305d89c4890800000000000000
+      internalID: -7472429641055140144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_176
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 660
+        width: 64
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfb6fe4c31b55390800000000000000
+      internalID: -7830157504532791364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_177
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 561
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabea595e98b23130800000000000000
+      internalID: 3545098846937476013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_178
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 495
+        width: 72
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcdbc38737371e80800000000000000
+      internalID: -8208031084285535053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_179
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 448
+        width: 92
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf19531248c149cf0800000000000000
+      internalID: -246540725780114949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_180
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 607
+        width: 67
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd3849024a4b8d70800000000000000
+      internalID: 9046405923987799476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_181
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 447
+        width: 65
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d8bc6977b2fd6e0800000000000000
+      internalID: -1810680732548625111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_182
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 461
+        width: 40
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7276cfe30d800360800000000000000
+      internalID: 7133856857802044027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_183
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 385
+        width: 92
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0acc7af36d2b4420800000000000000
+      internalID: 2615233916046199309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_184
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 435
+        width: 41
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555f72be650cee950800000000000000
+      internalID: 6480328393377707349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_185
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 492
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714cf19e9734f4c20800000000000000
+      internalID: 3192844851710247959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_186
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 366
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ab8dffcd5bd86f0800000000000000
+      internalID: -680688007873250767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_187
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 266
+        width: 109
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed59437a9591ec90800000000000000
+      internalID: -7142263043441205781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_188
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 440
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3438ab236c812e100800000000000000
+      internalID: 135698178308211523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_189
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 491
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3596969e0854887a0800000000000000
+      internalID: -6374768852568807085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_190
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 411
+        width: 67
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a0c80e4e579f200800000000000000
+      internalID: 214332083157076496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_191
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 454
+        width: 65
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fadc2f31a3163a0800000000000000
+      internalID: -6673989315434008702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_192
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 407
+        width: 65
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95371fb037708c1d0800000000000000
+      internalID: -3330403733737475239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_193
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 421
+        width: 40
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491fe7485accb2cf0800000000000000
+      internalID: -275901940888571500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_194
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 345
+        width: 92
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39a6a4262c94ddd0800000000000000
+      internalID: -2462171408627226310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_195
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 395
+        width: 40
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f640221309e11d220800000000000000
+      internalID: 2508820072070513775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_196
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 452
+        width: 67
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256b619ec40b4f650800000000000000
+      internalID: 6265826825953785426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_197
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 226
+        width: 109
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c6f425ec7141ed0800000000000000
+      internalID: -2444302522843698154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_198
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 400
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88be24e282eaafc0800000000000000
+      internalID: -3482722310015764340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_199
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 498
+        width: 64
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd011b4144144e390800000000000000
+      internalID: -7790029694783385377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_200
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 451
+        width: 59
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6d6081e4f4fded0800000000000000
+      internalID: -2387102080653928724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_201
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 288
+        width: 64
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade8c36b7a87d4160800000000000000
+      internalID: 7011392856598023898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_202
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 210
+        width: 65
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd16eb585831c7060800000000000000
+      internalID: 6952453388948627933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_203
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 330
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03af00aa6abf120e0800000000000000
+      internalID: -2296277641746908624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_204
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 123
+        width: 124
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c294adc4f0d9bc360800000000000000
+      internalID: 7191013919066573100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_205
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 264
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a68d124da234b770800000000000000
+      internalID: 8625574906041304737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_206
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 217
+        width: 78
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac0000d64f045ee0800000000000000
+      internalID: -1273375997827216220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_207
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 183
+        width: 88
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e555e2aed68b97d90800000000000000
+      internalID: -7099440555353025186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_208
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 338
+        width: 64
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08470b90ccf531660800000000000000
+      internalID: 7355327946366678144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_209
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 303
+        width: 65
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7e85a676a9d2230800000000000000
+      internalID: 3615715844804896722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_210
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 164
+        width: 99
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629ffc84ac788ca50800000000000000
+      internalID: 6541627761630378278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_211
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 267
+        width: 69
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc76cd6b437a0ed0800000000000000
+      internalID: -2447016679720977197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_212
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 253
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a54fb043aa44930800000000000000
+      internalID: 4126610299093801493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_213
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 249
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7a087e398f7edf0800000000000000
+      internalID: -150878748365772807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_214
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 290
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7111baaf2c038a0800000000000000
+      internalID: -6327343094587910174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_215
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 182
+        width: 67
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d84d2029a6f8b0b0800000000000000
+      internalID: -5712544921069729584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_216
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 224
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1845c528f63fb10800000000000000
+      internalID: 2014076064050217440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_217
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 177
+        width: 78
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fbdc784a4743950800000000000000
+      internalID: 6427890818166407027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_218
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 326
+        width: 64
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d96d2daf945ec0c0800000000000000
+      internalID: -4553609128443024941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_219
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 298
+        width: 64
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f096cdeab2113330800000000000000
+      internalID: 3688750163855577329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_220
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 263
+        width: 65
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfe59536ab064980800000000000000
+      internalID: -8555137633652183096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_221
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 123
+        width: 95
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08cec05a1d613ba00800000000000000
+      internalID: 770985050883550336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_222
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 123
+        width: 66
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0567f282d2bea20800000000000000
+      internalID: 3092615219738202311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_223
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 123
+        width: 77
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad8d6de179ed06f0800000000000000
+      internalID: -716660090158084695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_224
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 123
+        width: 191
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733965e4d31433ad0800000000000000
+      internalID: -2723761618065910985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_225
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 123
+        width: 64
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600da1e38609f5930800000000000000
+      internalID: 4134181760342347782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_226
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 168
+        width: 40
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6060de6a75fb3c640800000000000000
+      internalID: 5099129586297144838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_227
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 123
+        width: 78
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d8b9d6a2b88e060800000000000000
+      internalID: 6982984236581752215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_228
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 147
+        width: 64
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21df33bf0e5b4f2b0800000000000000
+      internalID: -5551612462749188846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_229
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 161
+        width: 45
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507cf0cbb85788170800000000000000
+      internalID: 8180917966134560517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_230
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 155
+        width: 25
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf788d84138d8f80800000000000000
+      internalID: -8102676030272536636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_231
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 170
+        width: 66
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e1c13f8295a3940800000000000000
+      internalID: 5276627945830227499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_232
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 125
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1f0de4b2648aa90800000000000000
+      internalID: -7302509643961405009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_233
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 192
+        width: 40
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7fc4c2976554650800000000000000
+      internalID: 6216469939089110997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_234
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 123
+        width: 66
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e47bbf0e8b95a3d0800000000000000
+      internalID: -3195977326097894170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_235
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 161
+        width: 65
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e2cbe89e42b9080800000000000000
+      internalID: -9179702829923946880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_236
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 166
+        width: 36
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9762524ba1fe59940800000000000000
+      internalID: 5302407034269148793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_237
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 129
+        width: 21
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086dd66c6c12fe4a0800000000000000
+      internalID: -6561988994439195008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_238
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 123
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bfd76146f886020800000000000000
+      internalID: 2335274066828458899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_239
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 123
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d3f2497b6009e30800000000000000
+      internalID: 4508110612532772122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_240
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 170
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e2c8eae6252cf40800000000000000
+      internalID: 5747246709806476936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_241
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 123
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d2f0006194d6dd0800000000000000
+      internalID: -2491254660026913465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_242
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 123
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ce3a6f1b414d760800000000000000
+      internalID: 7481627635548941471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_243
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 123
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e95fc5154f28b280800000000000000
+      internalID: -9027413479298999837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_244
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 123
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182738c1698f87bc0800000000000000
+      internalID: -3785002163197742463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_245
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 123
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ce2a83444bb4df0800000000000000
+      internalID: -194863953759507335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_246
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 130
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa7859e2deff8e70800000000000000
+      internalID: 9119787952260020903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_247
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 123
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1800e907c2b32b310800000000000000
+      internalID: 1419261894629130369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_248
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 123
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe36ab363beda2f0800000000000000
+      internalID: -959852527398535428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_249
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 123
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2429d81bd75a4de0800000000000000
+      internalID: -1348168539917704150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_250
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 123
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af98eb77a69845430800000000000000
+      internalID: 3770789878384462330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy_slush_251
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 123
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ac300b87df2d030800000000000000
+      internalID: 3518152953720719929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      heavy_slush_0: 4345146951606931984
+      heavy_slush_1: 1576319340848818580
+      heavy_slush_10: 608536767738861243
+      heavy_slush_100: 3123220421603336088
+      heavy_slush_101: 8545682477656316269
+      heavy_slush_102: 989801665669434330
+      heavy_slush_103: 6594422306631673820
+      heavy_slush_104: -8906789049568299161
+      heavy_slush_105: -6125161708941399152
+      heavy_slush_106: 3203454516225134688
+      heavy_slush_107: 23391296526865941
+      heavy_slush_108: 1607534105637353253
+      heavy_slush_109: -4593295624549541878
+      heavy_slush_11: -3925649661075943007
+      heavy_slush_110: 2220495147004033416
+      heavy_slush_111: 6735785599412099812
+      heavy_slush_112: 7432546136459782721
+      heavy_slush_113: -1652353844130712253
+      heavy_slush_114: 4617474068369390106
+      heavy_slush_115: 8317392960102495768
+      heavy_slush_116: -6579801101312633019
+      heavy_slush_117: -5055192678306792929
+      heavy_slush_118: -6426917468887624143
+      heavy_slush_119: -1059254758275921158
+      heavy_slush_12: 7276489592150061490
+      heavy_slush_120: 280799241299810852
+      heavy_slush_121: 3022264548157875398
+      heavy_slush_122: -7496385306137276715
+      heavy_slush_123: -4790056251184642338
+      heavy_slush_124: 2376143617350379863
+      heavy_slush_125: -5739374331575645161
+      heavy_slush_126: 8425198723231563367
+      heavy_slush_127: 692655311076301875
+      heavy_slush_128: -2623956347063796953
+      heavy_slush_129: -2427442180559879603
+      heavy_slush_13: -1427218235720576336
+      heavy_slush_130: -1028415303377433873
+      heavy_slush_131: -1728095837712184881
+      heavy_slush_132: -1890458123287019749
+      heavy_slush_133: -7301454484299905602
+      heavy_slush_134: -1416569555513724081
+      heavy_slush_135: -8744543547387724157
+      heavy_slush_136: -5520127800149146888
+      heavy_slush_137: -1846505464877844491
+      heavy_slush_138: 4122329624110211801
+      heavy_slush_139: -1358606566074550715
+      heavy_slush_14: -2336893205983784659
+      heavy_slush_140: 3440766804427401673
+      heavy_slush_141: 6526936324524302135
+      heavy_slush_142: 2411552508627983248
+      heavy_slush_143: -3448114246321627363
+      heavy_slush_144: 8723588693891568880
+      heavy_slush_145: -7568592918152752811
+      heavy_slush_146: 7252320144751094373
+      heavy_slush_147: 3674397551886129124
+      heavy_slush_148: -4737228851664300897
+      heavy_slush_149: 5241528008977599504
+      heavy_slush_15: -3571329217770626841
+      heavy_slush_150: -8460058064863005675
+      heavy_slush_151: 3950499611072123273
+      heavy_slush_152: -6633425606724012177
+      heavy_slush_153: -4794149802781653965
+      heavy_slush_154: 39036993596199837
+      heavy_slush_155: -7496785842964127459
+      heavy_slush_156: -476594255406123627
+      heavy_slush_157: -9044210090740286311
+      heavy_slush_158: 6853021676908482147
+      heavy_slush_159: -7395798108024136782
+      heavy_slush_16: -9140171167361718091
+      heavy_slush_160: -790205229452740791
+      heavy_slush_161: 1607203443446423291
+      heavy_slush_162: -3645155997023085623
+      heavy_slush_163: 9043871222019602092
+      heavy_slush_164: -4600986016768212475
+      heavy_slush_165: 3331962993360768942
+      heavy_slush_166: -7455642493562004420
+      heavy_slush_167: -8629237105966398644
+      heavy_slush_168: -6281261651124595462
+      heavy_slush_169: 5502510180494562999
+      heavy_slush_17: 5398225601843478022
+      heavy_slush_170: -5008935485967708482
+      heavy_slush_171: -589966707188255720
+      heavy_slush_172: 3424812664190804362
+      heavy_slush_173: 4273002634036655168
+      heavy_slush_174: -4242601093001581775
+      heavy_slush_175: -7472429641055140144
+      heavy_slush_176: -7830157504532791364
+      heavy_slush_177: 3545098846937476013
+      heavy_slush_178: -8208031084285535053
+      heavy_slush_179: -246540725780114949
+      heavy_slush_18: 8570365601826161223
+      heavy_slush_180: 9046405923987799476
+      heavy_slush_181: -1810680732548625111
+      heavy_slush_182: 7133856857802044027
+      heavy_slush_183: 2615233916046199309
+      heavy_slush_184: 6480328393377707349
+      heavy_slush_185: 3192844851710247959
+      heavy_slush_186: -680688007873250767
+      heavy_slush_187: -7142263043441205781
+      heavy_slush_188: 135698178308211523
+      heavy_slush_189: -6374768852568807085
+      heavy_slush_19: -7578260607480967694
+      heavy_slush_190: 214332083157076496
+      heavy_slush_191: -6673989315434008702
+      heavy_slush_192: -3330403733737475239
+      heavy_slush_193: -275901940888571500
+      heavy_slush_194: -2462171408627226310
+      heavy_slush_195: 2508820072070513775
+      heavy_slush_196: 6265826825953785426
+      heavy_slush_197: -2444302522843698154
+      heavy_slush_198: -3482722310015764340
+      heavy_slush_199: -7790029694783385377
+      heavy_slush_2: -8276695571025427514
+      heavy_slush_20: 3410401623892932394
+      heavy_slush_200: -2387102080653928724
+      heavy_slush_201: 7011392856598023898
+      heavy_slush_202: 6952453388948627933
+      heavy_slush_203: -2296277641746908624
+      heavy_slush_204: 7191013919066573100
+      heavy_slush_205: 8625574906041304737
+      heavy_slush_206: -1273375997827216220
+      heavy_slush_207: -7099440555353025186
+      heavy_slush_208: 7355327946366678144
+      heavy_slush_209: 3615715844804896722
+      heavy_slush_21: 3998603704270463730
+      heavy_slush_210: 6541627761630378278
+      heavy_slush_211: -2447016679720977197
+      heavy_slush_212: 4126610299093801493
+      heavy_slush_213: -150878748365772807
+      heavy_slush_214: -6327343094587910174
+      heavy_slush_215: -5712544921069729584
+      heavy_slush_216: 2014076064050217440
+      heavy_slush_217: 6427890818166407027
+      heavy_slush_218: -4553609128443024941
+      heavy_slush_219: 3688750163855577329
+      heavy_slush_22: -2636996944373338280
+      heavy_slush_220: -8555137633652183096
+      heavy_slush_221: 770985050883550336
+      heavy_slush_222: 3092615219738202311
+      heavy_slush_223: -716660090158084695
+      heavy_slush_224: -2723761618065910985
+      heavy_slush_225: 4134181760342347782
+      heavy_slush_226: 5099129586297144838
+      heavy_slush_227: 6982984236581752215
+      heavy_slush_228: -5551612462749188846
+      heavy_slush_229: 8180917966134560517
+      heavy_slush_23: 3336243339536092711
+      heavy_slush_230: -8102676030272536636
+      heavy_slush_231: 5276627945830227499
+      heavy_slush_232: -7302509643961405009
+      heavy_slush_233: 6216469939089110997
+      heavy_slush_234: -3195977326097894170
+      heavy_slush_235: -9179702829923946880
+      heavy_slush_236: 5302407034269148793
+      heavy_slush_237: -6561988994439195008
+      heavy_slush_238: 2335274066828458899
+      heavy_slush_239: 4508110612532772122
+      heavy_slush_24: -5702145225577555251
+      heavy_slush_240: 5747246709806476936
+      heavy_slush_241: -2491254660026913465
+      heavy_slush_242: 7481627635548941471
+      heavy_slush_243: -9027413479298999837
+      heavy_slush_244: -3785002163197742463
+      heavy_slush_245: -194863953759507335
+      heavy_slush_246: 9119787952260020903
+      heavy_slush_247: 1419261894629130369
+      heavy_slush_248: -959852527398535428
+      heavy_slush_249: -1348168539917704150
+      heavy_slush_25: 7034101773043606853
+      heavy_slush_250: 3770789878384462330
+      heavy_slush_251: 3518152953720719929
+      heavy_slush_26: -6704144033721563520
+      heavy_slush_27: 688537752685289876
+      heavy_slush_28: -410837967767373430
+      heavy_slush_29: 6461165447746124634
+      heavy_slush_3: -8127917057512315888
+      heavy_slush_30: -2007798721911339572
+      heavy_slush_31: 7344038449439435181
+      heavy_slush_32: 6918597530066718259
+      heavy_slush_33: -2602591521439454925
+      heavy_slush_34: 7926197365928581146
+      heavy_slush_35: 397682259090774467
+      heavy_slush_36: 953421862578885938
+      heavy_slush_37: -4226821257089263770
+      heavy_slush_38: -6799644977875953803
+      heavy_slush_39: 1453933040218396830
+      heavy_slush_4: -5037376523940262307
+      heavy_slush_40: -5182501103802847694
+      heavy_slush_41: -2960722100668241772
+      heavy_slush_42: -5976644017907542262
+      heavy_slush_43: 1415744406809238131
+      heavy_slush_44: -3543873011483976906
+      heavy_slush_45: 668844441702619068
+      heavy_slush_46: -8532052547090553638
+      heavy_slush_47: 6996965606602338230
+      heavy_slush_48: 4834054618353951915
+      heavy_slush_49: -3738365961088138792
+      heavy_slush_5: -8920486148061110758
+      heavy_slush_50: 1312813929646126285
+      heavy_slush_51: 4734425925630377333
+      heavy_slush_52: 156198772013529399
+      heavy_slush_53: -9041794053162202124
+      heavy_slush_54: -2380287505116348000
+      heavy_slush_55: -8528303668996002017
+      heavy_slush_56: -8899045501968318818
+      heavy_slush_57: -5241327275815407045
+      heavy_slush_58: 8416664826811341886
+      heavy_slush_59: -7902834798671892234
+      heavy_slush_6: -2320277909961423283
+      heavy_slush_60: -7884185690591421452
+      heavy_slush_61: -4545616922066893599
+      heavy_slush_62: 9051157750342036541
+      heavy_slush_63: 5432741976217252040
+      heavy_slush_64: -4129334413712605527
+      heavy_slush_65: -1114581385659831272
+      heavy_slush_66: 7354436937546157431
+      heavy_slush_67: 2987516877703241287
+      heavy_slush_68: -2313274993212270241
+      heavy_slush_69: -178065534285266329
+      heavy_slush_7: 5230398650074346337
+      heavy_slush_70: 3419276572565019912
+      heavy_slush_71: -3650540792119881553
+      heavy_slush_72: -1825285999329255998
+      heavy_slush_73: -7792667666032573656
+      heavy_slush_74: -6174257501976791292
+      heavy_slush_75: 2250445838164304905
+      heavy_slush_76: -4866067341624444579
+      heavy_slush_77: -5901533283237868618
+      heavy_slush_78: 7296887741625336825
+      heavy_slush_79: 5675213208677772117
+      heavy_slush_8: 9046321783738357891
+      heavy_slush_80: -8134048091819800228
+      heavy_slush_81: -3203175667737831385
+      heavy_slush_82: -7903123833859702532
+      heavy_slush_83: 9022429276641329132
+      heavy_slush_84: 546823884557856492
+      heavy_slush_85: -8753054530179318784
+      heavy_slush_86: 2080944923634888415
+      heavy_slush_87: -956781065088381502
+      heavy_slush_88: -7687307595575874693
+      heavy_slush_89: 8358413596045060467
+      heavy_slush_9: 869549042058251649
+      heavy_slush_90: 3255649548160239135
+      heavy_slush_91: -1596458967671302433
+      heavy_slush_92: 7713491588438374280
+      heavy_slush_93: -5628036916631618967
+      heavy_slush_94: 4432449217695840694
+      heavy_slush_95: -71157235800285673
+      heavy_slush_96: -8791565848117040467
+      heavy_slush_97: 7794094371315107676
+      heavy_slush_98: -3858251982592953039
+      heavy_slush_99: -5313692501524938847
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
