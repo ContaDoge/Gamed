@@ -125,7 +125,6 @@ public class IceSkater : MonoBehaviour
 
                 if (Time.time >= lastStrideSoundTime + strideSoundCooldown)
                 {
-                    // --- NEW: Calculate how fast we are going relative to our maximum possible speed ---
                     float absoluteMax = maxSpeed * fastIceMultiplier;
                     float speedPercentage = rb.linearVelocity.magnitude / absoluteMax;
 
@@ -165,7 +164,6 @@ public class IceSkater : MonoBehaviour
 
         HandleMomentumAndDrag(currentSpeed);
 
-        // --- NEW: Send the current speed to the AudioManager to adjust the gliding hiss! ---
         if (AudioManager.Instance != null)
         {
             float speedPercentage = currentSpeed / absoluteMaxSpeed;

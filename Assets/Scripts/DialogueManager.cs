@@ -71,6 +71,11 @@ public class DialogueManager : MonoBehaviour
         dialoguePanel.SetActive(true);
         if (backgroundImage != null) backgroundImage.gameObject.SetActive(false);
 
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PauseAmbience();
+        }
+
         linesQueue.Clear();
 
         foreach (DialogueLine line in lines)
@@ -163,6 +168,11 @@ public class DialogueManager : MonoBehaviour
     {
         dialoguePanel.SetActive(false);
         if (backgroundImage != null) backgroundImage.gameObject.SetActive(false);
+
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.ResumeAmbience();
+        }
 
         if (onDialogueEndCallback != null)
         {

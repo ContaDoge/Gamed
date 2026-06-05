@@ -106,6 +106,10 @@ public class LevelManager : MonoBehaviour
     {
         SceneManager.LoadScene(1);
     }
+    public void LoadLeve1()
+    {
+        SceneManager.LoadScene(2);
+    }
 
     public void LoadLevel(int lvlNumber)
     {

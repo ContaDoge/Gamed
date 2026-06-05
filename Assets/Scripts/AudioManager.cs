@@ -98,10 +98,19 @@ public class AudioManager : MonoBehaviour
 
     private void ChangeWind(AudioClip newWind)
     {
-        // Only change if it's different, preventing seamless audio from restarting
         if (windSource.clip != newWind)
         {
             windSource.clip = newWind;
+
+            if (newWind == softWind)
+            {
+                windSource.volume = 0.2f; // Very quiet for levels 1 & 2
+            }
+            else if (newWind == harshWind)
+            {
+                windSource.volume = 0.3f; // A bit louder and scarier for levels 3 & 4
+            }
+
             windSource.Play();
         }
     }
@@ -157,5 +166,18 @@ public class AudioManager : MonoBehaviour
             float targetVolume = Mathf.Clamp(speedPercentage, 0.1f, 0.6f);
             glideSource.volume = Mathf.Lerp(glideSource.volume, targetVolume, Time.deltaTime * 5f);
         }
+    }
+    public void PauseAmbience()
+    {
+        if (windSource != null && windSource.isPlaying) windSource.Pause();
+        if (rainSource != null && rainSource.isPlaying) rainSource.Pause();
+        if (glideSource != null && glideSource.isPlaying) glideSource.Pause();
+    }
+
+    public void ResumeAmbience()
+    {
+        if (windSource != null) windSource.UnPause();
+        if (rainSource != null) rainSource.UnPause();
+        if (glideSource != null) glideSource.UnPause();
     }
 }
