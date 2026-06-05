@@ -18,6 +18,8 @@ public class DialogueLine
     public PortraitPosition portraitPosition;
     [Tooltip("Leave empty to keep the previous background.")]
     public Sprite backgroundImage;
+
+    // Notice we removed the checkbox variable entirely!
 }
 
 public class DialogueManager : MonoBehaviour
@@ -49,6 +51,9 @@ public class DialogueManager : MonoBehaviour
     private InputAction continueAction;
     private Action onDialogueEndCallback;
 
+    // Tracks if a cutscene is running, regardless of if the UI is visible
+    private bool isDialogueActive = false;
+
     void Awake()
     {
         if (Instance == null) Instance = this;
@@ -67,6 +72,9 @@ public class DialogueManager : MonoBehaviour
     public void StartDialogue(DialogueLine[] lines, Action onEnd = null)
     {
         onDialogueEndCallback = onEnd;
+
+        // Let the system know we are officially in a cutscene
+        isDialogueActive = true;
 
         dialoguePanel.SetActive(true);
         if (backgroundImage != null) backgroundImage.gameObject.SetActive(false);
@@ -88,7 +96,8 @@ public class DialogueManager : MonoBehaviour
 
     public void DisplayNextLine()
     {
-        if (!dialoguePanel.activeInHierarchy) return;
+        // We check our background variable instead of the UI panel
+        if (!isDialogueActive) return;
 
         if (isTyping)
         {
@@ -106,6 +115,17 @@ public class DialogueManager : MonoBehaviour
 
         DialogueLine line = linesQueue.Dequeue();
 
+        // Automatically hide the dialogue panel if the text is empty
+        if (string.IsNullOrWhiteSpace(line.text))
+        {
+            dialoguePanel.SetActive(false);
+        }
+        else
+        {
+            dialoguePanel.SetActive(true);
+        }
+
+        // Handle Backgrounds
         if (line.backgroundImage != null && backgroundImage != null)
         {
             backgroundImage.gameObject.SetActive(true);
@@ -118,14 +138,12 @@ public class DialogueManager : MonoBehaviour
         if (leftNamePanel != null) leftNamePanel.SetActive(false);
         if (rightNamePanel != null) rightNamePanel.SetActive(false);
 
-        // Toggle the correct side based on the dropdown ---
+        // Toggle the correct side based on the dropdown
         if (line.portraitPosition == PortraitPosition.Left)
         {
-            // Turn on Left Name
             if (leftNamePanel != null) leftNamePanel.SetActive(true);
             if (leftNameText != null) leftNameText.text = line.characterName;
 
-            // Turn on Left Portrait
             if (leftPortraitImage != null && line.characterPortrait != null)
             {
                 leftPortraitImage.gameObject.SetActive(true);
@@ -134,11 +152,9 @@ public class DialogueManager : MonoBehaviour
         }
         else if (line.portraitPosition == PortraitPosition.Right)
         {
-            // Turn on Right Name
             if (rightNamePanel != null) rightNamePanel.SetActive(true);
             if (rightNameText != null) rightNameText.text = line.characterName;
 
-            // Turn on Right Portrait
             if (rightPortraitImage != null && line.characterPortrait != null)
             {
                 rightPortraitImage.gameObject.SetActive(true);
@@ -155,10 +171,13 @@ public class DialogueManager : MonoBehaviour
         dialogueText.text = "";
         isTyping = true;
 
-        foreach (char letter in sentence.ToCharArray())
+        if (!string.IsNullOrWhiteSpace(sentence))
         {
-            dialogueText.text += letter;
-            yield return new WaitForSeconds(typingSpeed);
+            foreach (char letter in sentence.ToCharArray())
+            {
+                dialogueText.text += letter;
+                yield return new WaitForSeconds(typingSpeed);
+            }
         }
 
         isTyping = false;
@@ -166,6 +185,9 @@ public class DialogueManager : MonoBehaviour
 
     public void EndDialogue()
     {
+        // Tell the system the cutscene is officially over
+        isDialogueActive = false;
+
         dialoguePanel.SetActive(false);
         if (backgroundImage != null) backgroundImage.gameObject.SetActive(false);
 
