@@ -143,6 +143,11 @@ MonoBehaviour:
   snowDrag: 4
   fastIceDrag: 0.1
   fastIceMultiplier: 1.5
+  normalIceTile: {fileID: 0}
+  animatedIceTile: {fileID: 0}
+  waterTile: {fileID: 0}
+  iceBreakTime: 2.3
+  waterDeathPrefab: {fileID: 0}
   cruiseThreshold: 0.9
   sharpTurnAngle: 30
   brakeDrag: 2
@@ -153,6 +158,7 @@ MonoBehaviour:
   brakeColor: {r: 1, g: 0.83584905, b: 0.83584905, a: 1}
   snowColor: {r: 1, g: 0.9695154, b: 0.80566037, a: 1}
   fastIceColor: {r: 0.83584905, g: 1, b: 1, a: 1}
+  strideSoundCooldown: 0.3
   PlayerAnimator: {fileID: 0}
 --- !u!61 &5360838212417683854
 BoxCollider2D:

@@ -38,7 +38,7 @@ public class LevelManager : MonoBehaviour
         {
             // Teleport the player
             player.transform.position = respawnPoint.position;
-
+            AudioManager.Instance.PlayDeathSound();
             // Kill momentum
             Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
             if (rb != null) rb.linearVelocity = Vector2.zero;
@@ -54,6 +54,7 @@ public class LevelManager : MonoBehaviour
 
     public void FinishLevel()
     {
+        AudioManager.Instance.PlaySuccessSound();
         // If there is dialogue, play it, then show the Level Complete screen
         if (levelEndDialogue != null && levelEndDialogue.Length > 0)
         {

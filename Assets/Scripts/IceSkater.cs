@@ -49,6 +49,12 @@ public class IceSkater : MonoBehaviour
     public Color snowColor = Color.white;
     public Color fastIceColor = Color.cyan;
 
+    [Header("Audio Settings")]
+    public float strideSoundCooldown = 0.4f;
+
+    private float lastStrideSoundTime = 0f;
+    private bool wasBrakingLastFrame = false;
+
     private Rigidbody2D rb;
 
     private enum StrideLeg { None, Left, Right }
@@ -116,6 +122,18 @@ public class IceSkater : MonoBehaviour
             if (rb.linearVelocity.magnitude < allowedSpeedLimit)
             {
                 rb.AddForce(currentAimDirection * strideForce, ForceMode2D.Impulse);
+
+                if (Time.time >= lastStrideSoundTime + strideSoundCooldown)
+                {
+                    // --- NEW: Calculate how fast we are going relative to our maximum possible speed ---
+                    float absoluteMax = maxSpeed * fastIceMultiplier;
+                    float speedPercentage = rb.linearVelocity.magnitude / absoluteMax;
+
+                    // Pass that percentage to the audio manager so it picks the right file!
+                    AudioManager.Instance.PlaySkateSound(speedPercentage);
+
+                    lastStrideSoundTime = Time.time;
+                }
             }
 
             lastLeg = leg;
@@ -131,18 +149,14 @@ public class IceSkater : MonoBehaviour
     void FixedUpdate()
     {
         float currentSpeed = rb.linearVelocity.magnitude;
-
-        // 1. Calculate the absolute maximum speed the game ever allows
         float absoluteMaxSpeed = maxSpeed * fastIceMultiplier;
 
-        // 2. Only hard-cap the speed if they somehow exceed the FASTEST possible speed
         if (currentSpeed > absoluteMaxSpeed)
         {
             rb.linearVelocity = rb.linearVelocity.normalized * absoluteMaxSpeed;
             currentSpeed = absoluteMaxSpeed;
         }
 
-        // 3. Gliding redirection
         if (currentSpeed > 0.1f)
         {
             Vector2 targetVelocityDirection = currentAimDirection * currentSpeed;
@@ -150,6 +164,15 @@ public class IceSkater : MonoBehaviour
         }
 
         HandleMomentumAndDrag(currentSpeed);
+
+        // --- NEW: Send the current speed to the AudioManager to adjust the gliding hiss! ---
+        if (AudioManager.Instance != null)
+        {
+            float speedPercentage = currentSpeed / absoluteMaxSpeed;
+            bool isBraking = brakeAction.IsPressed();
+
+            AudioManager.Instance.UpdateGlideVolume(speedPercentage, isBraking);
+        }
     }
 
     private void HandleMomentumAndDrag(float currentSpeed)
@@ -157,6 +180,12 @@ public class IceSkater : MonoBehaviour
         float angleToAim = Vector2.Angle(rb.linearVelocity, currentAimDirection);
         bool isTurningSharply = angleToAim > sharpTurnAngle;
         bool isBraking = brakeAction.IsPressed();
+
+        if (isBraking && !wasBrakingLastFrame && currentSpeed > 1f)
+        {
+            AudioManager.Instance.PlayBrakingSound();
+        }
+        wasBrakingLastFrame = isBraking;
 
         // 1. SNOW STATE
         if (isInSnow)
@@ -274,6 +303,11 @@ public class IceSkater : MonoBehaviour
         breakingTiles.Add(cellPos);
         tilemap.SetTile(cellPos, animatedIceTile);
 
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayCrackingIce();
+        }
+
         yield return new WaitForSeconds(iceBreakTime);
 
         // 1. Visually change the tile to water
@@ -282,7 +316,7 @@ public class IceSkater : MonoBehaviour
         // 2. Find the exact center of this specific grid square
         Vector3 centerPosition = tilemap.GetCellCenterWorld(cellPos);
 
-        // 3. Spawn invisible "Spike" prefab perfectly in the center of the water!
+        // 3. Spawn our invisible "Spike" prefab perfectly in the center of the water!
         GameObject hazard = Instantiate(waterDeathPrefab, centerPosition, Quaternion.identity);
 
         // 4. Add it to a list so we remember to delete it if the player dies
