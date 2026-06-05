@@ -8,6 +8,7 @@ public class LevelManager : MonoBehaviour
     [Header("Level Settings")]
     public Transform respawnPoint;
     public GameObject overlays;
+    public Texture2D cursor;
 
     [Header("Cutscene")]
     public DialogueLine[] levelEndDialogue;
@@ -20,6 +21,8 @@ public class LevelManager : MonoBehaviour
     {
         if (Instance == null) Instance = this;
         else Destroy(gameObject);
+
+        Cursor.SetCursor(cursor, Vector2.zero, CursorMode.ForceSoftware);
     }
     private void Start()
     {

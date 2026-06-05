@@ -45,3 +45,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
   respawnPoint: {fileID: 0}
+  overlays: {fileID: 0}
+  cursor: {fileID: 2800000, guid: 5401b08572d54094fa799cbab8ae0653, type: 3}
+  levelEndDialogue: []
+  levelStartDialogue: []
+  levelCompletePanel: {fileID: 0}
