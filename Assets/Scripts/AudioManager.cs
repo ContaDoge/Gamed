@@ -71,7 +71,7 @@ public class AudioManager : MonoBehaviour
 
         if (levelIndex == 1 || levelIndex == 0)
         {
-            // Stop the wind completely on the menu!
+            // Stop the wind completely on the menu
             if (windSource.isPlaying) windSource.Stop();
 
             // Clear the clip memory so it can properly restart if we play Level 1 again
@@ -108,7 +108,7 @@ public class AudioManager : MonoBehaviour
             }
             else if (newWind == harshWind)
             {
-                windSource.volume = 0.3f; // A bit louder and scarier for levels 3 & 4
+                windSource.volume = 0.3f; // A bit louder for levels 3 & 4
             }
 
             windSource.Play();

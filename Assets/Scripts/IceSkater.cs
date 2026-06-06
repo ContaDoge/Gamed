@@ -34,7 +34,7 @@ public class IceSkater : MonoBehaviour
     private Tilemap activeIceTilemap;
     private Collider2D playerCollider;
 
-    [Header("Advanced: Cruise Control & Braking")]
+    [Header("Cruise Control & Braking")]
     [Range(0.5f, 1f)]
     public float cruiseThreshold = 0.9f;
     public float sharpTurnAngle = 50f;
