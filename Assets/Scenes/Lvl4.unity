@@ -3020,7 +3020,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4384135968152699723, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4548532226324781547, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
       propertyPath: m_Color.b
