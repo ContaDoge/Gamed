@@ -1737,6 +1737,10 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0.8867924
       objectReference: {fileID: 0}
+    - target: {fileID: 3933549353688788686, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_RaycastTarget
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4384135968152699723, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
       propertyPath: m_Name
       value: Overlays
@@ -1752,6 +1756,10 @@ PrefabInstance:
     - target: {fileID: 4548532226324781547, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
       propertyPath: m_Color.r
       value: 0.88113207
+      objectReference: {fileID: 0}
+    - target: {fileID: 4548532226324781547, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_RaycastTarget
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5285559566558380912, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
       propertyPath: m_Pivot.x
@@ -1833,6 +1841,38 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5586462238071036987, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 821
+      objectReference: {fileID: 0}
+    - target: {fileID: 5586462238071036987, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 461.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5586462238071036987, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0.000030517578
+      objectReference: {fileID: 0}
+    - target: {fileID: 5586462238071036987, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6009196866795782620, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 821
+      objectReference: {fileID: 0}
+    - target: {fileID: 6009196866795782620, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 1240.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 6009196866795782620, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6009196866795782620, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 389.3075
+      objectReference: {fileID: 0}
     - target: {fileID: 7605371265990150033, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
       propertyPath: m_Color.a
       value: 0.5058824
@@ -1848,6 +1888,26 @@ PrefabInstance:
     - target: {fileID: 7605371265990150033, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
       propertyPath: m_Color.r
       value: 0.17105722
+      objectReference: {fileID: 0}
+    - target: {fileID: 7605371265990150033, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_RaycastTarget
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8439341053257139458, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 821
+      objectReference: {fileID: 0}
+    - target: {fileID: 8439341053257139458, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 878.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8439341053257139458, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8439341053257139458, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 208.40001
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
