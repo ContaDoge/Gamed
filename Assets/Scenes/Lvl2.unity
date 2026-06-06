@@ -234831,7 +234831,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4384135968152699723, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4548532226324781547, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
       propertyPath: m_RaycastTarget
@@ -234927,7 +234927,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5586462238071036987, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0.000030517578
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5586462238071036987, guid: 5e60a0abcfa7ea74fb0033136dc048d2, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -235078,6 +235078,14 @@ PrefabInstance:
       propertyPath: rightPortraitImage
       value: 
       objectReference: {fileID: 95772488}
+    - target: {fileID: 366688018494591201, guid: 58b8e352983fcfa40a5ff8ee672543d1, type: 3}
+      propertyPath: extraUIPanelsToHide.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 366688018494591201, guid: 58b8e352983fcfa40a5ff8ee672543d1, type: 3}
+      propertyPath: 'extraUIPanelsToHide.Array.data[0]'
+      value: 
+      objectReference: {fileID: 533458443}
     - target: {fileID: 5452157218380832455, guid: 58b8e352983fcfa40a5ff8ee672543d1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -236491,6 +236499,14 @@ PrefabInstance:
       propertyPath: levelCompletePanel
       value: 
       objectReference: {fileID: 1916904026}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: hudPanels.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: 'hudPanels.Array.data[0]'
+      value: 
+      objectReference: {fileID: 533458443}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.size
       value: 8
@@ -288622,7 +288638,7 @@ Tilemap:
       - {fileID: -555712450, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
       - {fileID: -1624763737, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
       - {fileID: 126299211, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: -20, y: 126, z: 0}
