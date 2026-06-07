@@ -178707,21 +178707,41 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 935227440303673237, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2156679407677312601, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
       propertyPath: m_Name
       value: Cutscenes
+      objectReference: {fileID: 0}
+    - target: {fileID: 4186390707364670840, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4601466014486117313, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4698949431507508217, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5737542943250317008, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
       propertyPath: m_text
       value: Epilogue
       objectReference: {fileID: 0}
+    - target: {fileID: 6569594248630678874, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6843164375159017559, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7852835622190304523, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8208199616028984807, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
       propertyPath: m_Pivot.x
@@ -178801,6 +178821,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8208199616028984807, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8630400040133418110, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

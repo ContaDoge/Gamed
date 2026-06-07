@@ -234110,6 +234110,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cutscenes
       objectReference: {fileID: 0}
+    - target: {fileID: 6569594248630678874, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6843164375159017559, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7852835622190304523, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8208199616028984807, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -288638,7 +288650,7 @@ Tilemap:
       - {fileID: -555712450, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
       - {fileID: -1624763737, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
       - {fileID: 126299211, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: -20, y: 126, z: 0}
