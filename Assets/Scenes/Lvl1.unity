@@ -897,6 +897,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!225 &871608127 stripped
+CanvasGroup:
+  m_CorrespondingSourceObject: {fileID: 3119983765299785344, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+  m_PrefabInstance: {fileID: 1743083750}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &973506056
 GameObject:
   m_ObjectHideFlags: 0
@@ -174906,6 +174911,10 @@ PrefabInstance:
       propertyPath: deathText
       value: 
       objectReference: {fileID: 673055235}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: fadeGroup
+      value: 
+      objectReference: {fileID: 871608127}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelName
       value: The Castle

@@ -119,6 +119,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!225 &152508731 stripped
+CanvasGroup:
+  m_CorrespondingSourceObject: {fileID: 3119983765299785344, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+  m_PrefabInstance: {fileID: 1973612210}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &193081015
 GameObject:
   m_ObjectHideFlags: 0
@@ -237085,6 +237090,10 @@ PrefabInstance:
       propertyPath: deathText
       value: 
       objectReference: {fileID: 1009992696}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: fadeGroup
+      value: 
+      objectReference: {fileID: 152508731}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelName
       value: The Nest

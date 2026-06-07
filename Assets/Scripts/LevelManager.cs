@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
@@ -22,9 +23,20 @@ public class LevelManager : MonoBehaviour
     public TextMeshProUGUI timeText;
     public TextMeshProUGUI deathText;
 
-
     [Header("Cinematic Mode")]
     public GameObject[] hudPanels;
+
+    [Header("Transitions")]
+    public CanvasGroup fadeGroup;
+    [Tooltip("How long it takes to fade in when the level starts")]
+    public float startFadeDuration = 2.5f;
+    [Tooltip("How long it takes to fade out when you beat the level")]
+    public float endFadeDuration = 2f;
+    [Tooltip("A snappy, fast fade for dying so the player isn't waiting")]
+    public float deathFadeDuration = 0.4f;
+
+    public AnimationCurve fadeCurve = AnimationCurve.EaseInOut(0f, 0f, 1f, 1f);
+    private bool isTransitioning = false;
 
     private float levelTimer = 0f;
     private int deathCount = 0;
@@ -40,14 +52,27 @@ public class LevelManager : MonoBehaviour
 
     private void Start()
     {
+        if (fadeGroup != null)
+        {
+            fadeGroup.alpha = 1f;
+            fadeGroup.gameObject.SetActive(true);
+        }
+
         if (levelStartDialogue != null && levelStartDialogue.Length > 0)
         {
-            DialogueManager.Instance.StartDialogue(levelStartDialogue, StartTimer);
+            DialogueManager.Instance.StartDialogue(levelStartDialogue, StartGameplay);
         }
         else
         {
-            StartTimer();
+            StartGameplay();
         }
+    }
+
+    private void StartGameplay()
+    {
+        StartTimer();
+        // Pass the Start Duration
+        StartCoroutine(FadeFromBlack(startFadeDuration));
     }
 
     private void StartTimer() => isTimerRunning = true;
@@ -59,26 +84,56 @@ public class LevelManager : MonoBehaviour
 
     public void RespawnPlayer(GameObject player)
     {
+        if (!isTransitioning)
+        {
+            StartCoroutine(DeathSequence(player));
+        }
+    }
+
+    private IEnumerator DeathSequence(GameObject player)
+    {
+        isTransitioning = true;
         deathCount++;
 
-        if (respawnPoint != null)
-        {
-            player.transform.position = respawnPoint.position;
-            AudioManager.Instance.PlayDeathSound();
+        Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
+        if (rb != null) rb.linearVelocity = Vector2.zero;
 
-            Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
-            if (rb != null) rb.linearVelocity = Vector2.zero;
+        IceSkater skater = player.GetComponent<IceSkater>();
+        if (skater != null) skater.enabled = false;
 
-            IceSkater skater = player.GetComponent<IceSkater>();
-            if (skater != null) skater.ResetCrackedIce();
-        }
+        AudioManager.Instance.PlayDeathSound();
+
+        // Pass the FAST Death Duration
+        yield return StartCoroutine(FadeToBlack(deathFadeDuration));
+
+        if (respawnPoint != null) player.transform.position = respawnPoint.position;
+        if (skater != null) skater.ResetCrackedIce();
+
+        // Pass the FAST Death Duration
+        yield return StartCoroutine(FadeFromBlack(deathFadeDuration));
+
+        if (skater != null) skater.enabled = true;
+        isTransitioning = false;
     }
 
     public void FinishLevel()
     {
+        if (!isTransitioning)
+        {
+            StartCoroutine(LevelEndSequence());
+        }
+    }
+
+    private IEnumerator LevelEndSequence()
+    {
+        isTransitioning = true;
         isTimerRunning = false;
         AudioManager.Instance.PlaySuccessSound();
 
+        // 1. Fade the gameplay out to black first
+        yield return StartCoroutine(FadeToBlack(endFadeDuration));
+
+        // 2. Once the screen is completely black, trigger the cutscene
         if (levelEndDialogue != null && levelEndDialogue.Length > 0)
         {
             DialogueManager.Instance.StartDialogue(levelEndDialogue, ShowLevelCompleteScreen);
@@ -93,10 +148,7 @@ public class LevelManager : MonoBehaviour
     {
         if (hudPanels != null)
         {
-            foreach (GameObject panel in hudPanels)
-            {
-                if (panel != null) panel.SetActive(false);
-            }
+            foreach (GameObject panel in hudPanels) if (panel != null) panel.SetActive(false);
         }
     }
 
@@ -104,10 +156,7 @@ public class LevelManager : MonoBehaviour
     {
         if (hudPanels != null)
         {
-            foreach (GameObject panel in hudPanels)
-            {
-                if (panel != null) panel.SetActive(true);
-            }
+            foreach (GameObject panel in hudPanels) if (panel != null) panel.SetActive(true);
         }
     }
 
@@ -133,9 +182,46 @@ public class LevelManager : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning("No Level Complete Panel assigned! Loading next level automatically.");
             LoadNextLevel();
         }
+    }
+
+    private IEnumerator FadeToBlack(float currentDuration)
+    {
+        if (fadeGroup == null) yield break;
+
+        fadeGroup.gameObject.SetActive(true);
+        float timer = 0f;
+
+        while (timer < currentDuration)
+        {
+            timer += Time.deltaTime;
+            fadeGroup.alpha = fadeCurve.Evaluate(timer / currentDuration);
+            yield return null;
+        }
+
+        fadeGroup.alpha = 1f;
+    }
+
+    private IEnumerator FadeFromBlack(float currentDuration)
+    {
+        if (fadeGroup == null) yield break;
+
+        yield return new WaitForSeconds(0.1f);
+
+        float timer = 0f;
+
+        while (timer < currentDuration)
+        {
+            timer += Time.deltaTime;
+
+            fadeGroup.alpha = 1f - fadeCurve.Evaluate(timer / currentDuration);
+
+            yield return null;
+        }
+
+        fadeGroup.alpha = 0f;
+        fadeGroup.gameObject.SetActive(false);
     }
 
     public void LoadNextLevel()

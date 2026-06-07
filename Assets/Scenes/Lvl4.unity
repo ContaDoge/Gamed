@@ -69531,6 +69531,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2132060382}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: fadeGroup
+      value: 
+      objectReference: {fileID: 1598021870}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelName
       value: Ejholm
       objectReference: {fileID: 0}
@@ -172669,6 +172673,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4ae191296afa44c429600097499c9389, type: 3}
+--- !u!225 &1598021870 stripped
+CanvasGroup:
+  m_CorrespondingSourceObject: {fileID: 3119983765299785344, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+  m_PrefabInstance: {fileID: 1973612210}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1654857960
 GameObject:
   m_ObjectHideFlags: 0
@@ -216609,7 +216618,7 @@ Tilemap:
       - {fileID: 1008832634, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
       - {fileID: -1858056309, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
       - {fileID: 1133318993, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   m_TileAssetArray:
