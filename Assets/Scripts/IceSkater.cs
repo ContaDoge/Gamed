@@ -237,6 +237,7 @@ public class IceSkater : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        Debug.Log("Player touched object: " + collision.gameObject.name + " | Tag: [" + collision.tag + "]");
         if (collision.CompareTag("Snow")) isInSnow = true;
         if (collision.CompareTag("FastIce")) isInFastIce = true;
         if (collision.CompareTag("Spike"))
