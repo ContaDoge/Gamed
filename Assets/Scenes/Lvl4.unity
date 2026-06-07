@@ -69564,7 +69564,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelStartDialogue.Array.size
-      value: 14
+      value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[0].text
@@ -216618,7 +216618,7 @@ Tilemap:
       - {fileID: 1008832634, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
       - {fileID: -1858056309, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
       - {fileID: 1133318993, guid: 9153c5a1591e8e84cba5e35013bddcc3, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   m_TileAssetArray:
