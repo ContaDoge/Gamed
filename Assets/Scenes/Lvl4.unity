@@ -71398,7 +71398,7 @@ PrefabInstance:
       objectReference: {fileID: 465493819}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelStartDialogue.Array.size
@@ -71406,11 +71406,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[0].text
-      value: Hej med dig
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[1].text
-      value: "Hvordan g\xE5r det?"
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelStartDialogue.Array.data[0].text
@@ -71472,12 +71472,24 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[0].characterName
-      value: Mark
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[1].characterName
-      value: Gilah
+      value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[0].backgroundImage
+      value: 
+      objectReference: {fileID: 21300000, guid: ccb8dd5e3d4d0234c8626f8f27315aea, type: 3}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[1].backgroundImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 9fc66864e01d91e489856f733b641898, type: 3}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[2].backgroundImage
+      value: 
+      objectReference: {fileID: 21300000, guid: 2583d62667b291242a8b99636d67bc1b, type: 3}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelStartDialogue.Array.data[2].characterName
       value: Vilyem
@@ -71511,6 +71523,10 @@ PrefabInstance:
       value: Leon
       objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
+      propertyPath: levelEndDialogue.Array.data[0].portraitPosition
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelStartDialogue.Array.data[10].characterName
       value: Vilyem
       objectReference: {fileID: 0}
@@ -71529,11 +71545,11 @@ PrefabInstance:
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[0].characterPortrait
       value: 
-      objectReference: {fileID: 21300000, guid: 102d893cd54c1d44fba2fa0c7178babd, type: 3}
+      objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelEndDialogue.Array.data[1].characterPortrait
       value: 
-      objectReference: {fileID: 351814884, guid: 89dc69995528e774c81b23a5c3d52b63, type: 3}
+      objectReference: {fileID: 0}
     - target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
       propertyPath: levelStartDialogue.Array.data[0].backgroundImage
       value: 
@@ -178698,6 +178714,10 @@ PrefabInstance:
     - target: {fileID: 4601466014486117313, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5737542943250317008, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
+      propertyPath: m_text
+      value: Epilogue
       objectReference: {fileID: 0}
     - target: {fileID: 6843164375159017559, guid: a6b79839cca82e145aaf404e3f5fec4a, type: 3}
       propertyPath: m_IsActive
