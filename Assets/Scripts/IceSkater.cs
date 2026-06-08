@@ -128,8 +128,10 @@ public class IceSkater : MonoBehaviour
                     float absoluteMax = maxSpeed * fastIceMultiplier;
                     float speedPercentage = rb.linearVelocity.magnitude / absoluteMax;
 
-                    // Pass that percentage to the audio manager so it picks the right file!
-                    AudioManager.Instance.PlaySkateSound(speedPercentage);
+                    if (AudioManager.Instance != null)
+                    {
+                        AudioManager.Instance.PlaySkateSound(speedPercentage);
+                    }
 
                     lastStrideSoundTime = Time.time;
                 }
@@ -181,7 +183,10 @@ public class IceSkater : MonoBehaviour
 
         if (isBraking && !wasBrakingLastFrame && currentSpeed > 1f)
         {
-            AudioManager.Instance.PlayBrakingSound();
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayBrakingSound();
+            }
         }
         wasBrakingLastFrame = isBraking;
 
@@ -309,16 +314,16 @@ public class IceSkater : MonoBehaviour
 
         yield return new WaitForSeconds(iceBreakTime);
 
-        // 1. Visually change the tile to water
+        // Visually change the tile to water
         tilemap.SetTile(cellPos, waterTile);
 
-        // 2. Find the exact center of this specific grid square
+        // Find the exact center of this specific grid square
         Vector3 centerPosition = tilemap.GetCellCenterWorld(cellPos);
 
-        // 3. Spawn our invisible "Spike" prefab perfectly in the center of the water!
+        // Spawn our invisible "Spike" prefab perfectly in the center of the water!
         GameObject hazard = Instantiate(waterDeathPrefab, centerPosition, Quaternion.identity);
 
-        // 4. Add it to a list so we remember to delete it if the player dies
+        // Add it to a list so we remember to delete it if the player dies
         activeWaterHazards.Add(hazard);
     }
 

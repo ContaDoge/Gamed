@@ -6,7 +6,6 @@ public class AudioManager : MonoBehaviour
     public static AudioManager Instance { get; private set; }
 
     [Header("Audio Sources")]
-    [Tooltip("Check 'Loop' on Wind, Rain, and Glide sources!")]
     public AudioSource windSource;
     public AudioSource rainSource;
     public AudioSource sfxSource;
@@ -46,7 +45,6 @@ public class AudioManager : MonoBehaviour
 
     private void Start()
     {
-        // Start the glide sound looping silently in the background
         if (glideSource != null && skateGliding != null)
         {
             glideSource.clip = skateGliding;
@@ -61,33 +59,34 @@ public class AudioManager : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        if (scene.name.Contains("Credits"))
+        {
+            if (windSource != null && windSource.isPlaying) windSource.Stop();
+            if (rainSource != null && rainSource.isPlaying) rainSource.Stop();
+            if (glideSource != null) glideSource.volume = 0f;
+            return;
+        }
+
         UpdateAmbience(scene.buildIndex);
     }
 
     private void UpdateAmbience(int levelIndex)
     {
-        // Stop the rain by default unless we are on level 4+
         if (levelIndex < 4 && rainSource.isPlaying) rainSource.Stop();
 
         if (levelIndex == 1 || levelIndex == 0)
         {
-            // Stop the wind completely on the menu
             if (windSource.isPlaying) windSource.Stop();
-
-            // Clear the clip memory so it can properly restart if we play Level 1 again
             windSource.clip = null;
         }
-        // Levels 1 and 2: Soft Wind
         else if (levelIndex == 2 || levelIndex == 3)
         {
             ChangeWind(softWind);
         }
-        // Levels 3 and 4+: Harsh Wind
         else if (levelIndex >= 4)
         {
             ChangeWind(harshWind);
 
-            // Level 4: Add the rain!
             if (levelIndex == 5 && !rainSource.isPlaying && rain != null)
             {
                 rainSource.clip = rain;
@@ -102,14 +101,8 @@ public class AudioManager : MonoBehaviour
         {
             windSource.clip = newWind;
 
-            if (newWind == softWind)
-            {
-                windSource.volume = 0.2f; // Very quiet for levels 1 & 2
-            }
-            else if (newWind == harshWind)
-            {
-                windSource.volume = 0.3f; // A bit louder for levels 3 & 4
-            }
+            if (newWind == softWind) windSource.volume = 0.2f;
+            else if (newWind == harshWind) windSource.volume = 0.3f;
 
             windSource.Play();
         }
@@ -117,7 +110,6 @@ public class AudioManager : MonoBehaviour
 
     public void PlayCrackingIce()
     {
-        // If enough time has passed since the last crack, play it again!
         if (Time.time >= lastCrackingSoundTime + crackingCooldown)
         {
             sfxSource.PlayOneShot(crackingIce);
@@ -132,7 +124,6 @@ public class AudioManager : MonoBehaviour
     {
         AudioClip clipToPlay;
 
-        // Reversed Curve: Loudest when accelerating from 0, quietest at top speed
         if (speedPercentage < 0.4f) clipToPlay = skateLoud;
         else if (speedPercentage < 0.8f) clipToPlay = skateMedium;
         else clipToPlay = skateQuiet;
@@ -146,7 +137,6 @@ public class AudioManager : MonoBehaviour
 
     public void PlayBrakingSound()
     {
-        // Instantly override the stride sound with the harsh brake
         movementSource.clip = skateBraking;
         movementSource.Play();
     }
@@ -155,14 +145,12 @@ public class AudioManager : MonoBehaviour
     {
         if (glideSource == null) return;
 
-        // If stopped or braking, instantly fade the glide out
         if (isBraking || speedPercentage < 0.05f)
         {
             glideSource.volume = Mathf.Lerp(glideSource.volume, 0f, Time.deltaTime * 15f);
         }
         else
         {
-            // Smoothly fade the volume up to match their speed (capped at 0.6 so it doesn't drown out strides)
             float targetVolume = Mathf.Clamp(speedPercentage, 0.1f, 0.6f);
             glideSource.volume = Mathf.Lerp(glideSource.volume, targetVolume, Time.deltaTime * 5f);
         }

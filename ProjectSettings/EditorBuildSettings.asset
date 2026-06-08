@@ -24,7 +24,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Lvl4.unity
     guid: e56b2c9ceb0302b44af0d479c171727a
   - enabled: 1
-    path: Assets/Scenes/EpilogueCredits.unity
+    path: Assets/Scenes/CreditsScene.unity
     guid: 14d85e4c50028b142ac11126b2179c7d
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: abb20bd723b2c104587c45b6ee78b6c8, type: 2}

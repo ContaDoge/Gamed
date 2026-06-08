@@ -13,6 +13,10 @@ public class LevelManager : MonoBehaviour
     public GameObject overlays;
     public Texture2D cursor;
 
+    [Header("End Game Routing")]
+    public bool isFinalLevel = false;
+    public string creditsSceneName = "CreditsScene";
+
     [Header("Cutscene")]
     public DialogueLine[] levelEndDialogue;
     public DialogueLine[] levelStartDialogue;
@@ -28,11 +32,8 @@ public class LevelManager : MonoBehaviour
 
     [Header("Transitions")]
     public CanvasGroup fadeGroup;
-    [Tooltip("How long it takes to fade in when the level starts")]
     public float startFadeDuration = 2.5f;
-    [Tooltip("How long it takes to fade out when you beat the level")]
     public float endFadeDuration = 2f;
-    [Tooltip("A snappy, fast fade for dying so the player isn't waiting")]
     public float deathFadeDuration = 0.4f;
 
     public AnimationCurve fadeCurve = AnimationCurve.EaseInOut(0f, 0f, 1f, 1f);
@@ -71,7 +72,6 @@ public class LevelManager : MonoBehaviour
     private void StartGameplay()
     {
         StartTimer();
-        // Pass the Start Duration
         StartCoroutine(FadeFromBlack(startFadeDuration));
     }
 
@@ -101,15 +101,16 @@ public class LevelManager : MonoBehaviour
         IceSkater skater = player.GetComponent<IceSkater>();
         if (skater != null) skater.enabled = false;
 
-        AudioManager.Instance.PlayDeathSound();
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayDeathSound();
+        }
 
-        // Pass the FAST Death Duration
         yield return StartCoroutine(FadeToBlack(deathFadeDuration));
 
         if (respawnPoint != null) player.transform.position = respawnPoint.position;
         if (skater != null) skater.ResetCrackedIce();
 
-        // Pass the FAST Death Duration
         yield return StartCoroutine(FadeFromBlack(deathFadeDuration));
 
         if (skater != null) skater.enabled = true;
@@ -128,13 +129,15 @@ public class LevelManager : MonoBehaviour
     {
         isTransitioning = true;
         isTimerRunning = false;
-        AudioManager.Instance.PlaySuccessSound();
 
-        // 1. Fade the gameplay out to black first
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlaySuccessSound();
+        }
+
         yield return StartCoroutine(FadeToBlack(endFadeDuration));
 
-        // 2. Once the screen is completely black, trigger the cutscene
-        if (levelEndDialogue != null && levelEndDialogue.Length > 0)
+        if (levelEndDialogue != null && levelEndDialogue.Length > 0 && DialogueManager.Instance != null)
         {
             DialogueManager.Instance.StartDialogue(levelEndDialogue, ShowLevelCompleteScreen);
         }
@@ -143,7 +146,6 @@ public class LevelManager : MonoBehaviour
             ShowLevelCompleteScreen();
         }
     }
-
     public void HideHUD()
     {
         if (hudPanels != null)
@@ -214,9 +216,7 @@ public class LevelManager : MonoBehaviour
         while (timer < currentDuration)
         {
             timer += Time.deltaTime;
-
             fadeGroup.alpha = 1f - fadeCurve.Evaluate(timer / currentDuration);
-
             yield return null;
         }
 
@@ -226,6 +226,12 @@ public class LevelManager : MonoBehaviour
 
     public void LoadNextLevel()
     {
+        if (isFinalLevel)
+        {
+            SceneManager.LoadScene(creditsSceneName);
+            return;
+        }
+
         int currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
         if (currentSceneIndex + 1 < SceneManager.sceneCountInBuildSettings) SceneManager.LoadScene(currentSceneIndex + 1);
         else LoadMainMenu();
