@@ -717,7 +717,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 224.5, y: 102.26201}
+  m_AnchoredPosition: {x: 224.5, y: 102.262024}
   m_SizeDelta: {x: 59, y: 58.716522}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &1720144534
@@ -1919,7 +1919,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 5681834508100301646, guid: cda319929acce7b408856ab3b46bad34, type: 3}
         m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
-        m_MethodName: FinishLevel
+        m_MethodName: QuitGame
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
