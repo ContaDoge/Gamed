@@ -1,0 +1,7150 @@
+fileFormatVersion: 2
+guid: 60f4e84dcfd1a0048991989b0682b5c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8137470318458024569
+    second: fastsnow_big_0
+  - first:
+      213: -6054689857189351213
+    second: fastsnow_big_1
+  - first:
+      213: 8488621658564780261
+    second: fastsnow_big_2
+  - first:
+      213: -1364462333995702544
+    second: fastsnow_big_3
+  - first:
+      213: 6111293253691227203
+    second: fastsnow_big_4
+  - first:
+      213: 3499376560024774835
+    second: fastsnow_big_5
+  - first:
+      213: 6188741301747653955
+    second: fastsnow_big_6
+  - first:
+      213: 3022136214097780878
+    second: fastsnow_big_7
+  - first:
+      213: 5727819079404876540
+    second: fastsnow_big_8
+  - first:
+      213: -3252524847089836577
+    second: fastsnow_big_9
+  - first:
+      213: -3814507116930351288
+    second: fastsnow_big_10
+  - first:
+      213: 7726012584439912661
+    second: fastsnow_big_11
+  - first:
+      213: -1351744414881300901
+    second: fastsnow_big_12
+  - first:
+      213: -1996277725730877736
+    second: fastsnow_big_13
+  - first:
+      213: -8550344716225528203
+    second: fastsnow_big_14
+  - first:
+      213: 8248408281969327618
+    second: fastsnow_big_15
+  - first:
+      213: -7147471453820448438
+    second: fastsnow_big_16
+  - first:
+      213: -1478461751128781841
+    second: fastsnow_big_17
+  - first:
+      213: 1926542101179183519
+    second: fastsnow_big_18
+  - first:
+      213: -7097677390960487908
+    second: fastsnow_big_19
+  - first:
+      213: -7220661287919420369
+    second: fastsnow_big_20
+  - first:
+      213: -3508913240403723913
+    second: fastsnow_big_21
+  - first:
+      213: 5883867149281539884
+    second: fastsnow_big_22
+  - first:
+      213: 4798248375888996462
+    second: fastsnow_big_23
+  - first:
+      213: 3779757341125141452
+    second: fastsnow_big_24
+  - first:
+      213: 613223378342914088
+    second: fastsnow_big_25
+  - first:
+      213: -3292493991911708630
+    second: fastsnow_big_26
+  - first:
+      213: -5645658586000163263
+    second: fastsnow_big_27
+  - first:
+      213: -5876745266620207984
+    second: fastsnow_big_28
+  - first:
+      213: -802787679381437904
+    second: fastsnow_big_29
+  - first:
+      213: 615931666591631335
+    second: fastsnow_big_30
+  - first:
+      213: 8537161959289306996
+    second: fastsnow_big_31
+  - first:
+      213: 4104735278479273843
+    second: fastsnow_big_32
+  - first:
+      213: -1863388193734502695
+    second: fastsnow_big_33
+  - first:
+      213: 3658340820676563987
+    second: fastsnow_big_34
+  - first:
+      213: -3704538370163346021
+    second: fastsnow_big_35
+  - first:
+      213: -6936791916572002130
+    second: fastsnow_big_36
+  - first:
+      213: 8140438314700423849
+    second: fastsnow_big_37
+  - first:
+      213: 4375553624339786344
+    second: fastsnow_big_38
+  - first:
+      213: 459997230705323135
+    second: fastsnow_big_39
+  - first:
+      213: -4229196445963004849
+    second: fastsnow_big_40
+  - first:
+      213: -6763558063670303230
+    second: fastsnow_big_41
+  - first:
+      213: -5700985929422480579
+    second: fastsnow_big_42
+  - first:
+      213: -6152963733218499975
+    second: fastsnow_big_43
+  - first:
+      213: -1787141232011559915
+    second: fastsnow_big_44
+  - first:
+      213: -2291760158236849935
+    second: fastsnow_big_45
+  - first:
+      213: -7686607183416068881
+    second: fastsnow_big_46
+  - first:
+      213: -7854179534494276201
+    second: fastsnow_big_47
+  - first:
+      213: -7148807436359375924
+    second: fastsnow_big_48
+  - first:
+      213: 1201208626618657922
+    second: fastsnow_big_49
+  - first:
+      213: -1509690604571254137
+    second: fastsnow_big_50
+  - first:
+      213: 4860836338159342906
+    second: fastsnow_big_51
+  - first:
+      213: -6044659617288993488
+    second: fastsnow_big_52
+  - first:
+      213: -4346599611183609082
+    second: fastsnow_big_53
+  - first:
+      213: -8245159120620223857
+    second: fastsnow_big_54
+  - first:
+      213: -1787721955540871261
+    second: fastsnow_big_55
+  - first:
+      213: -1830958247107148155
+    second: fastsnow_big_56
+  - first:
+      213: -9185511374796069295
+    second: fastsnow_big_57
+  - first:
+      213: -4657801404729351979
+    second: fastsnow_big_58
+  - first:
+      213: -6244819480941750616
+    second: fastsnow_big_59
+  - first:
+      213: 8541722990697480614
+    second: fastsnow_big_60
+  - first:
+      213: 8895297561948364168
+    second: fastsnow_big_61
+  - first:
+      213: 6945643745864634352
+    second: fastsnow_big_62
+  - first:
+      213: 1815444938941113964
+    second: fastsnow_big_63
+  - first:
+      213: 5642815270929051207
+    second: fastsnow_big_64
+  - first:
+      213: -2980850434248101916
+    second: fastsnow_big_65
+  - first:
+      213: -947292496786110032
+    second: fastsnow_big_66
+  - first:
+      213: 2445029855145107928
+    second: fastsnow_big_67
+  - first:
+      213: -7971694914555412489
+    second: fastsnow_big_68
+  - first:
+      213: 6075381508386293327
+    second: fastsnow_big_69
+  - first:
+      213: 7188093044659960855
+    second: fastsnow_big_70
+  - first:
+      213: 7076326465735906850
+    second: fastsnow_big_71
+  - first:
+      213: -1783353429104904805
+    second: fastsnow_big_72
+  - first:
+      213: -8248626545651981008
+    second: fastsnow_big_73
+  - first:
+      213: 5001281788184566303
+    second: fastsnow_big_74
+  - first:
+      213: 399534195211304957
+    second: fastsnow_big_75
+  - first:
+      213: 7317716100371102353
+    second: fastsnow_big_76
+  - first:
+      213: 6762140385251213328
+    second: fastsnow_big_77
+  - first:
+      213: -8575597008955975241
+    second: fastsnow_big_78
+  - first:
+      213: 421998408101951172
+    second: fastsnow_big_79
+  - first:
+      213: -8295991953794442995
+    second: fastsnow_big_80
+  - first:
+      213: -8014010961770372421
+    second: fastsnow_big_81
+  - first:
+      213: 7083979522804997443
+    second: fastsnow_big_82
+  - first:
+      213: 3884350042195315161
+    second: fastsnow_big_83
+  - first:
+      213: 3841863097934603318
+    second: fastsnow_big_84
+  - first:
+      213: -542585554264430916
+    second: fastsnow_big_85
+  - first:
+      213: 7858156265446172184
+    second: fastsnow_big_86
+  - first:
+      213: 7657435961405706627
+    second: fastsnow_big_87
+  - first:
+      213: -5137223701577081605
+    second: fastsnow_big_88
+  - first:
+      213: -3134848062585096952
+    second: fastsnow_big_89
+  - first:
+      213: -8256138101871135762
+    second: fastsnow_big_90
+  - first:
+      213: 2767781589708288273
+    second: fastsnow_big_91
+  - first:
+      213: -5422522766130187956
+    second: fastsnow_big_92
+  - first:
+      213: 7328909920365373674
+    second: fastsnow_big_93
+  - first:
+      213: -8280393565930143596
+    second: fastsnow_big_94
+  - first:
+      213: -4583049448906958894
+    second: fastsnow_big_95
+  - first:
+      213: -2976065872788773315
+    second: fastsnow_big_96
+  - first:
+      213: -4905453673422129570
+    second: fastsnow_big_97
+  - first:
+      213: 1202404789167331388
+    second: fastsnow_big_98
+  - first:
+      213: -7965541090563592084
+    second: fastsnow_big_99
+  - first:
+      213: 1890238476883696237
+    second: fastsnow_big_100
+  - first:
+      213: -2946891779710145644
+    second: fastsnow_big_101
+  - first:
+      213: -4897582018007763578
+    second: fastsnow_big_102
+  - first:
+      213: -8442297497624617357
+    second: fastsnow_big_103
+  - first:
+      213: -3576746991223816177
+    second: fastsnow_big_104
+  - first:
+      213: 5830823407998513041
+    second: fastsnow_big_105
+  - first:
+      213: 639761933751162246
+    second: fastsnow_big_106
+  - first:
+      213: 5176789272682557385
+    second: fastsnow_big_107
+  - first:
+      213: -180576197839019806
+    second: fastsnow_big_108
+  - first:
+      213: 9111770386380505418
+    second: fastsnow_big_109
+  - first:
+      213: -2237550220812013237
+    second: fastsnow_big_110
+  - first:
+      213: 3762758201985811151
+    second: fastsnow_big_111
+  - first:
+      213: 7581201997988916498
+    second: fastsnow_big_112
+  - first:
+      213: -5338507411913560139
+    second: fastsnow_big_113
+  - first:
+      213: 7386697328167801429
+    second: fastsnow_big_114
+  - first:
+      213: 1969262580036198397
+    second: fastsnow_big_115
+  - first:
+      213: -3958662187654398232
+    second: fastsnow_big_116
+  - first:
+      213: 2243601388217861955
+    second: fastsnow_big_117
+  - first:
+      213: -7593364842741384893
+    second: fastsnow_big_118
+  - first:
+      213: 7979616618107997006
+    second: fastsnow_big_119
+  - first:
+      213: 3505071382387782827
+    second: fastsnow_big_120
+  - first:
+      213: 2236848566755407552
+    second: fastsnow_big_121
+  - first:
+      213: -7821327075604464462
+    second: fastsnow_big_122
+  - first:
+      213: 6451970693689262996
+    second: fastsnow_big_123
+  - first:
+      213: -2224707302939032925
+    second: fastsnow_big_124
+  - first:
+      213: 7004885407103647886
+    second: fastsnow_big_125
+  - first:
+      213: -7484473109582777142
+    second: fastsnow_big_126
+  - first:
+      213: -6247542648254485056
+    second: fastsnow_big_127
+  - first:
+      213: 8431443167225142862
+    second: fastsnow_big_128
+  - first:
+      213: -2464052800557067636
+    second: fastsnow_big_129
+  - first:
+      213: -2030192013867020474
+    second: fastsnow_big_130
+  - first:
+      213: 7372523644360745564
+    second: fastsnow_big_131
+  - first:
+      213: -4351108490909799458
+    second: fastsnow_big_132
+  - first:
+      213: 3223932754909821340
+    second: fastsnow_big_133
+  - first:
+      213: -5676495297220024604
+    second: fastsnow_big_134
+  - first:
+      213: -1113389281415189590
+    second: fastsnow_big_135
+  - first:
+      213: 2939014343115996042
+    second: fastsnow_big_136
+  - first:
+      213: -9108123490565623159
+    second: fastsnow_big_137
+  - first:
+      213: 7325683683334963717
+    second: fastsnow_big_138
+  - first:
+      213: -2794855321151308207
+    second: fastsnow_big_139
+  - first:
+      213: -687665740748297733
+    second: fastsnow_big_140
+  - first:
+      213: 4116673167962673572
+    second: fastsnow_big_141
+  - first:
+      213: -8952324548817352878
+    second: fastsnow_big_142
+  - first:
+      213: 7699547722858923514
+    second: fastsnow_big_143
+  - first:
+      213: 5665413997677766445
+    second: fastsnow_big_144
+  - first:
+      213: -1741349659981293800
+    second: fastsnow_big_145
+  - first:
+      213: 7761388567356900372
+    second: fastsnow_big_146
+  - first:
+      213: -7094065249202541211
+    second: fastsnow_big_147
+  - first:
+      213: 3444495123680923771
+    second: fastsnow_big_148
+  - first:
+      213: -693744181941600100
+    second: fastsnow_big_149
+  - first:
+      213: -8858519750664421956
+    second: fastsnow_big_150
+  - first:
+      213: -7779140602723315451
+    second: fastsnow_big_151
+  - first:
+      213: 4195786485737831272
+    second: fastsnow_big_152
+  - first:
+      213: -7064712459643978741
+    second: fastsnow_big_153
+  - first:
+      213: 9120152104571659942
+    second: fastsnow_big_154
+  - first:
+      213: -6491276419025119165
+    second: fastsnow_big_155
+  - first:
+      213: 5272143588178840604
+    second: fastsnow_big_156
+  - first:
+      213: 1495166921397245557
+    second: fastsnow_big_157
+  - first:
+      213: 6658095595572191376
+    second: fastsnow_big_158
+  - first:
+      213: 2843552611084637558
+    second: fastsnow_big_159
+  - first:
+      213: 8301132431743330072
+    second: fastsnow_big_160
+  - first:
+      213: 1204577910440058201
+    second: fastsnow_big_161
+  - first:
+      213: 4826940687941196809
+    second: fastsnow_big_162
+  - first:
+      213: 7111329323293879815
+    second: fastsnow_big_163
+  - first:
+      213: 8370875405246379745
+    second: fastsnow_big_164
+  - first:
+      213: 7430011065386984770
+    second: fastsnow_big_165
+  - first:
+      213: -9139409967229249296
+    second: fastsnow_big_166
+  - first:
+      213: 7720084754213852886
+    second: fastsnow_big_167
+  - first:
+      213: -763378941470843791
+    second: fastsnow_big_168
+  - first:
+      213: -9029433819512807658
+    second: fastsnow_big_169
+  - first:
+      213: 8628336493487483123
+    second: fastsnow_big_170
+  - first:
+      213: -7405148799738891395
+    second: fastsnow_big_171
+  - first:
+      213: -4675833616227966723
+    second: fastsnow_big_172
+  - first:
+      213: 5979122788688619176
+    second: fastsnow_big_173
+  - first:
+      213: -5278782972550292168
+    second: fastsnow_big_174
+  - first:
+      213: 8045327886703349129
+    second: fastsnow_big_175
+  - first:
+      213: 4893513099791060747
+    second: fastsnow_big_176
+  - first:
+      213: -8387830894171880991
+    second: fastsnow_big_177
+  - first:
+      213: 1667671302023189883
+    second: fastsnow_big_178
+  - first:
+      213: 3106976844687091224
+    second: fastsnow_big_179
+  - first:
+      213: 807481982069894110
+    second: fastsnow_big_180
+  - first:
+      213: 8377726185081138202
+    second: fastsnow_big_181
+  - first:
+      213: 5213287937878284184
+    second: fastsnow_big_182
+  - first:
+      213: 2499560997272921870
+    second: fastsnow_big_183
+  - first:
+      213: 2148559398696905320
+    second: fastsnow_big_184
+  - first:
+      213: 5365482426592674386
+    second: fastsnow_big_185
+  - first:
+      213: 7817801245154542261
+    second: fastsnow_big_186
+  - first:
+      213: 3361872260368681059
+    second: fastsnow_big_187
+  - first:
+      213: -6643973417380226124
+    second: fastsnow_big_188
+  - first:
+      213: -2374787565767109808
+    second: fastsnow_big_189
+  - first:
+      213: -2609158022282978974
+    second: fastsnow_big_190
+  - first:
+      213: 3545382809560994225
+    second: fastsnow_big_191
+  - first:
+      213: -1270960440966415144
+    second: fastsnow_big_192
+  - first:
+      213: -3137646504766746867
+    second: fastsnow_big_193
+  - first:
+      213: 2892492486682012940
+    second: fastsnow_big_194
+  - first:
+      213: -4880680115080931920
+    second: fastsnow_big_195
+  - first:
+      213: 3249486771418534181
+    second: fastsnow_big_196
+  - first:
+      213: -2247834965319779626
+    second: fastsnow_big_197
+  - first:
+      213: 7287547412772030787
+    second: fastsnow_big_198
+  - first:
+      213: 4050263947682932904
+    second: fastsnow_big_199
+  - first:
+      213: 309173590390975986
+    second: fastsnow_big_200
+  - first:
+      213: 932860481121039284
+    second: fastsnow_big_201
+  - first:
+      213: 1131499298254413456
+    second: fastsnow_big_202
+  - first:
+      213: 7360695531245948906
+    second: fastsnow_big_203
+  - first:
+      213: 6105339646846193985
+    second: fastsnow_big_204
+  - first:
+      213: -7201359485290037325
+    second: fastsnow_big_205
+  - first:
+      213: 6684434487011700875
+    second: fastsnow_big_206
+  - first:
+      213: -4683537820917906114
+    second: fastsnow_big_207
+  - first:
+      213: 2359326070584795
+    second: fastsnow_big_208
+  - first:
+      213: -1095926678575516881
+    second: fastsnow_big_209
+  - first:
+      213: 3472473082358362930
+    second: fastsnow_big_210
+  - first:
+      213: 8849564646943558746
+    second: fastsnow_big_211
+  - first:
+      213: -1298431049522689656
+    second: fastsnow_big_212
+  - first:
+      213: -6015625525065432027
+    second: fastsnow_big_213
+  - first:
+      213: -2107062767513876115
+    second: fastsnow_big_214
+  - first:
+      213: 5016017091617245441
+    second: fastsnow_big_215
+  - first:
+      213: -3913922540841422012
+    second: fastsnow_big_216
+  - first:
+      213: 2483963607514284536
+    second: fastsnow_big_217
+  - first:
+      213: -1327264750110853850
+    second: fastsnow_big_218
+  - first:
+      213: -4174468849787599530
+    second: fastsnow_big_219
+  - first:
+      213: -5034247803684864381
+    second: fastsnow_big_220
+  - first:
+      213: -1201284369558172070
+    second: fastsnow_big_221
+  - first:
+      213: -8019019759865772604
+    second: fastsnow_big_222
+  - first:
+      213: 5432664183066740244
+    second: fastsnow_big_223
+  - first:
+      213: -2545682389854974563
+    second: fastsnow_big_224
+  - first:
+      213: -1790923049494526116
+    second: fastsnow_big_225
+  - first:
+      213: -2025773030176894232
+    second: fastsnow_big_226
+  - first:
+      213: 6397574542763311295
+    second: fastsnow_big_227
+  - first:
+      213: -8767432833062919761
+    second: fastsnow_big_228
+  - first:
+      213: 8479399389741249454
+    second: fastsnow_big_229
+  - first:
+      213: -7800508659949054720
+    second: fastsnow_big_230
+  - first:
+      213: -6591382660415026917
+    second: fastsnow_big_231
+  - first:
+      213: 7540359598751830611
+    second: fastsnow_big_232
+  - first:
+      213: 5986359511393876105
+    second: fastsnow_big_233
+  - first:
+      213: -6935858235717806418
+    second: fastsnow_big_234
+  - first:
+      213: -8480506741780995213
+    second: fastsnow_big_235
+  - first:
+      213: 576654978417567784
+    second: fastsnow_big_236
+  - first:
+      213: -5292826669795124855
+    second: fastsnow_big_237
+  - first:
+      213: -1352190993732656482
+    second: fastsnow_big_238
+  - first:
+      213: 4889757924747267205
+    second: fastsnow_big_239
+  - first:
+      213: -4629137129287161727
+    second: fastsnow_big_240
+  - first:
+      213: -9039025785236319965
+    second: fastsnow_big_241
+  - first:
+      213: -4896172147041023200
+    second: fastsnow_big_242
+  - first:
+      213: 901703356755623241
+    second: fastsnow_big_243
+  - first:
+      213: 7098490350112447239
+    second: fastsnow_big_244
+  - first:
+      213: 2838690321757166271
+    second: fastsnow_big_245
+  - first:
+      213: 1736062701577570344
+    second: fastsnow_big_246
+  - first:
+      213: -1279593215079102270
+    second: fastsnow_big_247
+  - first:
+      213: -2762394199512217293
+    second: fastsnow_big_248
+  - first:
+      213: 1003527685389346614
+    second: fastsnow_big_249
+  - first:
+      213: 2022078987046358072
+    second: fastsnow_big_250
+  - first:
+      213: 4578644738748578614
+    second: fastsnow_big_251
+  - first:
+      213: 2812412288325927793
+    second: fastsnow_big_252
+  - first:
+      213: -2656957391787531080
+    second: fastsnow_big_253
+  - first:
+      213: -2010410184179564356
+    second: fastsnow_big_254
+  - first:
+      213: 7400183901890925453
+    second: fastsnow_big_255
+  - first:
+      213: -9183569927362770029
+    second: fastsnow_big_256
+  - first:
+      213: 4918793717092717478
+    second: fastsnow_big_257
+  - first:
+      213: -64168862643135094
+    second: fastsnow_big_258
+  - first:
+      213: 4013425201254787691
+    second: fastsnow_big_259
+  - first:
+      213: -8359735803511293372
+    second: fastsnow_big_260
+  - first:
+      213: -3975816841384718571
+    second: fastsnow_big_261
+  - first:
+      213: 8739693783111424625
+    second: fastsnow_big_262
+  - first:
+      213: -8216073976046728671
+    second: fastsnow_big_263
+  - first:
+      213: -7672470538910185652
+    second: fastsnow_big_264
+  - first:
+      213: 8527247262770739167
+    second: fastsnow_big_265
+  - first:
+      213: -976861218034187393
+    second: fastsnow_big_266
+  - first:
+      213: -4080313854809347841
+    second: fastsnow_big_267
+  - first:
+      213: 333074913246907522
+    second: fastsnow_big_268
+  - first:
+      213: 825532611732538363
+    second: fastsnow_big_269
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 0
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fastsnow_big_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 204
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972b9f5f32a1ee070800000000000000
+      internalID: 8137470318458024569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 210
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0711d67ab69fba0800000000000000
+      internalID: -6054689857189351213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_2
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 211
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0e07f7c64adc570800000000000000
+      internalID: 8488621658564780261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_3
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 211
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f629c88cb4701de0800000000000000
+      internalID: -1364462333995702544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_4
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 211
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34cb180d5dcafc450800000000000000
+      internalID: 6111293253691227203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_5
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 204
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8ea9bd078409030800000000000000
+      internalID: 3499376560024774835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_6
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 210
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d1571bc63d2e550800000000000000
+      internalID: 6188741301747653955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_7
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 211
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e806420ffd8c0f920800000000000000
+      internalID: 3022136214097780878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_8
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 211
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2f1adfa1d4d7f40800000000000000
+      internalID: 5727819079404876540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_9
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 211
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd141a52e5bcd2d0800000000000000
+      internalID: -3252524847089836577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_10
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 201
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fba2ebcf5201bc0800000000000000
+      internalID: -3814507116930351288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_11
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 197
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d81db9e28f483b60800000000000000
+      internalID: 7726012584439912661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_12
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 202
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5eb1e3dd93ad3de0800000000000000
+      internalID: -1351744414881300901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_13
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 199
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de49c43cfbcb44e0800000000000000
+      internalID: -1996277725730877736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_14
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 199
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e3d3248c2175980800000000000000
+      internalID: -8550344716225528203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_15
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 202
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20efb2961ab387270800000000000000
+      internalID: 8248408281969327618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_16
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 203
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4199c8e4941fcc90800000000000000
+      internalID: -7147471453820448438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_17
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 196
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb87fdded27b7be0800000000000000
+      internalID: -1478461751128781841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_18
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 197
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91be9175d37cba10800000000000000
+      internalID: 1926542101179183519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_19
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 201
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c129a7d940cff7d90800000000000000
+      internalID: -7097677390960487908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_20
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 197
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2cf52ab0de0bcb90800000000000000
+      internalID: -7220661287919420369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_21
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 202
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7793216bff5dd4fc0800000000000000
+      internalID: -3508913240403723913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_22
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 199
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27348a8ff1b7a150800000000000000
+      internalID: 5883867149281539884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_23
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 199
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6865f4c97dc69240800000000000000
+      internalID: 4798248375888996462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_24
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 202
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc360f69645647430800000000000000
+      internalID: 3779757341125141452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_25
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 203
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8282812e96b928800800000000000000
+      internalID: 613223378342914088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_26
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 196
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28aef2a826be42d0800000000000000
+      internalID: -3292493991911708630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_27
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 190
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e73529d6796a1b0800000000000000
+      internalID: -5645658586000163263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_28
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 187
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ce4abf05b917ea0800000000000000
+      internalID: -5876745266620207984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_29
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 190
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032c864ebdcebd4f0800000000000000
+      internalID: -802787679381437904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_30
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 189
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7cb11669a3c8800800000000000000
+      internalID: 615931666591631335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_31
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 193
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fba65f1971a7670800000000000000
+      internalID: 8537161959289306996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_32
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 187
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f65caecf2f6f830800000000000000
+      internalID: 4104735278479273843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_33
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 187
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d65cc97f4ae326e0800000000000000
+      internalID: -1863388193734502695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_34
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 190
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314dcbbf79905c230800000000000000
+      internalID: 3658340820676563987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_35
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 189
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95fb95daf5d69cc0800000000000000
+      internalID: -3704538370163346021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_36
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 193
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8bceb21809bbf90800000000000000
+      internalID: -6936791916572002130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_37
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 187
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2c2bf6485a8f070800000000000000
+      internalID: 8140438314700423849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_38
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 182
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a2272b6d619bc30800000000000000
+      internalID: 4375553624339786344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_39
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 185
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7caadd4b0d326600800000000000000
+      internalID: 459997230705323135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_40
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 180
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44d7095d30ee45c0800000000000000
+      internalID: -4229196445963004849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_41
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 182
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206e335a6c30322a0800000000000000
+      internalID: -6763558063670303230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_42
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 183
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bd547908702e0b0800000000000000
+      internalID: -5700985929422480579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_43
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 182
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97266ad95184c9aa0800000000000000
+      internalID: -6152963733218499975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_44
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 185
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c3f76a48cc237e0800000000000000
+      internalID: -1787141232011559915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_45
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 180
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f846e147480230e0800000000000000
+      internalID: -2291760158236849935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_46
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 182
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4f488fd7fa35590800000000000000
+      internalID: -7686607183416068881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_47
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 183
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795635c9359500390800000000000000
+      internalID: -7854179534494276201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_48
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 175
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3e02c33855acc90800000000000000
+      internalID: -7148807436359375924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_49
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 175
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c6db2b1ec8ba010800000000000000
+      internalID: 1201208626618657922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_50
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 177
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78229c1d4608c0be0800000000000000
+      internalID: -1509690604571254137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_51
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 172
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a355c4f45e8257340800000000000000
+      internalID: 4860836338159342906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_52
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 173
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0354753aa1e0d1ca0800000000000000
+      internalID: -6044659617288993488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_53
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 175
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bcc82dea6cda3c0800000000000000
+      internalID: -4346599611183609082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_54
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 175
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f820cdae67f439d80800000000000000
+      internalID: -8245159120620223857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_55
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 177
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7d1da6a5cb037e0800000000000000
+      internalID: -1787721955540871261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_56
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 172
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5864b92dc212796e0800000000000000
+      internalID: -1830958247107148155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_57
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 173
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15668f05212868080800000000000000
+      internalID: -9185511374796069295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 164
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0aaccec4a2c5fb0800000000000000
+      internalID: -4657801404729351979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_59
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 164
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a61700c4c1f559a0800000000000000
+      internalID: -6244819480941750616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_60
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 169
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a18f46ddcb4a8670800000000000000
+      internalID: 8541722990697480614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_61
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 169
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d9457d002727b70800000000000000
+      internalID: 8895297561948364168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_62
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 169
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffcca0ff22e36060800000000000000
+      internalID: 6945643745864634352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_63
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 164
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66add6ad81c13910800000000000000
+      internalID: 1815444938941113964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_64
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 164
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e20ec879e4f4e40800000000000000
+      internalID: 5642815270929051207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_65
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 169
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efa212c254e1a6d0800000000000000
+      internalID: -2980850434248101916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_66
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 169
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9cbae3e7a8ad2f0800000000000000
+      internalID: -947292496786110032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_67
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 169
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1262de2bd7ee120800000000000000
+      internalID: 2445029855145107928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_68
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 161
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fff22806b9de5190800000000000000
+      internalID: -7971694914555412489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_69
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 161
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46875a0b47105450800000000000000
+      internalID: 6075381508386293327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_70
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71cb96b3a8c31c360800000000000000
+      internalID: 7188093044659960855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_71
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 161
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22652e8bd69243260800000000000000
+      internalID: 7076326465735906850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_72
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 160
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b953a3d31814047e0800000000000000
+      internalID: -1783353429104904805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_73
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 159
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0356e8d1cddf68d80800000000000000
+      internalID: -8248626545651981008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_74
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 161
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a1f56d94f186540800000000000000
+      internalID: 5001281788184566303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_75
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 161
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfff035db3e6b8500800000000000000
+      internalID: 399534195211304957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_76
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 160
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ab6c9b500cd8560800000000000000
+      internalID: 7317716100371102353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_77
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 161
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010c8306ad2f7dd50800000000000000
+      internalID: 6762140385251213328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_78
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 160
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9d640b4fb5df880800000000000000
+      internalID: -8575597008955975241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_79
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 159
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c672baf05d3bd500800000000000000
+      internalID: 421998408101951172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_80
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 149
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d095596a547bedc80800000000000000
+      internalID: -8295991953794442995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_81
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 152
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb227958d7388c090800000000000000
+      internalID: -8014010961770372421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_82
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 151
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ddeece7d95f4260800000000000000
+      internalID: 7083979522804997443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_83
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 145
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9435088cbf7e530800000000000000
+      internalID: 3884350042195315161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_84
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 150
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634e21ce12a015530800000000000000
+      internalID: 3841863097934603318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_85
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 145
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb66fc920595878f0800000000000000
+      internalID: -542585554264430916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_86
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 145
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816ed673d77cd0d60800000000000000
+      internalID: 7858156265446172184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_87
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 149
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38193e1af6da44a60800000000000000
+      internalID: 7657435961405706627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_88
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 152
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcd7c7f24ae4b8b0800000000000000
+      internalID: -5137223701577081605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_89
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 151
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8053bc4db48ce74d0800000000000000
+      internalID: -3134848062585096952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_90
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 145
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee33765a32e4c6d80800000000000000
+      internalID: -8256138101871135762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_91
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 150
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111bd6601b2296620800000000000000
+      internalID: 2767781589708288273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_92
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 145
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41775226445fb4b0800000000000000
+      internalID: -5422522766130187956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_93
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 145
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8e63a0eb485b560800000000000000
+      internalID: 7328909920365373674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_94
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 142
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490cd465ce1261d80800000000000000
+      internalID: -8280393565930143596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_95
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 143
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7d9d9eeccb560c0800000000000000
+      internalID: -4583049448906958894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_96
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 139
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3623484bd3e2b6d0800000000000000
+      internalID: -2976065872788773315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_97
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 140
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56f98dcfd35cebb0800000000000000
+      internalID: -4905453673422129570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_98
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 142
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c381c8ef8cccfa010800000000000000
+      internalID: 1202404789167331388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_99
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 143
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60fd25d496b47190800000000000000
+      internalID: -7965541090563592084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_100
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 139
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a9d6b31e97b3a10800000000000000
+      internalID: 1890238476883696237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_101
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 140
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49babd62a898a17d0800000000000000
+      internalID: -2946891779710145644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_102
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 135
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6857e466a1b480cb0800000000000000
+      internalID: -4897582018007763578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_103
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 129
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e5ae5b72fe6da80800000000000000
+      internalID: -8442297497624617357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_104
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 134
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0048a8df87dc5ec0800000000000000
+      internalID: -3576746991223816177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_105
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 131
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fa8cd1ffe3be050800000000000000
+      internalID: 5830823407998513041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_106
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 135
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6851e02d614e0e800800000000000000
+      internalID: 639761933751162246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_107
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 129
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfeb4b6a66a7d740800000000000000
+      internalID: 5176789272682557385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_108
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 134
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e02ae0a7e67e7df0800000000000000
+      internalID: -180576197839019806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_109
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 131
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a414223e3e2837e70800000000000000
+      internalID: 9111770386380505418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_110
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 124
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b413761edef92f0e0800000000000000
+      internalID: -2237550220812013237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_111
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 120
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc24d0516a0083430800000000000000
+      internalID: 3762758201985811151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_112
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 120
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d6c9cdc07d53960800000000000000
+      internalID: 7581201997988916498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_113
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 121
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf2a122bcfc9e5b0800000000000000
+      internalID: -5338507411913560139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_114
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 126
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552d4c46512d28660800000000000000
+      internalID: 7386697328167801429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_115
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 121
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffd68802e9345b10800000000000000
+      internalID: 1969262580036198397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_116
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 124
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eeb617d6b10019c0800000000000000
+      internalID: -3958662187654398232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_117
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 120
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3478c42539fd22f10800000000000000
+      internalID: 2243601388217861955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_118
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 120
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349b57a28e2fe9690800000000000000
+      internalID: -7593364842741384893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_119
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 121
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b812e490b4dbe60800000000000000
+      internalID: 7979616618107997006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_120
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 126
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba47c930ad384a030800000000000000
+      internalID: 3505071382387782827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_121
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 121
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c63ccd8be1ea0f10800000000000000
+      internalID: 2236848566755407552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_122
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 117
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc7372c670157390800000000000000
+      internalID: -7821327075604464462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_123
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 117
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493449279210a8950800000000000000
+      internalID: 6451970693689262996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_124
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 117
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a20a17be704021e0800000000000000
+      internalID: -2224707302939032925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_125
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 117
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e800bbe0a2a563160800000000000000
+      internalID: 7004885407103647886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_126
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 109
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4fa5c7c5fc12890800000000000000
+      internalID: -7484473109582777142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_127
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 109
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd20b3ff054c49a0800000000000000
+      internalID: -6247542648254485056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_128
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 102
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e595e83e0820570800000000000000
+      internalID: 8431443167225142862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_129
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 103
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c825df2780dedcdd0800000000000000
+      internalID: -2464052800557067636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_130
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 107
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f0f9bae1f43d3e0800000000000000
+      internalID: -2030192013867020474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_131
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 95
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c526a487137705660800000000000000
+      internalID: 7372523644360745564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_132
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 103
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edba22471e1cd93c0800000000000000
+      internalID: -4351108490909799458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_133
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 107
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99752c62c5bdbc20800000000000000
+      internalID: 3223932754909821340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_134
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 103
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e666004a990931b0800000000000000
+      internalID: -5676495297220024604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_135
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 109
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab2588f8527c80f0800000000000000
+      internalID: -1113389281415189590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_136
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 109
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bf43739f979c820800000000000000
+      internalID: 2939014343115996042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_137
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 102
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982f17631f1799180800000000000000
+      internalID: -9108123490565623159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_138
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 103
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5024e023f7e0aa560800000000000000
+      internalID: 7325683683334963717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_139
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 107
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e7a28a4eda639d0800000000000000
+      internalID: -2794855321151308207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_140
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 95
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9ed76f6abe476f0800000000000000
+      internalID: -687665740748297733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_141
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 103
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a11cc86f6c512930800000000000000
+      internalID: 4116673167962673572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_142
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 107
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2578bb91144f2c380800000000000000
+      internalID: -8952324548817352878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_143
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 103
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af58c282cd94ada60800000000000000
+      internalID: 7699547722858923514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_144
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27eb15a3089f9e40800000000000000
+      internalID: 5665413997677766445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_145
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 93
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8175117d5bb75d7e0800000000000000
+      internalID: -1741349659981293800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_146
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 89
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4140619c7cdf5bb60800000000000000
+      internalID: 7761388567356900372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_147
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 94
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56de6d7ed31dc8d90800000000000000
+      internalID: -7094065249202541211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_148
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 91
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b701195b01e4dcf20800000000000000
+      internalID: 3444495123680923771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_149
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 91
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90806697535f56f0800000000000000
+      internalID: -693744181941600100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_150
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 94
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd7dd1a837301580800000000000000
+      internalID: -8858519750664421956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_151
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 89
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501dbd466d0fa0490800000000000000
+      internalID: -7779140602723315451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_152
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86bb9cb149d6a3a30800000000000000
+      internalID: 4195786485737831272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_153
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 93
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cf4aac27915fd90800000000000000
+      internalID: -7064712459643978741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_154
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 89
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6668ab40a419e70800000000000000
+      internalID: 9120152104571659942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_155
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 94
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34853293d7a5ae5a0800000000000000
+      internalID: -6491276419025119165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_156
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 91
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1cc04219aa6a2940800000000000000
+      internalID: 5272143588178840604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_157
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 91
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5761ccda466efb410800000000000000
+      internalID: 1495166921397245557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_158
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 94
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0906ca60bae466c50800000000000000
+      internalID: 6658095595572191376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_159
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 82
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67595d3b804567720800000000000000
+      internalID: 2843552611084637558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_160
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 82
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817298327fb833370800000000000000
+      internalID: 8301132431743330072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_161
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 81
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ddf083a3587b010800000000000000
+      internalID: 1204577910440058201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_162
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 85
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c5d904bfcbcf240800000000000000
+      internalID: 4826940687941196809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_163
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 88
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e20c3975480b260800000000000000
+      internalID: 7111329323293879815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_164
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 82
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6b3cc84d25b2470800000000000000
+      internalID: 8370875405246379745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_165
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 81
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245ec95b2b3bc1760800000000000000
+      internalID: 7430011065386984770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_166
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 85
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8d2a6be0b4a2180800000000000000
+      internalID: -9139409967229249296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_167
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 88
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d653d26e20432b60800000000000000
+      internalID: 7720084754213852886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_168
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 79
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17cdd94b5eee765f0800000000000000
+      internalID: -763378941470843791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_169
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 74
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f5a09f7c101b280800000000000000
+      internalID: -9029433819512807658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_170
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 77
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f86cd073520eb770800000000000000
+      internalID: 8628336493487483123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_171
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 72
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7337aa9660ab3990800000000000000
+      internalID: -7405148799738891395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_172
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 74
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0e6e3891a1c1fb0800000000000000
+      internalID: -4675833616227966723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_173
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 75
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a66a306f7c1af250800000000000000
+      internalID: 5979122788688619176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_174
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 79
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d52cacadefdb6b0800000000000000
+      internalID: -5278782972550292168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_175
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 79
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d4f74461fb6af60800000000000000
+      internalID: 8045327886703349129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_176
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 74
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f44c0cc3049e340800000000000000
+      internalID: 4893513099791060747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_177
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 77
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e186dc0e30789b80800000000000000
+      internalID: -8387830894171880991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_178
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 72
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b759437a632c42710800000000000000
+      internalID: 1667671302023189883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_179
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 74
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81620f09af23e1b20800000000000000
+      internalID: 3106976844687091224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_180
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 75
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbedcf9590c43b00800000000000000
+      internalID: 807481982069894110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_181
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 79
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cef370499a34470800000000000000
+      internalID: 8377726185081138202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_182
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 67
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897501122c1595840800000000000000
+      internalID: 5213287937878284184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_183
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 67
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07afd8db7930b220800000000000000
+      internalID: 2499560997272921870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_184
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 69
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ae72ab36731dd10800000000000000
+      internalID: 2148559398696905320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_185
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 64
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25248a5e6d5067a40800000000000000
+      internalID: 5365482426592674386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_186
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 65
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b20b0edfc86e7c60800000000000000
+      internalID: 7817801245154542261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_187
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 67
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368c3834205c7ae20800000000000000
+      internalID: 3361872260368681059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_188
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 67
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbd9efc06ddbc3a0800000000000000
+      internalID: -6643973417380226124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_189
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 69
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053df658a4f0b0fd0800000000000000
+      internalID: -2374787565767109808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_190
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 64
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26956f64a986acbd0800000000000000
+      internalID: -2609158022282978974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_191
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 65
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1d8ac81eab33130800000000000000
+      internalID: 3545382809560994225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_192
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 56
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc7f987634ac5ee0800000000000000
+      internalID: -1270960440966415144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_193
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 56
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fc1acb027d474d0800000000000000
+      internalID: -3137646504766746867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_194
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 61
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dea207792342820800000000000000
+      internalID: 2892492486682012940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_195
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 61
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5d9465b47544cb0800000000000000
+      internalID: -4880680115080931920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_196
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 61
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5219bb8800f781d20800000000000000
+      internalID: 3249486771418534181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_197
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 56
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da796232061ec0e0800000000000000
+      internalID: -2247834965319779626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_198
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 56
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3490816c2c1922560800000000000000
+      internalID: 7287547412772030787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_199
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 61
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a86638e99d653830800000000000000
+      internalID: 4050263947682932904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_200
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 61
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdaf2d0eb76a4400800000000000000
+      internalID: 309173590390975986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_201
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 61
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b338324aaf22fc00800000000000000
+      internalID: 932860481121039284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_202
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 53
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ede08ed94e3bf00800000000000000
+      internalID: 1131499298254413456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_203
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 53
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef48b74691762660800000000000000
+      internalID: 7360695531245948906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_204
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 52
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1415063bf068ab450800000000000000
+      internalID: 6105339646846193985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_205
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 53
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bfb56bd3b1af0c90800000000000000
+      internalID: -7201359485290037325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_206
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 52
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80f3b210c1e3cc50800000000000000
+      internalID: 6684434487011700875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_207
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 51
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35c4149a2bb00fb0800000000000000
+      internalID: -4683537820917906114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_208
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 53
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5b8586bc1680000800000000000000
+      internalID: 2359326070584795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_209
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 53
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23f1a70e7c7ac0f0800000000000000
+      internalID: -1095926678575516881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_210
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 52
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2337316ded3b03030800000000000000
+      internalID: 3472473082358362930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_211
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 53
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c0dedc828ffca70800000000000000
+      internalID: 8849564646943558746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_212
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 52
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889ccdff6db0bfde0800000000000000
+      internalID: -1298431049522689656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_213
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 51
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524c3b40574348ca0800000000000000
+      internalID: -6015625525065432027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_214
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 41
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6942ee939532c2e0800000000000000
+      internalID: -2107062767513876115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_215
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 44
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109422508f87c9540800000000000000
+      internalID: 5016017091617245441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_216
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 43
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443b0ca9f24fea9c0800000000000000
+      internalID: -3913922540841422012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_217
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 37
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f103ec8dbfc87220800000000000000
+      internalID: 2483963607514284536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_218
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 42
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625bebeedbb949de0800000000000000
+      internalID: -1327264750110853850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_219
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 37
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6550a7ac2be4116c0800000000000000
+      internalID: -4174468849787599530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_220
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 37
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38eb21e8b42c22ab0800000000000000
+      internalID: -5034247803684864381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_221
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 41
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e81460b3e245fe0800000000000000
+      internalID: -1201284369558172070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_222
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 44
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5cc56d308b6b090800000000000000
+      internalID: -8019019759865772604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_223
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 43
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4164eaf7a43b46b40800000000000000
+      internalID: 5432664183066740244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_224
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 37
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d0ab1aa5bebacd0800000000000000
+      internalID: -2545682389854974563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_225
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 42
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57c1d6a9fc5527e0800000000000000
+      internalID: -1790923049494526116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_226
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 37
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e25dbc792203e3e0800000000000000
+      internalID: -2025773030176894232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_227
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 37
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb04d7d9620c8c850800000000000000
+      internalID: 6397574542763311295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_228
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 34
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa120394a42d35680800000000000000
+      internalID: -8767432833062919761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_229
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 35
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3f036b1d0eca570800000000000000
+      internalID: 8479399389741249454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_230
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 31
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005d060e3b60fb390800000000000000
+      internalID: -7800508659949054720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_231
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 32
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b190b4b9464b684a0800000000000000
+      internalID: -6591382660415026917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_232
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 34
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3525f42ca1db4a860800000000000000
+      internalID: 7540359598751830611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_233
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 35
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988b96e2242d31350800000000000000
+      internalID: 5986359511393876105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_234
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 31
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6929faea1eebf90800000000000000
+      internalID: -6935858235717806418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_235
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 32
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373a6dccc003f4a80800000000000000
+      internalID: -8480506741780995213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_236
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 27
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8282a8ac5a0b00800800000000000000
+      internalID: 576654978417567784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_237
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 21
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989d529bf2a1c86b0800000000000000
+      internalID: -5292826669795124855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_238
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 26
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e922516947d0c3de0800000000000000
+      internalID: -1352190993732656482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_239
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 23
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c463eece8ebd340800000000000000
+      internalID: 4889757924747267205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_240
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 27
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1886440ae4002cfb0800000000000000
+      internalID: -4629137129287161727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_241
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 21
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321946b60fdee8280800000000000000
+      internalID: -9039025785236319965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_242
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 26
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b45709f5d4d0cb0800000000000000
+      internalID: -4896172147041023200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_243
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 23
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d3230fc6e738c00800000000000000
+      internalID: 901703356755623241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_244
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 16
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b9dff2d57e28260800000000000000
+      internalID: 7098490350112447239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_245
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 12
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbadcafbecd056720800000000000000
+      internalID: 2838690321757166271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_246
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 12
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828065b34dbb71810800000000000000
+      internalID: 1736062701577570344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_247
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 13
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8c53e10c8fd3ee0800000000000000
+      internalID: -1279593215079102270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_248
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 18
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33989708c110aa9d0800000000000000
+      internalID: -2762394199512217293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_249
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 13
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637e6e9ec1f3ded00800000000000000
+      internalID: 1003527685389346614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_250
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 16
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c0ea2102edf0c10800000000000000
+      internalID: 2022078987046358072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_251
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 12
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bf1d5912d9a8f30800000000000000
+      internalID: 4578644738748578614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_252
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 12
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1734c9f4312b70720800000000000000
+      internalID: 2812412288325927793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_253
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 13
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4e72f4457902bd0800000000000000
+      internalID: -2656957391787531080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_254
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 18
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0462fc6969914e0800000000000000
+      internalID: -2010410184179564356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_255
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 13
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83d5c80d0cb2b660800000000000000
+      internalID: 7400183901890925453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_256
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b0595cec76d8080800000000000000
+      internalID: -9183569927362770029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_257
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a31cb623d0134440800000000000000
+      internalID: 4918793717092717478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_258
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 9
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8dd38862c60c1ff0800000000000000
+      internalID: -64168862643135094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_259
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 0
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a646dd4fc82b730800000000000000
+      internalID: 4013425201254787691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_260
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a389714904cfb80800000000000000
+      internalID: -8359735803511293372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_261
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 0
+        width: 29
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f8f35c5af03d8c0800000000000000
+      internalID: -3975816841384718571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_262
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 0
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17adb0cd031a94970800000000000000
+      internalID: 8739693783111424625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_263
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a4769df34aafd80800000000000000
+      internalID: -8216073976046728671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_264
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47cb9202b8e58590800000000000000
+      internalID: -7672470538910185652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_265
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 9
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd73f59c43ed65670800000000000000
+      internalID: 8527247262770739167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_266
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 0
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f738738d5ed7172f0800000000000000
+      internalID: -976861218034187393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_267
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8ebffda20df57c0800000000000000
+      internalID: -4080313854809347841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_268
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 0
+        width: 29
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c0daf6ed15f9400800000000000000
+      internalID: 333074913246907522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fastsnow_big_269
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 0
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf381d85981e47b00800000000000000
+      internalID: 825532611732538363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fastsnow_big_0: 8137470318458024569
+      fastsnow_big_1: -6054689857189351213
+      fastsnow_big_10: -3814507116930351288
+      fastsnow_big_100: 1890238476883696237
+      fastsnow_big_101: -2946891779710145644
+      fastsnow_big_102: -4897582018007763578
+      fastsnow_big_103: -8442297497624617357
+      fastsnow_big_104: -3576746991223816177
+      fastsnow_big_105: 5830823407998513041
+      fastsnow_big_106: 639761933751162246
+      fastsnow_big_107: 5176789272682557385
+      fastsnow_big_108: -180576197839019806
+      fastsnow_big_109: 9111770386380505418
+      fastsnow_big_11: 7726012584439912661
+      fastsnow_big_110: -2237550220812013237
+      fastsnow_big_111: 3762758201985811151
+      fastsnow_big_112: 7581201997988916498
+      fastsnow_big_113: -5338507411913560139
+      fastsnow_big_114: 7386697328167801429
+      fastsnow_big_115: 1969262580036198397
+      fastsnow_big_116: -3958662187654398232
+      fastsnow_big_117: 2243601388217861955
+      fastsnow_big_118: -7593364842741384893
+      fastsnow_big_119: 7979616618107997006
+      fastsnow_big_12: -1351744414881300901
+      fastsnow_big_120: 3505071382387782827
+      fastsnow_big_121: 2236848566755407552
+      fastsnow_big_122: -7821327075604464462
+      fastsnow_big_123: 6451970693689262996
+      fastsnow_big_124: -2224707302939032925
+      fastsnow_big_125: 7004885407103647886
+      fastsnow_big_126: -7484473109582777142
+      fastsnow_big_127: -6247542648254485056
+      fastsnow_big_128: 8431443167225142862
+      fastsnow_big_129: -2464052800557067636
+      fastsnow_big_13: -1996277725730877736
+      fastsnow_big_130: -2030192013867020474
+      fastsnow_big_131: 7372523644360745564
+      fastsnow_big_132: -4351108490909799458
+      fastsnow_big_133: 3223932754909821340
+      fastsnow_big_134: -5676495297220024604
+      fastsnow_big_135: -1113389281415189590
+      fastsnow_big_136: 2939014343115996042
+      fastsnow_big_137: -9108123490565623159
+      fastsnow_big_138: 7325683683334963717
+      fastsnow_big_139: -2794855321151308207
+      fastsnow_big_14: -8550344716225528203
+      fastsnow_big_140: -687665740748297733
+      fastsnow_big_141: 4116673167962673572
+      fastsnow_big_142: -8952324548817352878
+      fastsnow_big_143: 7699547722858923514
+      fastsnow_big_144: 5665413997677766445
+      fastsnow_big_145: -1741349659981293800
+      fastsnow_big_146: 7761388567356900372
+      fastsnow_big_147: -7094065249202541211
+      fastsnow_big_148: 3444495123680923771
+      fastsnow_big_149: -693744181941600100
+      fastsnow_big_15: 8248408281969327618
+      fastsnow_big_150: -8858519750664421956
+      fastsnow_big_151: -7779140602723315451
+      fastsnow_big_152: 4195786485737831272
+      fastsnow_big_153: -7064712459643978741
+      fastsnow_big_154: 9120152104571659942
+      fastsnow_big_155: -6491276419025119165
+      fastsnow_big_156: 5272143588178840604
+      fastsnow_big_157: 1495166921397245557
+      fastsnow_big_158: 6658095595572191376
+      fastsnow_big_159: 2843552611084637558
+      fastsnow_big_16: -7147471453820448438
+      fastsnow_big_160: 8301132431743330072
+      fastsnow_big_161: 1204577910440058201
+      fastsnow_big_162: 4826940687941196809
+      fastsnow_big_163: 7111329323293879815
+      fastsnow_big_164: 8370875405246379745
+      fastsnow_big_165: 7430011065386984770
+      fastsnow_big_166: -9139409967229249296
+      fastsnow_big_167: 7720084754213852886
+      fastsnow_big_168: -763378941470843791
+      fastsnow_big_169: -9029433819512807658
+      fastsnow_big_17: -1478461751128781841
+      fastsnow_big_170: 8628336493487483123
+      fastsnow_big_171: -7405148799738891395
+      fastsnow_big_172: -4675833616227966723
+      fastsnow_big_173: 5979122788688619176
+      fastsnow_big_174: -5278782972550292168
+      fastsnow_big_175: 8045327886703349129
+      fastsnow_big_176: 4893513099791060747
+      fastsnow_big_177: -8387830894171880991
+      fastsnow_big_178: 1667671302023189883
+      fastsnow_big_179: 3106976844687091224
+      fastsnow_big_18: 1926542101179183519
+      fastsnow_big_180: 807481982069894110
+      fastsnow_big_181: 8377726185081138202
+      fastsnow_big_182: 5213287937878284184
+      fastsnow_big_183: 2499560997272921870
+      fastsnow_big_184: 2148559398696905320
+      fastsnow_big_185: 5365482426592674386
+      fastsnow_big_186: 7817801245154542261
+      fastsnow_big_187: 3361872260368681059
+      fastsnow_big_188: -6643973417380226124
+      fastsnow_big_189: -2374787565767109808
+      fastsnow_big_19: -7097677390960487908
+      fastsnow_big_190: -2609158022282978974
+      fastsnow_big_191: 3545382809560994225
+      fastsnow_big_192: -1270960440966415144
+      fastsnow_big_193: -3137646504766746867
+      fastsnow_big_194: 2892492486682012940
+      fastsnow_big_195: -4880680115080931920
+      fastsnow_big_196: 3249486771418534181
+      fastsnow_big_197: -2247834965319779626
+      fastsnow_big_198: 7287547412772030787
+      fastsnow_big_199: 4050263947682932904
+      fastsnow_big_2: 8488621658564780261
+      fastsnow_big_20: -7220661287919420369
+      fastsnow_big_200: 309173590390975986
+      fastsnow_big_201: 932860481121039284
+      fastsnow_big_202: 1131499298254413456
+      fastsnow_big_203: 7360695531245948906
+      fastsnow_big_204: 6105339646846193985
+      fastsnow_big_205: -7201359485290037325
+      fastsnow_big_206: 6684434487011700875
+      fastsnow_big_207: -4683537820917906114
+      fastsnow_big_208: 2359326070584795
+      fastsnow_big_209: -1095926678575516881
+      fastsnow_big_21: -3508913240403723913
+      fastsnow_big_210: 3472473082358362930
+      fastsnow_big_211: 8849564646943558746
+      fastsnow_big_212: -1298431049522689656
+      fastsnow_big_213: -6015625525065432027
+      fastsnow_big_214: -2107062767513876115
+      fastsnow_big_215: 5016017091617245441
+      fastsnow_big_216: -3913922540841422012
+      fastsnow_big_217: 2483963607514284536
+      fastsnow_big_218: -1327264750110853850
+      fastsnow_big_219: -4174468849787599530
+      fastsnow_big_22: 5883867149281539884
+      fastsnow_big_220: -5034247803684864381
+      fastsnow_big_221: -1201284369558172070
+      fastsnow_big_222: -8019019759865772604
+      fastsnow_big_223: 5432664183066740244
+      fastsnow_big_224: -2545682389854974563
+      fastsnow_big_225: -1790923049494526116
+      fastsnow_big_226: -2025773030176894232
+      fastsnow_big_227: 6397574542763311295
+      fastsnow_big_228: -8767432833062919761
+      fastsnow_big_229: 8479399389741249454
+      fastsnow_big_23: 4798248375888996462
+      fastsnow_big_230: -7800508659949054720
+      fastsnow_big_231: -6591382660415026917
+      fastsnow_big_232: 7540359598751830611
+      fastsnow_big_233: 5986359511393876105
+      fastsnow_big_234: -6935858235717806418
+      fastsnow_big_235: -8480506741780995213
+      fastsnow_big_236: 576654978417567784
+      fastsnow_big_237: -5292826669795124855
+      fastsnow_big_238: -1352190993732656482
+      fastsnow_big_239: 4889757924747267205
+      fastsnow_big_24: 3779757341125141452
+      fastsnow_big_240: -4629137129287161727
+      fastsnow_big_241: -9039025785236319965
+      fastsnow_big_242: -4896172147041023200
+      fastsnow_big_243: 901703356755623241
+      fastsnow_big_244: 7098490350112447239
+      fastsnow_big_245: 2838690321757166271
+      fastsnow_big_246: 1736062701577570344
+      fastsnow_big_247: -1279593215079102270
+      fastsnow_big_248: -2762394199512217293
+      fastsnow_big_249: 1003527685389346614
+      fastsnow_big_25: 613223378342914088
+      fastsnow_big_250: 2022078987046358072
+      fastsnow_big_251: 4578644738748578614
+      fastsnow_big_252: 2812412288325927793
+      fastsnow_big_253: -2656957391787531080
+      fastsnow_big_254: -2010410184179564356
+      fastsnow_big_255: 7400183901890925453
+      fastsnow_big_256: -9183569927362770029
+      fastsnow_big_257: 4918793717092717478
+      fastsnow_big_258: -64168862643135094
+      fastsnow_big_259: 4013425201254787691
+      fastsnow_big_26: -3292493991911708630
+      fastsnow_big_260: -8359735803511293372
+      fastsnow_big_261: -3975816841384718571
+      fastsnow_big_262: 8739693783111424625
+      fastsnow_big_263: -8216073976046728671
+      fastsnow_big_264: -7672470538910185652
+      fastsnow_big_265: 8527247262770739167
+      fastsnow_big_266: -976861218034187393
+      fastsnow_big_267: -4080313854809347841
+      fastsnow_big_268: 333074913246907522
+      fastsnow_big_269: 825532611732538363
+      fastsnow_big_27: -5645658586000163263
+      fastsnow_big_28: -5876745266620207984
+      fastsnow_big_29: -802787679381437904
+      fastsnow_big_3: -1364462333995702544
+      fastsnow_big_30: 615931666591631335
+      fastsnow_big_31: 8537161959289306996
+      fastsnow_big_32: 4104735278479273843
+      fastsnow_big_33: -1863388193734502695
+      fastsnow_big_34: 3658340820676563987
+      fastsnow_big_35: -3704538370163346021
+      fastsnow_big_36: -6936791916572002130
+      fastsnow_big_37: 8140438314700423849
+      fastsnow_big_38: 4375553624339786344
+      fastsnow_big_39: 459997230705323135
+      fastsnow_big_4: 6111293253691227203
+      fastsnow_big_40: -4229196445963004849
+      fastsnow_big_41: -6763558063670303230
+      fastsnow_big_42: -5700985929422480579
+      fastsnow_big_43: -6152963733218499975
+      fastsnow_big_44: -1787141232011559915
+      fastsnow_big_45: -2291760158236849935
+      fastsnow_big_46: -7686607183416068881
+      fastsnow_big_47: -7854179534494276201
+      fastsnow_big_48: -7148807436359375924
+      fastsnow_big_49: 1201208626618657922
+      fastsnow_big_5: 3499376560024774835
+      fastsnow_big_50: -1509690604571254137
+      fastsnow_big_51: 4860836338159342906
+      fastsnow_big_52: -6044659617288993488
+      fastsnow_big_53: -4346599611183609082
+      fastsnow_big_54: -8245159120620223857
+      fastsnow_big_55: -1787721955540871261
+      fastsnow_big_56: -1830958247107148155
+      fastsnow_big_57: -9185511374796069295
+      fastsnow_big_58: -4657801404729351979
+      fastsnow_big_59: -6244819480941750616
+      fastsnow_big_6: 6188741301747653955
+      fastsnow_big_60: 8541722990697480614
+      fastsnow_big_61: 8895297561948364168
+      fastsnow_big_62: 6945643745864634352
+      fastsnow_big_63: 1815444938941113964
+      fastsnow_big_64: 5642815270929051207
+      fastsnow_big_65: -2980850434248101916
+      fastsnow_big_66: -947292496786110032
+      fastsnow_big_67: 2445029855145107928
+      fastsnow_big_68: -7971694914555412489
+      fastsnow_big_69: 6075381508386293327
+      fastsnow_big_7: 3022136214097780878
+      fastsnow_big_70: 7188093044659960855
+      fastsnow_big_71: 7076326465735906850
+      fastsnow_big_72: -1783353429104904805
+      fastsnow_big_73: -8248626545651981008
+      fastsnow_big_74: 5001281788184566303
+      fastsnow_big_75: 399534195211304957
+      fastsnow_big_76: 7317716100371102353
+      fastsnow_big_77: 6762140385251213328
+      fastsnow_big_78: -8575597008955975241
+      fastsnow_big_79: 421998408101951172
+      fastsnow_big_8: 5727819079404876540
+      fastsnow_big_80: -8295991953794442995
+      fastsnow_big_81: -8014010961770372421
+      fastsnow_big_82: 7083979522804997443
+      fastsnow_big_83: 3884350042195315161
+      fastsnow_big_84: 3841863097934603318
+      fastsnow_big_85: -542585554264430916
+      fastsnow_big_86: 7858156265446172184
+      fastsnow_big_87: 7657435961405706627
+      fastsnow_big_88: -5137223701577081605
+      fastsnow_big_89: -3134848062585096952
+      fastsnow_big_9: -3252524847089836577
+      fastsnow_big_90: -8256138101871135762
+      fastsnow_big_91: 2767781589708288273
+      fastsnow_big_92: -5422522766130187956
+      fastsnow_big_93: 7328909920365373674
+      fastsnow_big_94: -8280393565930143596
+      fastsnow_big_95: -4583049448906958894
+      fastsnow_big_96: -2976065872788773315
+      fastsnow_big_97: -4905453673422129570
+      fastsnow_big_98: 1202404789167331388
+      fastsnow_big_99: -7965541090563592084
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
